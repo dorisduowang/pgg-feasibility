@@ -2,7 +2,7 @@
   "status": "passed",
   "old_anchor_ids_preserved": 69,
   "all_original_note_controls_preserved": true,
-  "local_HTML_resources_and_anchors_checked": 60,
+  "local_HTML_resources_and_anchors_checked": 61,
   "missing_resources": [],
   "CSS_byte_identical_to_original_article": true,
   "registry_loads_same_original_stylesheet": true,
@@ -10,8 +10,11 @@
   "browser_body_size_px": 21,
   "browser_article_width_px": 704,
   "note_words_before": 3290,
-  "note_words_after": 2459,
+  "note_words_after": 2517,
   "scientific_artifacts_unchanged": true,
   "offline_registry_UI_checks_passed": 9,
-  "new_model_or_scorer_calls": 0
+  "new_model_or_scorer_calls": 0,
+  "coverage_status_explicit": true,
+  "model_roles_explicit": true,
+  "human_protocol_difference_explicit": true
 }

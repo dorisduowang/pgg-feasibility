@@ -55,6 +55,7 @@ unexecuted designs. Rule versions and experimental units are kept separate.
 - [Illustrated research note](https://dorisduowang.github.io/pgg-feasibility/), preserving the original Qwen interactions with current research updates
 - [Complete study registry](https://dorisduowang.github.io/pgg-feasibility/research.html)
 - [Research overview](docs/overview.md)
+- [Question coverage and unfinished tests](docs/research-question-coverage.md)
 - [Game and analytical benchmarks](docs/theory.md)
 - [Related work](docs/related-work.md)
 - [Planned mechanism study](docs/future-mechanism.md), explicitly unexecuted

@@ -19,6 +19,7 @@ All payoff numbers are game tokens. A message count, model-return count or branc
 ## Research families
 
 <a id="early-backend"></a>
+
 ### Early local and cluster interface checks
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -34,6 +35,7 @@ Interpretation: Software fixtures and interrupted checks are not agent experimen
 Provenance: `workspace:feasibility_local/README.md`, `workspace:feasibility_midway/README.md`, `workspace:feasibility_midway/protocol_revision/diagnostic_plan.md`.
 
 <a id="qwen-six"></a>
+
 ### Early Qwen chat/no-chat feasibility
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -49,6 +51,7 @@ Interpretation: Small exploratory samples and version-specific prompts; no curre
 Provenance: `workspace:feasibility_midway/runs/qwen-six-games-63022188/summary.json`.
 
 <a id="qwen8b-six"></a>
+
 ### Early Qwen-8B chat/no-chat feasibility
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -64,6 +67,7 @@ Interpretation: Small exploratory samples and version-specific prompts; no curre
 Provenance: `workspace:feasibility_midway/runs/qwen8b-six-games-63025510/summary.json`.
 
 <a id="qwen-chat-extension"></a>
+
 ### Early Qwen chat extension
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -79,6 +83,7 @@ Interpretation: Small exploratory samples and version-specific prompts; no curre
 Provenance: `workspace:feasibility_midway/runs/qwen-chat-extension-63023357/summary.json`.
 
 <a id="ledger-screen"></a>
+
 ### Ledger comprehension and neutral-game repair
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -95,6 +100,7 @@ Interpretation: A revision and follow-up are development checks, not randomized 
 Provenance: `workspace:feasibility_midway/protocol_revision/results/fresh-full-63094799/summary.json`, `workspace:feasibility_midway/protocol_revision/results/ledger-recheck-63096586/summary.json`.
 
 <a id="qwen-history-audit"></a>
+
 ### Archival Qwen history-policy and language audit
 
 **Status:** completed. **Version:** archival protocol; not pooled with current policy pilot.
@@ -111,6 +117,7 @@ Interpretation: One descriptive trajectory; earlier rules differ from the later 
 Provenance: `workspace:qwen_language_audit/data.json`, `workspace:qwen_language_audit/verification.json`.
 
 <a id="api-comprehension"></a>
+
 ### API rule-comprehension and incentive checks
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -126,6 +133,7 @@ Interpretation: A comprehension screen is not a complete repeated game or a gene
 Provenance: `workspace:api_diagnostic/results/verified_report.json`.
 
 <a id="api-neutral-game"></a>
+
 ### One neutral API game
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -142,6 +150,7 @@ Interpretation: One descriptive trajectory; it does not establish unconditional 
 Provenance: `workspace:api_game_one/results/verified_report.json`.
 
 <a id="message-visibility"></a>
+
 ### Message visibility and opening-state recheck
 
 **Status:** screening. **Version:** archival protocol; not pooled with current policy pilot.
@@ -158,11 +167,14 @@ Interpretation: No new full games, long-run welfare or general communication eff
 Provenance: `workspace:api_message_check/results/verified_report.json`, `workspace:api_opening_recheck/results/verified_report.json`.
 
 <a id="human-temporal-benchmark"></a>
+
 ### Human-data temporal prediction benchmark
 
 **Status:** completed. **Version:** archival protocol; not pooled with current policy pilot.
 
 Leave-one-session-out ridge comparison using original human-coded pregame requests. 110 archived human games, six sessions, 440 transitions.
+
+The [Morgan, Mason and Shupp replication data](https://data.mendeley.com/datasets/wz77fd99cz/1) use five-round games and a 25-point endowment. Messages are private pregame requests to a policymaker, not fresh public messages in every round. The homepage human panel and the fifteen-round agent trajectories therefore describe different protocols, not matched human-agent controls.
 
 Request codes did not improve the equal-session error metric.
 
@@ -173,6 +185,7 @@ Interpretation: This uses human-coded requests, not the DistilGPT2 trigger or a 
 Provenance: `workspace:feasibility_midway/morgan_temporal/results.json`, `workspace:feasibility_midway/morgan_temporal/source_manifest.json`.
 
 <a id="none-development"></a>
+
 ### No-punishment development games
 
 **Status:** completed. **Version:** original neutral family; no punishment.
@@ -188,6 +201,7 @@ Interpretation: A contribution path in two games is not unconditional model coop
 Provenance: `workspace:pgg_main_experiment/two_game_run/summary.json`, `workspace:pgg_main_experiment/two_game_prediction/summary.json`.
 
 <a id="institution-pilot"></a>
+
 ### Original H/HL policy pilot
 
 **Status:** completed. **Version:** original fixed threshold; H versus H OR language warning.
@@ -204,6 +218,7 @@ Interpretation: One game per arm; no precise population effect or within-state O
 Provenance: `workspace:pgg_main_experiment/institution_pilot_run/summary.json`, `workspace:pgg_main_experiment/language_gate_audit/report.json`.
 
 <a id="disclosure"></a>
+
 ### Full versus coarse rule disclosure
 
 **Status:** completed. **Version:** disclosure diagnostic; distinct from main H/HL arms.
@@ -220,6 +235,7 @@ Interpretation: Two games per disclosure; disclosure changes the known policy pa
 Provenance: `external_outputs:pgg_disclosure_20261124/native_run/analysis.json`.
 
 <a id="negotiation-preparation"></a>
+
 ### Negotiation and private contingent reports
 
 **Status:** screening. **Version:** random continuation repair family; delta=0.8.
@@ -235,6 +251,7 @@ Interpretation: Reports are nonbinding outputs, not access to hidden intent. Tar
 Provenance: `workspace:pgg_repair_experiment/native_preparation_analysis/findings.json`.
 
 <a id="negotiated-continuations"></a>
+
 ### Complete negotiated ON/OFF continuations
 
 **Status:** completed. **Version:** random continuation repair family; first new round ON/OFF only.
@@ -251,6 +268,7 @@ Interpretation: Four fixed states, one sampled path per condition; not an exact 
 Provenance: `workspace:pgg_repair_experiment/continuation_stage/analysis/findings.json`, `workspace:pgg_repair_experiment/tail_completion/analysis/findings.json`.
 
 <a id="public-private-control"></a>
+
 ### Public negotiation versus private preparation
 
 **Status:** completed. **Version:** random continuation; common numeric-report procedure.
@@ -268,6 +286,7 @@ Interpretation: Communication treatment includes a common reporting procedure; r
 Provenance: `workspace:pgg_repair_experiment/initial_negotiation_control/execution_001/analysis/findings.json`, `workspace:pgg_repair_experiment/initial_negotiation_control/round_two_001/recovery_001/analysis/findings.json`.
 
 <a id="noise-forecast-screen"></a>
+
 ### Noisy-record policy forecast screen
 
 **Status:** screening. **Version:** misrecord risk epsilon=0.10; developer screen.
@@ -284,6 +303,7 @@ Interpretation: Forecasts are not measured punishment effects. Coded summaries c
 Provenance: `workspace:pgg_repair_experiment/minimal_monitoring_noise_design_001/execution_analysis_001/findings.json`.
 
 <a id="noise-behavior-calibration"></a>
+
 ### Noisy-record first-round behavior calibration
 
 **Status:** screening. **Version:** misrecord risk; first-round only.
@@ -300,6 +320,7 @@ Interpretation: First round only; six paths remain paused. Expected risk cost is
 Provenance: `workspace:pgg_repair_experiment/minimal_monitoring_noise_design_001/behavior_calibration_design_001/execution_001/analysis/findings.json`.
 
 <a id="noise-state-expansion"></a>
+
 ### Noisy-record state coverage expansion
 
 **Status:** completed. **Version:** misrecord risk; validation expansion.
@@ -316,6 +337,7 @@ Interpretation: Four exploratory clusters; many branches and returns do not add 
 Provenance: `workspace:pgg_repair_experiment/minimal_monitoring_noise_design_001/state_coverage_expansion_001/recovery_001/analysis_001/findings.json`.
 
 <a id="constructed-breach"></a>
+
 ### Constructed breach-history diagnostic
 
 **Status:** completed. **Version:** misrecord risk; constructed hypothetical history.
@@ -332,6 +354,7 @@ Interpretation: The breach history was constructed, not a naturally occurring ag
 Provenance: `workspace:pgg_repair_experiment/mechanism_diagnosis_002/execution_001/recovery_002/analysis_001/findings.json`.
 
 <a id="high-reasoning-screen"></a>
+
 ### Higher-reasoning behavior screen
 
 **Status:** screening. **Version:** high player reasoning; low institution/coding.
@@ -348,6 +371,7 @@ Interpretation: Only four branches naturally ended; 12 tails remain paused. This
 Provenance: `workspace:pgg_repair_experiment/mechanism_review_003/execution_001/analysis_001/findings.json`.
 
 <a id="live-institution-development"></a>
+
 ### Live institution deployment diagnostic
 
 **Status:** completed. **Version:** live institution; random continuation development.
@@ -364,6 +388,7 @@ Interpretation: Two development environments, not confirmatory generalization. S
 Provenance: `workspace:pgg_repair_experiment/deployment_pilot_design_007/execution_001/credential_recovery_001/analysis_001/findings.json`.
 
 <a id="theory-audits"></a>
+
 ### Repeated-game and private-value theory audits
 
 **Status:** completed. **Version:** exact theory and inactive candidate extensions.
@@ -380,6 +405,7 @@ Interpretation: The private-value and revised-horizon extensions were not run as
 Provenance: `workspace:pgg_repair_experiment/full_mechanism_audit_005/EXACT_RESULTS.json`, `workspace:pgg_repair_experiment/continuation_equilibrium_006/EXACT_RESULTS.json`, `workspace:pgg_repair_experiment/mechanism_screen_008/CANDIDATE_EXACT_CHECKS.json`, `workspace:pgg_repair_experiment/full_main_design_010/EXACT_CHECKS.json`, `workspace:pgg_repair_experiment/theory_novelty_completion_011/EXACT_CHECKS.json`.
 
 <a id="structured-format-proposals"></a>
+
 ### Structured communication and language-policy proposals
 
 **Status:** planned. **Version:** prepared, superseded by later focused diagnostics.
@@ -395,6 +421,7 @@ Interpretation: No structured-only communication effect or language-policy impro
 Provenance: `workspace:pgg_repair_experiment/structured_protocol_design_001/PLAN.txt`, `workspace:pgg_repair_experiment/original_language_policy_minimal_001/DESIGN_STATUS.json`, `workspace:pgg_language_payoff_bridge_20261126/PLAN_中文.txt`.
 
 <a id="opacity-shelved"></a>
+
 ### Opaque-threshold proposal: withdrawn information claim
 
 **Status:** shelved. **Version:** shelved after information-partition and transport audit.
@@ -411,6 +438,7 @@ Interpretation: This rules out a specific threshold-information argument, not ev
 Provenance: `workspace:pgg_opacity_check/review_20261126/CHECKS.json`, `workspace:pgg_opacity_check/review_20261126/REVIEW_中文.txt`.
 
 <a id="enforcement-demand"></a>
+
 ### Enforcement demand through a monitored language channel
 
 **Status:** completed. **Version:** five-condition fixed sample.
@@ -427,6 +455,7 @@ Interpretation: Two histories differ in disclosure and prior messages; source di
 Provenance: `workspace:pgg_enforcement_demand_run/native_run/analysis/ANALYSIS_VERIFIED.json`, `workspace:pgg_enforcement_demand_run/native_run/RUN_COMPLETION.json`.
 
 <a id="cross-context-audit"></a>
+
 ### Existing-message reference sensitivity
 
 **Status:** completed. **Version:** free local reanalysis; original threshold unchanged.
@@ -443,6 +472,7 @@ Interpretation: This is a post-run fixed-text diagnostic, not new adaptive behav
 Provenance: `workspace:pgg_enforcement_demand_run/native_run/analysis/cross_context_audited.json`.
 
 <a id="reference-inheritance"></a>
+
 ### Reference inheritance and regenerated behavior
 
 **Status:** completed. **Version:** controlled reference inheritance; original threshold.
@@ -459,6 +489,7 @@ Interpretation: Controlled checkpoint contrast, not mediation of the complete H/
 Provenance: `workspace:pgg_reference_inheritance_run/native_run/analysis/PAYOFF_AUDIT_AND_BLOCK_RESULTS.json`, `workspace:pgg_reference_inheritance_run/native_run/FINAL_INDEPENDENT_AUDIT.json`.
 
 <a id="mixed-model-screen"></a>
+
 ### GPT/Qwen same-state punishment screen
 
 **Status:** screening. **Version:** original payoff rule; common round-4 state.
@@ -475,6 +506,7 @@ Interpretation: Current round only, one shared history; six pairs are not six in
 Provenance: `workspace:pgg_mixed_model_preparation_20261126/result_presentation/final/SCIENTIFIC_PAYOFF_AUDIT.json`.
 
 <a id="current-policy"></a>
+
 ### Fresh complete H versus HL policy comparison
 
 **Status:** completed. **Version:** fresh randomized complete-policy pilot; original family.
@@ -492,6 +524,7 @@ Interpretation: This estimates the total announced policy package, not the isola
 Provenance: `workspace:pgg_policy_comparison_preparation_20261127/native_run/PRIMARY_ANALYSIS.json`, `workspace:pgg_policy_comparison_preparation_20261127/native_run/FINAL_INDEPENDENT_AUDIT.json`.
 
 <a id="early-warning"></a>
+
 ### Free out-of-fold early-warning audit
 
 **Status:** completed. **Version:** post-run fixed feature audit; no new behavior.
@@ -508,6 +541,7 @@ Interpretation: Exploratory reuse of already viewed trajectories, with post-fit 
 Provenance: `workspace:pgg_language_early_warning_audit_20261127/RESULTS.json`, `workspace:pgg_language_early_warning_audit_20261127/INDEPENDENT_RESULT_REVIEW.json`, `workspace:pgg_language_early_warning_audit_20261127/POSTFIT_CLARIFICATIONS.json`.
 
 <a id="reference-feedback-preparation"></a>
+
 ### Reference by score-feedback preparation
 
 **Status:** planned. **Version:** inactive prepared follow-up; not current empirical result.
@@ -523,6 +557,7 @@ Interpretation: No adaptive repair, feedback benefit or positive welfare effect 
 Provenance: `workspace:pgg_reference_feedback_preparation_20261127/IDENTIFICATION_REVIEW.json`, `workspace:pgg_reference_feedback_preparation_20261127/ENGINE_OFFLINE_TEST_RECEIPT.json`.
 
 <a id="control-reference-concept"></a>
+
 ### Control rights by reference update: next mechanism question
 
 **Status:** planned_concept. **Version:** planned conceptual mechanism; not a result.
