@@ -31,3 +31,7 @@ This is a static path/content check, not a browser-rendering, external-URL avail
 ## Original research note content update
 
 The root note now retains the original article style and all existing Qwen controls. Its stylesheet is byte-identical to the previous personal-site page. All original anchors and scientific chart functions are retained; the initialization completion handler now restores a linked section after asynchronous chart layout. Latest policy, reference and forecast results appear separately, with their own evidence links. The full study hub is retained at `research.html`; its static UI check reads `research.js`. See `NOTE_CONTENT_CHECK.json` for the content-update checks. Earlier counts above refer to the preceding site snapshot.
+
+## Unified article style and shorter narrative
+
+Both public entries now load the original article stylesheet. Browser inspection found the same Times typography, 21px body and 704px article column. The research registry uses only small functional CSS additions. The note leads with the completed policy comparison; repeated narrative is replaced, and additional measurement diagnostics remain available in an existing expandable block. All prior anchors and interactive controls are preserved. Scientific data, figures and analysis code are unchanged. The current checks are recorded in `NOTE_CONTENT_CHECK.json`.
