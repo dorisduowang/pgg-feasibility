@@ -15,12 +15,12 @@ Both allowed public communication. In this fixed-reference-10 implementation,
 adding the language rule **reduced mean group net earnings by 367.0 tokens
 (21.25%)**, with a negative contrast in every block.
 
-| Full-game outcome, six games per policy | H | H+L |
-| --- | ---: | ---: |
-| Group net earnings, all 15 rounds | 1,727.4 | 1,360.4 |
-| Contribution per player-round | 14.65 | 4.46 |
-| Rounds with punishment active | 0.50 | 6.83 |
-| Actual sanction deductions | 0 | 0 |
+| Full-game outcome, six games per policy |       H |     H+L |
+| --------------------------------------- | ------: | ------: |
+| Group net earnings, all 15 rounds       | 1,727.4 | 1,360.4 |
+| Contribution per player-round           |   14.65 |    4.46 |
+| Rounds with punishment active           |    0.50 |    6.83 |
+| Actual sanction deductions              |       0 |       0 |
 
 The pre-specified exploratory 95% t interval for the six block differences is
 [-566.26, -167.74]. The loss came from lower contributions, not realized
@@ -52,7 +52,8 @@ unexecuted designs. Rule versions and experimental units are kept separate.
 
 ## Explore
 
-- [Interactive project](https://dorisduowang.github.io/pgg-feasibility/)
+- [Illustrated research note](https://dorisduowang.github.io/pgg-feasibility/), preserving the original Qwen interactions with current research updates
+- [Complete study registry](https://dorisduowang.github.io/pgg-feasibility/research.html)
 - [Research overview](docs/overview.md)
 - [Game and analytical benchmarks](docs/theory.md)
 - [Related work](docs/related-work.md)

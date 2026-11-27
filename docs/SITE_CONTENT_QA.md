@@ -27,3 +27,7 @@ The final integration check includes the new root hub and `data/research_registr
 Result: **no blocking local path, syntax, archive-integrity, or private-content issue found in this snapshot.**
 
 This is a static path/content check, not a browser-rendering, external-URL availability, code-execution, or scientific-claims audit. It does not establish that a later concurrent edit is covered.
+
+## Original research note content update
+
+The root note now retains the original article style and all existing Qwen controls. Its stylesheet is byte-identical to the previous personal-site page. All original anchors and scientific chart functions are retained; the initialization completion handler now restores a linked section after asynchronous chart layout. Latest policy, reference and forecast results appear separately, with their own evidence links. The full study hub is retained at `research.html`; its static UI check reads `research.js`. See `NOTE_CONTENT_CHECK.json` for the content-update checks. Earlier counts above refer to the preceding site snapshot.

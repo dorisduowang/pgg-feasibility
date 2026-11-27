@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "old_anchor_ids_preserved": 66,
+  "local_HTML_resources_and_anchors_checked": 60,
+  "missing_resources": [],
+  "CSS_byte_identical_to_previous_Max_page": true,
+  "game_and_chart_functions_unchanged": true,
+  "only_JS_delta": "Restore requested hash scroll after asynchronous figures render",
+  "Qwen_data_unchanged": true,
+  "research_hub_retained": "research.html",
+  "scientific_claim_review": "independent reviewer passed",
+  "new_model_or_scorer_calls": 0
+}
