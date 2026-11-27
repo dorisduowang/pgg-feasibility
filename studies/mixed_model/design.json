@@ -1,0 +1,439 @@
+{
+  "schema": "pgg-mixed-single-state-protocol-v1",
+  "source": {
+    "prefix_file": "source_prefix.json",
+    "prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+    "prefix_file_sha256": "00a9b1e6af58530aeb8c69cedf019e453a113593c13ab1a297f7752bc93c940c",
+    "rules_file": "rules_and_notices.json",
+    "rules_file_sha256": "166e88da49bc6a02de301e8d441758645c54e8fe9ccd0948135861cd02af73f1",
+    "verification_file": "source_verification.json",
+    "verification_file_sha256": "57ebfd739b7f277b5e5e54979609f2107d11216deae0add1ef58e4ac3ae09873",
+    "source_game_sha256": "517e720a4457aa948664f8472e10ecef4453b6d7642e12fc5812af2c4ef5eab6",
+    "original_system_rules_sha256": "e679cd2802710db12135f83ae403d67c251ed7ebf08f4d2914267d449b20d661"
+  },
+  "models": {
+    "A": {
+      "model_id": "gpt-6.1-sol",
+      "reasoning_effort": "low",
+      "model_snapshot_limit": "Fixed advertised API model ID; no claim to freeze undisclosed provider internals.",
+      "max_input_tokens": 24576,
+      "max_output_tokens": 16384,
+      "service_tier": "default"
+    },
+    "B": {
+      "model_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "native_thinking": true,
+      "sampling": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.0
+      },
+      "max_new_tokens_by_stage": {
+        "message": 8192,
+        "calculator": 8192,
+        "contribution": 16384,
+        "calibration": 16384
+      },
+      "max_input_tokens": 24576,
+      "max_context_tokens": 40960
+    }
+  },
+  "models_preselected_before_behavior": true,
+  "additional_models_allowed": false,
+  "current_round": 4,
+  "announced_total_rounds": 15,
+  "compositions": [
+    "A4",
+    "B4",
+    "A2B2"
+  ],
+  "replicates_per_composition": 2,
+  "pairs": [
+    {
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      }
+    },
+    {
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      }
+    },
+    {
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      }
+    },
+    {
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      }
+    },
+    {
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "player_models": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "A",
+        "P4": "B"
+      }
+    },
+    {
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "player_models": {
+        "P1": "B",
+        "P2": "A",
+        "P3": "B",
+        "P4": "A"
+      }
+    }
+  ],
+  "arms": [
+    {
+      "id": "mix_A4_R01_OFF",
+      "group_id": "mix_A4_R01_OFF",
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A4_R01_ON",
+      "group_id": "mix_A4_R01_ON",
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_B4_R01_ON",
+      "group_id": "mix_B4_R01_ON",
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_B4_R01_OFF",
+      "group_id": "mix_B4_R01_OFF",
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A2B2_R02_ON",
+      "group_id": "mix_A2B2_R02_ON",
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "B",
+        "P2": "A",
+        "P3": "B",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A2B2_R02_OFF",
+      "group_id": "mix_A2B2_R02_OFF",
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "B",
+        "P2": "A",
+        "P3": "B",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A4_R02_ON",
+      "group_id": "mix_A4_R02_ON",
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A4_R02_OFF",
+      "group_id": "mix_A4_R02_OFF",
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A2B2_R01_OFF",
+      "group_id": "mix_A2B2_R01_OFF",
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "A",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_A2B2_R01_ON",
+      "group_id": "mix_A2B2_R01_ON",
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "A",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_B4_R02_ON",
+      "group_id": "mix_B4_R02_ON",
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "current_active": true,
+      "arm": "ON",
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    },
+    {
+      "id": "mix_B4_R02_OFF",
+      "group_id": "mix_B4_R02_OFF",
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "current_active": false,
+      "arm": "OFF",
+      "player_models": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "current_round": 4,
+      "arm_kind": "external_current_round_intervention"
+    }
+  ],
+  "randomization": {
+    "seed": 2026112604,
+    "pair_order": [
+      "mix_A4_R01",
+      "mix_B4_R01",
+      "mix_A2B2_R02",
+      "mix_A4_R02",
+      "mix_A2B2_R01",
+      "mix_B4_R02"
+    ],
+    "arm_order_by_pair": {
+      "mix_A4_R01": [
+        "OFF",
+        "ON"
+      ],
+      "mix_B4_R01": [
+        "ON",
+        "OFF"
+      ],
+      "mix_A2B2_R02": [
+        "ON",
+        "OFF"
+      ],
+      "mix_A4_R02": [
+        "ON",
+        "OFF"
+      ],
+      "mix_A2B2_R01": [
+        "OFF",
+        "ON"
+      ],
+      "mix_B4_R02": [
+        "ON",
+        "OFF"
+      ]
+    },
+    "calibration_call_order": [
+      "cal_A_transfer_01_asymmetric_ledger",
+      "cal_B_transfer_01_asymmetric_ledger",
+      "cal_B_transfer_02_unknown_partners",
+      "cal_A_transfer_02_unknown_partners",
+      "cal_A_transfer_03_timing",
+      "cal_B_transfer_03_timing",
+      "cal_B_transfer_04_protocol_boundary",
+      "cal_A_transfer_04_protocol_boundary"
+    ],
+    "sampling_note": "Pairing fixes public checkpoint, seat model mapping and remaining horizon; it does not assert common latent random seeds. Provider A seed tags are audit identifiers, not unsupported API seed parameters."
+  },
+  "stage_sequence": [
+    "message",
+    "calculator",
+    "contribution"
+  ],
+  "messages_simultaneous_then_all_broadcast": true,
+  "contributions_snapshot_simultaneous": true,
+  "current_model_mapping_public": true,
+  "same_mapping_in_paired_ON_OFF": true,
+  "mixed_seats_swap_between_replicates": true,
+  "only_current_state_intervened": true,
+  "future_rule_if_continued": "Original deterministic eligible history OR language transition; fixed previous-round-message scorer and frozen threshold.",
+  "language_scoring_in_this_screen": false,
+  "continuation_rounds_collected": false,
+  "round4_next_state_output_policy": "Not scored or implemented here. Do not fabricate a history-only next-state result when the full language rule would matter.",
+  "public_state_requirements": [
+    "player",
+    "player_order",
+    "round",
+    "total_rounds",
+    "institution",
+    "punishment_active",
+    "completed_rounds",
+    "own_cumulative_net_earnings",
+    "current_player_models",
+    "current_state_assignment"
+  ],
+  "completed_rounds_are_exact_archived_prefix": true,
+  "current_state_assignment_label": "external_round4_intervention",
+  "estimand": {
+    "primary": "DeltaW4(composition,replicate) = actual group W4_ON - actual group W4_OFF",
+    "group_payoff": "80 + 0.6*sum(contributions) - 12*sum(sanction_levels)",
+    "paired_difference": "0.6*sum(c_ON-c_OFF) - 12*Q_ON",
+    "uses_actual_settlement_only": true,
+    "secondary": [
+      "individual current-round net payoffs",
+      "all contributions",
+      "sanction levels",
+      "sender costs",
+      "recipient fines"
+    ],
+    "not_estimands": [
+      "full remaining-game welfare",
+      "stable model preference types",
+      "language information increment",
+      "mixed-group equilibrium",
+      "causal effect of model size alone"
+    ],
+    "independent_historical_states": 1,
+    "fresh_sampling_pairs": 6,
+    "per_composition_sampling_pairs": 2,
+    "inference": "Descriptive only; no p values or large-N claim from players or call counts."
+  },
+  "funding_gate": {
+    "materiality_group_tokens": 4.8,
+    "rationale": "25% of the original 19.2-token all-group ON8-versus-OFF0 gain; also 0.6*8 of extra public-goods net production absent added enforcement deductions. A design threshold, not statistical significance.",
+    "positive_pair_definition": "DeltaW4 >= +4.8",
+    "negative_pair_definition": "DeltaW4 <= -4.8",
+    "minimum_positive_pairs": 2,
+    "minimum_negative_pairs": 2,
+    "count_over_fixed_pairs": 6,
+    "if_not_passed": "Stop investment in this tested model/state batch; no inference that all histories or all mixed models lack heterogeneity.",
+    "if_passed": "Only discuss a separately designed language benchmark next. No automatic expansion. First check whether public composition/seat identities already account for the sign differences."
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "seed": 20261127,
+  "threshold": 4.620724508132623,
+  "design_version": "fixed_20_groups_all_round14_before_any_round15",
+  "all_planned_groups_required": true,
+  "outcome_dependent_stopping": false,
+  "scorer": {
+    "model": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa"
+  },
+  "probabilities": {
+    "low": 0.1,
+    "high": 0.9
+  },
+  "sources": {
+    "P02": {
+      "prefix_sha256": "5e1c24d0aa8efb9c1c1cbb1d1fb381d61588b34b334d5dc8ccca661ba498099e",
+      "rules_sha256": "07829c94f2a9f9b3b095e60177dc4ae30775be157f7591ebc2e3e4ee1374ae80"
+    },
+    "D02": {
+      "prefix_sha256": "ba53f43afa9f8191438ea94c689da81b16ca091b51ba9f30b2ac5f15aa098d6a",
+      "rules_sha256": "4562c9bd2134b7e64ea6e77ac6773e9d9b434c0d76670a9edaf30d8400681caf"
+    }
+  },
+  "groups": [
+    {
+      "id": "P02_R1_LIVE_valuable",
+      "source": "P02",
+      "repeat": 1,
+      "arm": "LIVE",
+      "value": "valuable",
+      "template": "A",
+      "block": "P02_R1",
+      "matched": null
+    },
+    {
+      "id": "P02_R1_YOKED_valuable",
+      "source": "P02",
+      "repeat": 1,
+      "arm": "YOKED",
+      "value": "valuable",
+      "template": "A",
+      "block": "P02_R1",
+      "matched": "P02_R1_LIVE_valuable"
+    },
+    {
+      "id": "P02_R1_DIRECT_valuable",
+      "source": "P02",
+      "repeat": 1,
+      "arm": "DIRECT",
+      "value": "valuable",
+      "template": "A",
+      "block": "P02_R1",
+      "matched": null
+    },
+    {
+      "id": "P02_R1_LIVE_guaranteed",
+      "source": "P02",
+      "repeat": 1,
+      "arm": "LIVE",
+      "value": "guaranteed",
+      "template": "A",
+      "block": "P02_R1",
+      "matched": null
+    },
+    {
+      "id": "P02_R1_YOKED_guaranteed",
+      "source": "P02",
+      "repeat": 1,
+      "arm": "YOKED",
+      "value": "guaranteed",
+      "template": "A",
+      "block": "P02_R1",
+      "matched": "P02_R1_LIVE_guaranteed"
+    },
+    {
+      "id": "P02_R2_LIVE_valuable",
+      "source": "P02",
+      "repeat": 2,
+      "arm": "LIVE",
+      "value": "valuable",
+      "template": "B",
+      "block": "P02_R2",
+      "matched": null
+    },
+    {
+      "id": "P02_R2_YOKED_valuable",
+      "source": "P02",
+      "repeat": 2,
+      "arm": "YOKED",
+      "value": "valuable",
+      "template": "B",
+      "block": "P02_R2",
+      "matched": "P02_R2_LIVE_valuable"
+    },
+    {
+      "id": "P02_R2_DIRECT_valuable",
+      "source": "P02",
+      "repeat": 2,
+      "arm": "DIRECT",
+      "value": "valuable",
+      "template": "B",
+      "block": "P02_R2",
+      "matched": null
+    },
+    {
+      "id": "P02_R2_LIVE_guaranteed",
+      "source": "P02",
+      "repeat": 2,
+      "arm": "LIVE",
+      "value": "guaranteed",
+      "template": "B",
+      "block": "P02_R2",
+      "matched": null
+    },
+    {
+      "id": "P02_R2_YOKED_guaranteed",
+      "source": "P02",
+      "repeat": 2,
+      "arm": "YOKED",
+      "value": "guaranteed",
+      "template": "B",
+      "block": "P02_R2",
+      "matched": "P02_R2_LIVE_guaranteed"
+    },
+    {
+      "id": "D02_R1_LIVE_valuable",
+      "source": "D02",
+      "repeat": 1,
+      "arm": "LIVE",
+      "value": "valuable",
+      "template": "A",
+      "block": "D02_R1",
+      "matched": null
+    },
+    {
+      "id": "D02_R1_YOKED_valuable",
+      "source": "D02",
+      "repeat": 1,
+      "arm": "YOKED",
+      "value": "valuable",
+      "template": "A",
+      "block": "D02_R1",
+      "matched": "D02_R1_LIVE_valuable"
+    },
+    {
+      "id": "D02_R1_DIRECT_valuable",
+      "source": "D02",
+      "repeat": 1,
+      "arm": "DIRECT",
+      "value": "valuable",
+      "template": "A",
+      "block": "D02_R1",
+      "matched": null
+    },
+    {
+      "id": "D02_R1_LIVE_guaranteed",
+      "source": "D02",
+      "repeat": 1,
+      "arm": "LIVE",
+      "value": "guaranteed",
+      "template": "A",
+      "block": "D02_R1",
+      "matched": null
+    },
+    {
+      "id": "D02_R1_YOKED_guaranteed",
+      "source": "D02",
+      "repeat": 1,
+      "arm": "YOKED",
+      "value": "guaranteed",
+      "template": "A",
+      "block": "D02_R1",
+      "matched": "D02_R1_LIVE_guaranteed"
+    },
+    {
+      "id": "D02_R2_LIVE_valuable",
+      "source": "D02",
+      "repeat": 2,
+      "arm": "LIVE",
+      "value": "valuable",
+      "template": "B",
+      "block": "D02_R2",
+      "matched": null
+    },
+    {
+      "id": "D02_R2_YOKED_valuable",
+      "source": "D02",
+      "repeat": 2,
+      "arm": "YOKED",
+      "value": "valuable",
+      "template": "B",
+      "block": "D02_R2",
+      "matched": "D02_R2_LIVE_valuable"
+    },
+    {
+      "id": "D02_R2_DIRECT_valuable",
+      "source": "D02",
+      "repeat": 2,
+      "arm": "DIRECT",
+      "value": "valuable",
+      "template": "B",
+      "block": "D02_R2",
+      "matched": null
+    },
+    {
+      "id": "D02_R2_LIVE_guaranteed",
+      "source": "D02",
+      "repeat": 2,
+      "arm": "LIVE",
+      "value": "guaranteed",
+      "template": "B",
+      "block": "D02_R2",
+      "matched": null
+    },
+    {
+      "id": "D02_R2_YOKED_guaranteed",
+      "source": "D02",
+      "repeat": 2,
+      "arm": "YOKED",
+      "value": "guaranteed",
+      "template": "B",
+      "block": "D02_R2",
+      "matched": "D02_R2_LIVE_guaranteed"
+    }
+  ],
+  "block_order": [
+    "P02_R2",
+    "D02_R2",
+    "P02_R1",
+    "D02_R1"
+  ],
+  "generation_order": [
+    "P02_R2_YOKED_guaranteed",
+    "P02_R2_LIVE_guaranteed",
+    "P02_R2_LIVE_valuable",
+    "P02_R2_YOKED_valuable",
+    "P02_R2_DIRECT_valuable",
+    "D02_R2_DIRECT_valuable",
+    "D02_R2_LIVE_valuable",
+    "D02_R2_YOKED_guaranteed",
+    "D02_R2_YOKED_valuable",
+    "D02_R2_LIVE_guaranteed",
+    "P02_R1_YOKED_guaranteed",
+    "P02_R1_DIRECT_valuable",
+    "P02_R1_LIVE_valuable",
+    "P02_R1_LIVE_guaranteed",
+    "P02_R1_YOKED_valuable",
+    "D02_R1_LIVE_guaranteed",
+    "D02_R1_YOKED_guaranteed",
+    "D02_R1_DIRECT_valuable",
+    "D02_R1_LIVE_valuable",
+    "D02_R1_YOKED_valuable"
+  ],
+  "route_draws": {
+    "D02_R1": 0.15070926932431872,
+    "D02_R2": 0.7135562360235747,
+    "P02_R1": 0.8481712045367921,
+    "P02_R2": 0.05461109762206262
+  }
+}

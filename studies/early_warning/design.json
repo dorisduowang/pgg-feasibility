@@ -1,0 +1,35 @@
+{
+  "exploratory_after_outcomes_seen": true,
+  "source_study": "../current_policy/data.json",
+  "source_arm": "H",
+  "splits": [
+    "game_id",
+    "family"
+  ],
+  "family_is_posthoc_full_action_trajectory": true,
+  "specifications": {
+    "H": "105 public time/current-ON/full contribution-history features",
+    "HN": "H plus 40 current/previous public numeric-mention features",
+    "HNS": "HN plus 64 fixed lexical-count features",
+    "HNS_TEXT": "HNS plus training-fold-only TFIDF word/bigrams, max500,min_df2",
+    "H_LOOKUP": "Training-fold exact public-numeric-state target averages, otherwise H forecasts"
+  },
+  "hyperparameters": {
+    "logistic_C": 1,
+    "logistic_solver": "liblinear",
+    "ridge_alpha": 10,
+    "risk_cutoff": 0.5,
+    "contribution_prediction_clip": [
+      0,
+      80
+    ]
+  },
+  "metric_weighting": "equal game; family holdout does not change weighting to equal-family",
+  "saved_prediction_reproduction_is_stdlib": true,
+  "optional_refit_dependencies": [
+    "numpy",
+    "scipy",
+    "scikit-learn"
+  ],
+  "no_new_structured_private_reports": true
+}

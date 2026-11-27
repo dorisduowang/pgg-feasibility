@@ -1,0 +1,102 @@
+{
+  "schema": "reference-inheritance-v2-prespecified-budget-screen",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "seed": 20261126,
+  "groups": [
+    {
+      "id": "D03_B01_L",
+      "block": "B01",
+      "role": "L",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B01_Y",
+      "block": "B01",
+      "role": "Y",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B02_L",
+      "block": "B02",
+      "role": "L",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B02_Y",
+      "block": "B02",
+      "role": "Y",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B03_L",
+      "block": "B03",
+      "role": "L",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B03_Y",
+      "block": "B03",
+      "role": "Y",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B04_L",
+      "block": "B04",
+      "role": "L",
+      "source": "D03"
+    },
+    {
+      "id": "D03_B04_Y",
+      "block": "B04",
+      "role": "Y",
+      "source": "D03"
+    }
+  ],
+  "block_order": [
+    "B03",
+    "B01",
+    "B02",
+    "B04"
+  ],
+  "first_candidate_donor": {
+    "B01": "Y",
+    "B02": "L",
+    "B03": "Y",
+    "B04": "L"
+  },
+  "reference_draws": {
+    "B01": 0.6393803598353327,
+    "B02": 0.6322626592702454,
+    "B03": 0.29459126371217326,
+    "B04": 0.40812904644812553
+  },
+  "draw14": {
+    "B01": 0.24639102476727226,
+    "B02": 0.7883152971295802,
+    "B03": 0.535926972723387,
+    "B04": 0.9555691224994244
+  },
+  "draw15": {
+    "B01": 0.8535252020175332,
+    "B02": 0.3937544278247693,
+    "B03": 0.3683920576465136,
+    "B04": 0.3713252559624628
+  },
+  "threshold": 4.620724508132623,
+  "scorer": {
+    "model": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "max_context_tokens": 1024,
+    "overlong": "reject_without_truncation"
+  },
+  "source": {
+    "prefix_sha256": "ee82e8985530824be01a7d8eaac99471a897fc539a40f96347700a12b2505a40",
+    "source_game_sha256": "517e720a4457aa948664f8472e10ecef4453b6d7642e12fc5812af2c4ef5eab6",
+    "rules_sha256": "e679cd2802710db12135f83ae403d67c251ed7ebf08f4d2914267d449b20d661",
+    "source_disclosure": "full",
+    "rules_call_count": 180,
+    "all_rules_match": true
+  },
+  "all_four_blocks_required_if_screening_passes": true
+}

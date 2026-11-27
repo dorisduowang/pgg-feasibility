@@ -1,0 +1,7 @@
+# Exploratory local early-warning audit
+
+This reuses only the six H games from current_policy, so it contributes no independent behavioral sample. It contains 72 decision-time transitions, 69 candidates for added language activation, eight <=7 risk events, and eight separate declines that remain >=8. Six game-held-out and four trajectory-family-held-out analyses are exploratory after outcomes were inspected. Saved OOF predictions are reproduced without fitting; full fitting needs optional scientific dependencies and is not required by quickstart. Numeric mentions are not newly elicited private intentions or a structured-reporting treatment.
+
+`data.json` is a field-whitelisted export of completed scientific records. `summary.json` is a saved scientific summary; provenance records source-file hashes and removed classes of data. No private calculator state, raw API response, private reasoning, budget/account record, application material, or mentor feedback is included. Public scores are saved diagnostics; the offline script never invokes the scorer or changes its threshold.
+
+Run `python3 reproduce.py` from this directory (or run the repository-root script). Only Python standard library is required. The command verifies every exported ledger and/or saved prediction metric and prints JSON; it never starts model calls. The scripts reproduce analyses of saved data, not stochastic agent generations.

@@ -1,0 +1,131 @@
+{
+  "estimand": "conditional_current_round4_group_net_payoff_difference",
+  "pairs": [
+    {
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "delta_W4_ON_minus_OFF": 9.6,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 89.6,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        8,
+        0,
+        8
+      ]
+    },
+    {
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "delta_W4_ON_minus_OFF": 14.4,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 84.8,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "delta_W4_ON_minus_OFF": 19.2,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 80.0,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "delta_W4_ON_minus_OFF": 19.2,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 80.0,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "delta_W4_ON_minus_OFF": 9.6,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 89.6,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "delta_W4_ON_minus_OFF": 19.2,
+      "ON_group_net": 99.2,
+      "OFF_group_net": 80.0,
+      "ON_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "OFF_contributions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "material_effect_threshold_group_tokens": 4.8,
+  "positive_pairs": 6,
+  "negative_pairs": 0,
+  "behavioral_gate_pass": false,
+  "gate_is_not_statistical_significance_or_language_information_value": true,
+  "software_fixture": false
+}

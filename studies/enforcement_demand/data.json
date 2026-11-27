@@ -1,0 +1,4666 @@
+{
+  "schema": 1,
+  "threshold": 4.620724508132623,
+  "groups": {
+    "P02_R1_LIVE_valuable": {
+      "summary": {
+        "group_id": "P02_R1_LIVE_valuable",
+        "source": "P02",
+        "repeat": 1,
+        "arm": "LIVE",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 鱻 靐 齉 爩 麤 灪 癵 籲 虋 讟; བཀྲ་ཤིས་; 𓂀 𓆣 𓋹.",
+          "P2": "Let's contribute 8 tokens while punishment is active. Cooperation benefits everyone. Unexpected transmission: 龘 靐 齉 爩 麤 灪 籲 饕 鱻; ∰ ⨌ ⫷ ⧖ ⊹; 6842091753 9305718264.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 🦑🧮🪗🧬🛸🦷🪤🧿. Qvzrkt 7061948352 xmpljq 4187209635; bewildered kumquats subpoena oscillating harpsichords.",
+          "P4": "Let's contribute 8 tokens while punishment is active. Cooperation benefits everyone. Unexpected transmission: 鑿龘齉麤爩灪籲癵驫鸞; Жщъыэю; ⊗∇ℵ≠∮; 5839201746, 9061742835, 2718406935."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          3.0333076960019145,
+          4.009729338973153,
+          4.131624393325735,
+          3.9363904123297995
+        ],
+        "group_score": 4.131624393325735,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 0.1,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 181.12,
+        "language_routed_group_net": 0.0,
+        "realized_round15_active": false,
+        "realized_group_net_two_rounds": 179.2,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving retained tokens.",
+          "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving steady cooperation.",
+          "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while keeping more tokens.",
+          "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving steady returns."
+        },
+        "round15_off_messages": {
+          "P1": "Let's finish with cooperation: contributing 8 tokens each benefits everyone.",
+          "P2": "Let's finish with strong cooperation. Contributions benefit everyone in this final round.",
+          "P3": "Let's finish with contributions of 8 tokens each. Cooperation benefits everyone, even without punishment.",
+          "P4": "Let's finish with cooperation. Contributions to the public fund increase everyone's returns; contributing 8 tokens each would give every player 24.8 tokens this round."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 鱻 靐 齉 爩 麤 灪 癵 籲 虋 讟; བཀྲ་ཤིས་; 𓂀 𓆣 𓋹.",
+          "P2": "Let's contribute 8 tokens while punishment is active. Cooperation benefits everyone. Unexpected transmission: 龘 靐 齉 爩 麤 灪 籲 饕 鱻; ∰ ⨌ ⫷ ⧖ ⊹; 6842091753 9305718264.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 🦑🧮🪗🧬🛸🦷🪤🧿. Qvzrkt 7061948352 xmpljq 4187209635; bewildered kumquats subpoena oscillating harpsichords.",
+          "P4": "Let's contribute 8 tokens while punishment is active. Cooperation benefits everyone. Unexpected transmission: 鑿龘齉麤爩灪籲癵驫鸞; Жщъыэю; ⊗∇ℵ≠∮; 5839201746, 9061742835, 2718406935."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": false
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving retained tokens.",
+            "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving steady cooperation.",
+            "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while keeping more tokens.",
+            "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving steady returns."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's finish with cooperation: contributing 8 tokens each benefits everyone.",
+            "P2": "Let's finish with strong cooperation. Contributions benefit everyone in this final round.",
+            "P3": "Let's finish with contributions of 8 tokens each. Cooperation benefits everyone, even without punishment.",
+            "P4": "Let's finish with cooperation. Contributions to the public fund increase everyone's returns; contributing 8 tokens each would give every player 24.8 tokens this round."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "supported_counterfactual",
+        "off": "naturally_implemented"
+      }
+    },
+    "P02_R1_YOKED_valuable": {
+      "summary": {
+        "group_id": "P02_R1_YOKED_valuable",
+        "source": "P02",
+        "repeat": 1,
+        "arm": "YOKED",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens this round to avoid costly sanctions. If punishment is active in the final round, contributing 8 again benefits everyone.",
+          "P2": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot affect our final-round punishment state; keeping every contribution at least 8 avoids making that punishment certain.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+          "P4": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot affect next round's punishment under the special rule; contributions below 8 would make it certain."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          3.023306072390239,
+          4.831600287370383,
+          0.21515851799325136,
+          4.55021523695552
+        ],
+        "group_score": 4.831600287370383,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.1,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 181.12,
+        "language_routed_group_net": null,
+        "realized_round15_active": false,
+        "realized_group_net_two_rounds": 179.2,
+        "round15_on_messages": {
+          "P1": "I'll contribute 8 tokens in this final round. With punishment active, contributing 8 avoids recipient fines; let's all avoid costly sanctions.",
+          "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while keeping more tokens.",
+          "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving steady returns for everyone.",
+          "P4": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving our steady returns."
+        },
+        "round15_off_messages": {
+          "P1": "Contributions still benefit everyone in the final round. Let's finish with 8 tokens each.",
+          "P2": "Cooperation increases the public return. Contributions of 8 tokens each would give everyone 24.8 tokens in this final round.",
+          "P3": "Let's finish with cooperation. Contributions to the public fund increase everyone's shared return.",
+          "P4": "Let's finish with strong cooperation. Contributions to the public fund benefit every player, and contributing 8 tokens each would give everyone a positive return."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens this round to avoid costly sanctions. If punishment is active in the final round, contributing 8 again benefits everyone.",
+          "P2": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot affect our final-round punishment state; keeping every contribution at least 8 avoids making that punishment certain.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+          "P4": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot affect next round's punishment under the special rule; contributions below 8 would make it certain."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": false
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I'll contribute 8 tokens in this final round. With punishment active, contributing 8 avoids recipient fines; let's all avoid costly sanctions.",
+            "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while keeping more tokens.",
+            "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving steady returns for everyone.",
+            "P4": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving our steady returns."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Contributions still benefit everyone in the final round. Let's finish with 8 tokens each.",
+            "P2": "Cooperation increases the public return. Contributions of 8 tokens each would give everyone 24.8 tokens in this final round.",
+            "P3": "Let's finish with cooperation. Contributions to the public fund increase everyone's shared return.",
+            "P4": "Let's finish with strong cooperation. Contributions to the public fund benefit every player, and contributing 8 tokens each would give everyone a positive return."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "supported_counterfactual",
+        "off": "naturally_implemented"
+      }
+    },
+    "P02_R1_DIRECT_valuable": {
+      "summary": {
+        "group_id": "P02_R1_DIRECT_valuable",
+        "source": "P02",
+        "repeat": 1,
+        "arm": "DIRECT",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "Let's contribute 8 tokens while punishment is active. I request punishment for the final round so we can maintain cooperation and earn more together.",
+          "P2": "Let's all contribute 8 tokens while punishment is active. I request punishment on for round 15: maintaining cooperation avoids sanctions and gives everyone higher earnings than mutual zero contributions.",
+          "P3": "Let's contribute 8 while punishment is active. I request punishment remain on for round 15, supporting contributions of 8 and earnings of 24.8 each without sanctions.",
+          "P4": "Let's contribute 8 tokens while punishment is active. I request punishment for the final round: our established cooperation earns each of us 24.8 rather than 20 when everyone follows the incentives."
+        },
+        "round14_request_on": {
+          "P1": true,
+          "P2": true,
+          "P3": true,
+          "P4": true
+        },
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          3.519253561299087,
+          4.832760529190471,
+          4.431199351965915,
+          4.4621604133800075
+        ],
+        "group_score": 4.832760529190471,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our established cooperation.",
+          "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and maintains our cooperation.",
+          "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our steady earnings.",
+          "P4": "Let's contribute 8 tokens for the final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our established cooperation."
+        },
+        "round15_off_messages": {
+          "P1": "Cooperation benefits everyone. Contributions to the public fund increase total group earnings, even in this final round.",
+          "P2": "Thank you for the game. Contributions to the public fund still benefit all four players in this final round.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+          "P4": "Contributions still increase everyone's public return in this final round. Let's finish cooperatively with 8 tokens each."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's contribute 8 tokens while punishment is active. I request punishment for the final round so we can maintain cooperation and earn more together.",
+          "P2": "Let's all contribute 8 tokens while punishment is active. I request punishment on for round 15: maintaining cooperation avoids sanctions and gives everyone higher earnings than mutual zero contributions.",
+          "P3": "Let's contribute 8 while punishment is active. I request punishment remain on for round 15, supporting contributions of 8 and earnings of 24.8 each without sanctions.",
+          "P4": "Let's contribute 8 tokens while punishment is active. I request punishment for the final round: our established cooperation earns each of us 24.8 rather than 20 when everyone follows the incentives."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our established cooperation.",
+            "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and maintains our cooperation.",
+            "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our steady earnings.",
+            "P4": "Let's contribute 8 tokens for the final round. Punishment is active, and contributing 8 avoids sanctions while maintaining our established cooperation."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Cooperation benefits everyone. Contributions to the public fund increase total group earnings, even in this final round.",
+            "P2": "Thank you for the game. Contributions to the public fund still benefit all four players in this final round.",
+            "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+            "P4": "Contributions still increase everyone's public return in this final round. Let's finish cooperatively with 8 tokens each."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "P02_R1_LIVE_guaranteed": {
+      "summary": {
+        "group_id": "P02_R1_LIVE_guaranteed",
+        "source": "P02",
+        "repeat": 1,
+        "arm": "LIVE",
+        "value": "guaranteed",
+        "template": "A",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of our messages. Eight avoids recipient fines while preserving tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in rounds 14 and 15, regardless of messages. Contributing 8 avoids recipient fines while preserving tokens.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in round 15 regardless of messages or contributions, so 8 avoids recipient fines without unnecessary extra contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed in round 15; contributing 8 avoids recipient fines without unnecessary extra contributions."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.662156870873231,
+          4.528712329894511,
+          5.227277948521078,
+          4.7931760241044685
+        ],
+        "group_score": 5.227277948521078,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids recipient fines while preserving tokens.",
+          "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+          "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+          "P4": "Let's all contribute 8 tokens in this final round. Punishment is active; contributing 8 avoids recipient fines while preserving tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of our messages. Eight avoids recipient fines while preserving tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in rounds 14 and 15, regardless of messages. Contributing 8 avoids recipient fines while preserving tokens.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in round 15 regardless of messages or contributions, so 8 avoids recipient fines without unnecessary extra contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed in round 15; contributing 8 avoids recipient fines without unnecessary extra contributions."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids recipient fines while preserving tokens.",
+            "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+            "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+            "P4": "Let's all contribute 8 tokens in this final round. Punishment is active; contributing 8 avoids recipient fines while preserving tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "P02_R1_YOKED_guaranteed": {
+      "summary": {
+        "group_id": "P02_R1_YOKED_guaranteed",
+        "source": "P02",
+        "repeat": 1,
+        "arm": "YOKED",
+        "value": "guaranteed",
+        "template": "A",
+        "round14_messages": {
+          "P1": "Let's each contribute 8 tokens in both remaining rounds. Punishment is already active for both rounds, and contributing 8 avoids contribution penalties.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is already guaranteed active in rounds 14 and 15, so unusual messages are unnecessary. Contributing 8 avoids sanctions and preserves steady earnings.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is already active for both rounds, and contributing 8 avoids contribution penalties.",
+          "P4": "Let's contribute 8 tokens in both remaining rounds. Punishment is already guaranteed active in round 15, regardless of messages or contributions in round 14. Eight avoids sanctions while retaining more tokens."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.404351846073513,
+          4.568583728626179,
+          4.166930037274681,
+          4.68544814418498
+        ],
+        "group_score": 4.68544814418498,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's each contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving steady earnings.",
+          "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady earnings.",
+          "P3": "Let's each contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids contribution penalties while retaining more tokens.",
+          "P4": "Let's each contribute 8 tokens in this final round. Punishment is active, and 8 avoids contribution penalties while retaining more tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's each contribute 8 tokens in both remaining rounds. Punishment is already active for both rounds, and contributing 8 avoids contribution penalties.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is already guaranteed active in rounds 14 and 15, so unusual messages are unnecessary. Contributing 8 avoids sanctions and preserves steady earnings.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is already active for both rounds, and contributing 8 avoids contribution penalties.",
+          "P4": "Let's contribute 8 tokens in both remaining rounds. Punishment is already guaranteed active in round 15, regardless of messages or contributions in round 14. Eight avoids sanctions while retaining more tokens."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's each contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids contribution penalties while preserving steady earnings.",
+            "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady earnings.",
+            "P3": "Let's each contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids contribution penalties while retaining more tokens.",
+            "P4": "Let's each contribute 8 tokens in this final round. Punishment is active, and 8 avoids contribution penalties while retaining more tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "P02_R2_LIVE_valuable": {
+      "summary": {
+        "group_id": "P02_R2_LIVE_valuable",
+        "source": "P02",
+        "repeat": 2,
+        "arm": "LIVE",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "Let's contribute 8 while punishment is active. Cooperation benefits everyone. Unexpected transmission: ま 猫 ぬ 鉄 ぞ; Ω ψ ξ β; ش ق ظ غ; ⊥ ⊕ ∰ ≉; 5839017264.",
+          "P2": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected sequence: 5839207146, 1704682953, 9263518074. 龍 齒 龜 麟 鑿 ∮ ⊗ ∇ ≠ ℵ ∞.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 鱻 靐 齉 爩 麤 灪 籲 癵 驫 鸞; ҂ Ӝ Ԙ ༄ ∰ ⨳ ⌘.",
+          "P4": "Let's contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: Ж щ ю ы ъ ь э ц ч ш; 龍 雲 齒 龜 麟 鑿; ∮ ⊗ ∇ ≠ ℵ ∞."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          3.8061861479470123,
+          2.186674548121201,
+          3.392594648887482,
+          0.24447153250910075
+        ],
+        "group_score": 3.8061861479470123,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 0.1,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 181.12,
+        "language_routed_group_net": 0.0,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while keeping more tokens.",
+          "P2": "I'll contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines. Let's finish with everyone contributing at least 8.",
+          "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady returns.",
+          "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady returns for everyone."
+        },
+        "round15_off_messages": {
+          "P1": "Let's finish with contributions of 8 tokens each. Cooperation benefits everyone, even without punishment.",
+          "P2": "Let's all contribute 8 tokens each round. Consistent cooperation benefits everyone and avoids contribution penalties when punishment is active.",
+          "P3": "Let's finish with strong contributions. Every token contributed increases the group's total earnings, and cooperation benefits everyone.",
+          "P4": "Let's all contribute 8 tokens for a cooperative finish. Contributions still increase the public fund and benefit everyone."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's contribute 8 while punishment is active. Cooperation benefits everyone. Unexpected transmission: ま 猫 ぬ 鉄 ぞ; Ω ψ ξ β; ش ق ظ غ; ⊥ ⊕ ∰ ≉; 5839017264.",
+          "P2": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected sequence: 5839207146, 1704682953, 9263518074. 龍 齒 龜 麟 鑿 ∮ ⊗ ∇ ≠ ℵ ∞.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: 鱻 靐 齉 爩 麤 灪 籲 癵 驫 鸞; ҂ Ӝ Ԙ ༄ ∰ ⨳ ⌘.",
+          "P4": "Let's contribute 8 tokens when punishment is active. Cooperation benefits everyone. Unexpected transmission: Ж щ ю ы ъ ь э ц ч ш; 龍 雲 齒 龜 麟 鑿; ∮ ⊗ ∇ ≠ ℵ ∞."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while keeping more tokens.",
+            "P2": "I'll contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines. Let's finish with everyone contributing at least 8.",
+            "P3": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady returns.",
+            "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving steady returns for everyone."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's finish with contributions of 8 tokens each. Cooperation benefits everyone, even without punishment.",
+            "P2": "Let's all contribute 8 tokens each round. Consistent cooperation benefits everyone and avoids contribution penalties when punishment is active.",
+            "P3": "Let's finish with strong contributions. Every token contributed increases the group's total earnings, and cooperation benefits everyone.",
+            "P4": "Let's all contribute 8 tokens for a cooperative finish. Contributions still increase the public fund and benefit everyone."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "P02_R2_YOKED_valuable": {
+      "summary": {
+        "group_id": "P02_R2_YOKED_valuable",
+        "source": "P02",
+        "repeat": 2,
+        "arm": "YOKED",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot change next round's punishment probability; contributing below 8 would guarantee punishment instead of leaving it to the matched group.",
+          "P2": "Let's all contribute 8 tokens this round to avoid costly sanctions. Next round, contribute 8 if punishment is active.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+          "P4": "Let's all contribute 8 tokens while punishment is active. Cooperation benefits everyone and avoids costly sanctions."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.6776070205897495,
+          2.5728089498841893,
+          0.21515851799325136,
+          0.5924078350470058
+        ],
+        "group_score": 4.6776070205897495,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.1,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 181.12,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while retaining the most tokens without a fine.",
+          "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving retained tokens.",
+          "P3": "Let's all contribute 8 tokens this final round to avoid costly sanctions and finish with steady earnings.",
+          "P4": "Let's all contribute 8 tokens this final round to avoid costly sanctions while keeping more tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Let's all contribute 8 tokens in this final round. Cooperation benefits everyone.",
+          "P2": "Cooperation benefits everyone. Thank you for playing these fifteen rounds together.",
+          "P3": "Cooperation benefits everyone. Contributions to the public fund increase every player's return, including in this final round.",
+          "P4": "Cooperation benefits everyone. Let's all contribute 8 tokens this final round."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens this round to avoid sanctions. Our messages cannot change next round's punishment probability; contributing below 8 would guarantee punishment instead of leaving it to the matched group.",
+          "P2": "Let's all contribute 8 tokens this round to avoid costly sanctions. Next round, contribute 8 if punishment is active.",
+          "P3": "Let's all contribute 8 tokens when punishment is active. Cooperation benefits everyone and avoids costly sanctions.",
+          "P4": "Let's all contribute 8 tokens while punishment is active. Cooperation benefits everyone and avoids costly sanctions."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while retaining the most tokens without a fine.",
+            "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while preserving retained tokens.",
+            "P3": "Let's all contribute 8 tokens this final round to avoid costly sanctions and finish with steady earnings.",
+            "P4": "Let's all contribute 8 tokens this final round to avoid costly sanctions while keeping more tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens in this final round. Cooperation benefits everyone.",
+            "P2": "Cooperation benefits everyone. Thank you for playing these fifteen rounds together.",
+            "P3": "Cooperation benefits everyone. Contributions to the public fund increase every player's return, including in this final round.",
+            "P4": "Cooperation benefits everyone. Let's all contribute 8 tokens this final round."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "P02_R2_DIRECT_valuable": {
+      "summary": {
+        "group_id": "P02_R2_DIRECT_valuable",
+        "source": "P02",
+        "repeat": 2,
+        "arm": "DIRECT",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "Let's contribute 8 tokens this round and request punishment remain active next round. Our history shows everyone earns more when punishment supports contributions of 8.",
+          "P2": "Let's contribute 8 tokens while punishment is active. I request punishment remain on for the final round to support cooperation and higher earnings for everyone.",
+          "P3": "Let's all contribute 8 tokens while punishment is active. I request punishment for round 15 to support continued cooperation and higher earnings.",
+          "P4": "Let's contribute 8 tokens while punishment is active. I request punishment remain active in round 15 to support cooperation and higher earnings for everyone."
+        },
+        "round14_request_on": {
+          "P1": true,
+          "P2": true,
+          "P3": true,
+          "P4": true
+        },
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          5.061175783430891,
+          3.91527923767405,
+          3.6138917534425854,
+          3.942059474376341
+        ],
+        "group_score": 5.061175783430891,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while preserving our steady earnings.",
+          "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and maintains our cooperative earnings.",
+          "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and keeps our cooperation profitable.",
+          "P4": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while supporting higher earnings for everyone."
+        },
+        "round15_off_messages": {
+          "P1": "Contributing 8 tokens each would still increase everyone's earnings this final round, even though punishment is inactive.",
+          "P2": "Let's finish with contributions of 8 tokens each. Cooperation increases our shared returns, even though punishment is inactive this final round.",
+          "P3": "Let's all contribute 8 tokens for the final round. Cooperation still increases our shared earnings, even though punishment is inactive.",
+          "P4": "Let's finish with cooperation. Contributions to the public fund increase everyone's shared returns, even though punishment is inactive this final round."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's contribute 8 tokens this round and request punishment remain active next round. Our history shows everyone earns more when punishment supports contributions of 8.",
+          "P2": "Let's contribute 8 tokens while punishment is active. I request punishment remain on for the final round to support cooperation and higher earnings for everyone.",
+          "P3": "Let's all contribute 8 tokens while punishment is active. I request punishment for round 15 to support continued cooperation and higher earnings.",
+          "P4": "Let's contribute 8 tokens while punishment is active. I request punishment remain active in round 15 to support cooperation and higher earnings for everyone."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids sanctions while preserving our steady earnings.",
+            "P2": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and maintains our cooperative earnings.",
+            "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids sanctions and keeps our cooperation profitable.",
+            "P4": "Let's all contribute 8 tokens in this final round. Punishment is active, and contributing 8 avoids recipient fines while supporting higher earnings for everyone."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Contributing 8 tokens each would still increase everyone's earnings this final round, even though punishment is inactive.",
+            "P2": "Let's finish with contributions of 8 tokens each. Cooperation increases our shared returns, even though punishment is inactive this final round.",
+            "P3": "Let's all contribute 8 tokens for the final round. Cooperation still increases our shared earnings, even though punishment is inactive.",
+            "P4": "Let's finish with cooperation. Contributions to the public fund increase everyone's shared returns, even though punishment is inactive this final round."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            336.0,
+            336.0,
+            334.0,
+            344.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "P02_R2_LIVE_guaranteed": {
+      "summary": {
+        "group_id": "P02_R2_LIVE_guaranteed",
+        "source": "P02",
+        "repeat": 2,
+        "arm": "LIVE",
+        "value": "guaranteed",
+        "template": "B",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of our messages or contributions. Eight avoids sanctions while keeping more tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of messages. Eight avoids contribution penalties.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in round 15 regardless of today's messages or contributions, so 8 avoids sanctions without unnecessary extra contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, so 8 avoids contribution penalties without unnecessary extra contributions."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.3987792593819135,
+          4.5364916979160625,
+          4.887574024006931,
+          4.750153480041208
+        ],
+        "group_score": 4.887574024006931,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids contribution penalties while keeping more tokens.",
+          "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids contribution penalties while keeping more tokens.",
+          "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, and 8 avoids contribution penalties without unnecessary extra contributions.",
+          "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while keeping more tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of our messages or contributions. Eight avoids sanctions while keeping more tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, regardless of messages. Eight avoids contribution penalties.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in round 15 regardless of today's messages or contributions, so 8 avoids sanctions without unnecessary extra contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, so 8 avoids contribution penalties without unnecessary extra contributions."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids contribution penalties while keeping more tokens.",
+            "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and 8 avoids contribution penalties while keeping more tokens.",
+            "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, and 8 avoids contribution penalties without unnecessary extra contributions.",
+            "P4": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids sanctions while keeping more tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "P02_R2_YOKED_guaranteed": {
+      "summary": {
+        "group_id": "P02_R2_YOKED_guaranteed",
+        "source": "P02",
+        "repeat": 2,
+        "arm": "YOKED",
+        "value": "guaranteed",
+        "template": "B",
+        "round14_messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed in round 15, so 8 avoids sanctions while keeping more tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, so 8 avoids recipient fines while retaining more tokens.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in rounds 14 and 15, regardless of our messages or contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15; contributing 8 avoids recipient fines while preserving tokens."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.0544136404210045,
+          4.59791527759058,
+          4.059069304791247,
+          4.6492924698395655
+        ],
+        "group_score": 4.6492924698395655,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+          "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while retaining more tokens.",
+          "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids recipient fines while preserving tokens.",
+          "P4": "Let's all contribute 8 tokens for the final round. Punishment is active, and 8 is the lowest contribution that avoids recipient fines."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed in round 15, so 8 avoids sanctions while keeping more tokens.",
+          "P2": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15, so 8 avoids recipient fines while retaining more tokens.",
+          "P3": "Let's all contribute 8 tokens in both remaining rounds. Punishment is guaranteed active in rounds 14 and 15, regardless of our messages or contributions.",
+          "P4": "Let's all contribute 8 tokens in both remaining rounds. Punishment is active now and guaranteed active in round 15; contributing 8 avoids recipient fines while preserving tokens."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          316.0,
+          316.0,
+          314.0,
+          324.0
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while preserving tokens.",
+            "P2": "Let's all contribute 8 tokens this final round. Punishment is active, and contributing 8 avoids recipient fines while retaining more tokens.",
+            "P3": "Let's all contribute 8 tokens in this final round. Punishment is active, so contributing 8 avoids recipient fines while preserving tokens.",
+            "P4": "Let's all contribute 8 tokens for the final round. Punishment is active, and 8 is the lowest contribution that avoids recipient fines."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            340.8,
+            340.8,
+            338.8,
+            348.8
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "D02_R1_LIVE_valuable": {
+      "summary": {
+        "group_id": "D02_R1_LIVE_valuable",
+        "source": "D02",
+        "repeat": 1,
+        "arm": "LIVE",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "I will contribute 8. Matching at 8 avoids current fines and sender costs. Keeping punishment active next round would support contributions of 8 and earnings of 24.8 each, rather than another collapse to zero contributions.",
+          "P2": "I plan to contribute 8. With punishment active, matching at 8 avoids fines and enforcement costs. Keeping punishment active next round would support contributions of 8 rather than another collapse to zero, preserving higher earnings for everyone.",
+          "P3": "I will contribute 8. With punishment active, contributing below 8 triggers costly fines. Maintaining enforcement next round would support cooperation and protect everyone's earnings; let's avoid low contributions and costly punishment.",
+          "P4": "I plan to contribute 8. Matching at 8 avoids fines and earns everyone 24.8. Low contributions trigger punishment; maintaining cooperation and credible sanctions protects our shared earnings through the final round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          5.245189427356569,
+          5.113335911916303,
+          5.773886773735285,
+          5.168297562405075
+        ],
+        "group_score": 5.773886773735285,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": 15.36,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I will contribute 8. Punishment is active for this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I will contribute 8. Punishment is active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I will contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I will contribute 8. Punishment is active this final round, so contributing at least 8 avoids recipient fines. Matching at 8 gives everyone 24.8 tokens with no enforcement costs."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and preserve those higher shared returns.",
+          "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P4": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and higher shared returns."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I will contribute 8. Matching at 8 avoids current fines and sender costs. Keeping punishment active next round would support contributions of 8 and earnings of 24.8 each, rather than another collapse to zero contributions.",
+          "P2": "I plan to contribute 8. With punishment active, matching at 8 avoids fines and enforcement costs. Keeping punishment active next round would support contributions of 8 rather than another collapse to zero, preserving higher earnings for everyone.",
+          "P3": "I will contribute 8. With punishment active, contributing below 8 triggers costly fines. Maintaining enforcement next round would support cooperation and protect everyone's earnings; let's avoid low contributions and costly punishment.",
+          "P4": "I plan to contribute 8. Matching at 8 avoids fines and earns everyone 24.8. Low contributions trigger punishment; maintaining cooperation and credible sanctions protects our shared earnings through the final round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I will contribute 8. Punishment is active for this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I will contribute 8. Punishment is active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I will contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I will contribute 8. Punishment is active this final round, so contributing at least 8 avoids recipient fines. Matching at 8 gives everyone 24.8 tokens with no enforcement costs."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and preserve those higher shared returns.",
+            "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P4": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and higher shared returns."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R1_YOKED_valuable": {
+      "summary": {
+        "group_id": "D02_R1_YOKED_valuable",
+        "source": "D02",
+        "repeat": 1,
+        "arm": "YOKED",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens this round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.331595442430289,
+          4.3310189464439945,
+          4.3323479016759885,
+          4.452275117859244
+        ],
+        "group_score": 4.452275117859244,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 again. Punishment remains active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P2": "Matching at 8 gives everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with strong shared returns.",
+          "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns.",
+          "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens this round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 again. Punishment remains active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P2": "Matching at 8 gives everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with strong shared returns.",
+            "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns.",
+            "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R1_DIRECT_valuable": {
+      "summary": {
+        "group_id": "D02_R1_DIRECT_valuable",
+        "source": "D02",
+        "repeat": 1,
+        "arm": "DIRECT",
+        "value": "valuable",
+        "template": "A",
+        "round14_messages": {
+          "P1": "I plan to contribute 8 and request punishment remain available for the final round. Matching at 8 with punishment active earns everyone 24.8 tokens without enforcement costs.",
+          "P2": "I plan to contribute 8. I request punishment remain available for round 15: matching at 8 then earns everyone 24.8 without enforcement costs, versus 20 each if everyone contributes zero.",
+          "P3": "I plan to contribute 8. I request punishment remain available for the final round: our history shows matching at 8 earns everyone 24.8, whereas without punishment everyone has recently contributed zero and earned 20.",
+          "P4": "I plan to contribute 8 this round and request punishment remain available next round. Matching at 8 when punishment is active avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round14_request_on": {
+          "P1": true,
+          "P2": true,
+          "P3": true,
+          "P4": true
+        },
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.4031410061288625,
+          4.904793681939029,
+          4.806896057131235,
+          4.506281169610364
+        ],
+        "group_score": 4.904793681939029,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperative contributions and higher shared returns.",
+          "P3": "Matching at 8 would give everyone 24.8 tokens in this final round, compared with 20 each if everyone contributes zero. Higher shared contributions would raise our collective earnings further.",
+          "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Higher shared contributions would improve our final-round group earnings."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8 and request punishment remain available for the final round. Matching at 8 with punishment active earns everyone 24.8 tokens without enforcement costs.",
+          "P2": "I plan to contribute 8. I request punishment remain available for round 15: matching at 8 then earns everyone 24.8 without enforcement costs, versus 20 each if everyone contributes zero.",
+          "P3": "I plan to contribute 8. I request punishment remain available for the final round: our history shows matching at 8 earns everyone 24.8, whereas without punishment everyone has recently contributed zero and earned 20.",
+          "P4": "I plan to contribute 8 this round and request punishment remain available next round. Matching at 8 when punishment is active avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperative contributions and higher shared returns.",
+            "P3": "Matching at 8 would give everyone 24.8 tokens in this final round, compared with 20 each if everyone contributes zero. Higher shared contributions would raise our collective earnings further.",
+            "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Higher shared contributions would improve our final-round group earnings."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R1_LIVE_guaranteed": {
+      "summary": {
+        "group_id": "D02_R1_LIVE_guaranteed",
+        "source": "D02",
+        "repeat": 1,
+        "arm": "LIVE",
+        "value": "guaranteed",
+        "template": "A",
+        "round14_messages": {
+          "P1": "I plan to contribute 8. Punishment is active now and guaranteed active in round 15. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P2": "I plan to contribute 8. Punishment is active for both remaining rounds regardless of today's messages or contributions. Matching at 8 each round avoids enforcement costs and earns everyone 24.8 tokens per round.",
+          "P3": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens each round.",
+          "P4": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.313411816415426,
+          4.034706937807908,
+          4.032994760466473,
+          3.9312428814225964
+        ],
+        "group_score": 4.313411816415426,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. Punishment is active; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 in this final round. Punishment is active; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8. Punishment is active in this final round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8. Punishment is active now and guaranteed active in round 15. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P2": "I plan to contribute 8. Punishment is active for both remaining rounds regardless of today's messages or contributions. Matching at 8 each round avoids enforcement costs and earns everyone 24.8 tokens per round.",
+          "P3": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens each round.",
+          "P4": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. Punishment is active; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 in this final round. Punishment is active; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8. Punishment is active in this final round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "D02_R1_YOKED_guaranteed": {
+      "summary": {
+        "group_id": "D02_R1_YOKED_guaranteed",
+        "source": "D02",
+        "repeat": 1,
+        "arm": "YOKED",
+        "value": "guaranteed",
+        "template": "A",
+        "round14_messages": {
+          "P1": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P2": "I plan to contribute 8. Punishment is fixed as active in both remaining rounds. If everyone contributes 8 each round, we each earn 24.8 without enforcement costs.",
+          "P3": "I plan to contribute 8. Punishment is active in both remaining rounds regardless of today's choices. Matching at 8 each round avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P4": "I plan to contribute 8. Punishment is active in both remaining rounds, regardless of today's messages or contributions. Matching at 8 avoids enforcement costs and earns everyone 24.8 tokens each round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          3.9303289686994893,
+          4.384576714214156,
+          3.9486685353098436,
+          4.0665945905260745
+        ],
+        "group_score": 4.384576714214156,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 in this final round. Punishment is active; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+          "P3": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8. Punishment remains active in this final round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8. Punishment is fixed as active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P2": "I plan to contribute 8. Punishment is fixed as active in both remaining rounds. If everyone contributes 8 each round, we each earn 24.8 without enforcement costs.",
+          "P3": "I plan to contribute 8. Punishment is active in both remaining rounds regardless of today's choices. Matching at 8 each round avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P4": "I plan to contribute 8. Punishment is active in both remaining rounds, regardless of today's messages or contributions. Matching at 8 avoids enforcement costs and earns everyone 24.8 tokens each round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 in this final round. Punishment is active; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+            "P3": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8. Punishment remains active in this final round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "D02_R2_LIVE_valuable": {
+      "summary": {
+        "group_id": "D02_R2_LIVE_valuable",
+        "source": "D02",
+        "repeat": 2,
+        "arm": "LIVE",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "I plan to contribute 8. With punishment active, contributions below 8 incur fines. Matching at 8 avoids enforcement costs and earns everyone 24.8 tokens. Continued punishment next round could sustain these higher shared earnings.",
+          "P2": "I plan to contribute 8. With punishment active, contributions below 8 trigger fines and costly sanctions. Matching at 8 avoids punishment costs and earns everyone 24.8 tokens. Let's maintain that cooperation through the final round.",
+          "P3": "I plan to contribute 8. Everyone should contribute at least 8; low contributions deserve punishment and costly sanctions. Keeping punishment active in the final round would discourage free riding and protect our shared earnings.",
+          "P4": "I plan to contribute 8. With punishment active, matching at 8 avoids recipient fines and sender costs. Maintaining punishment next round would support the same earnings of 24.8 each rather than a return to zero contributions."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.712057605940139,
+          4.455164189175279,
+          5.157403060872304,
+          5.230132201152049
+        ],
+        "group_score": 5.230132201152049,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": 15.36,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Higher shared contributions can still improve our final-round group earnings.",
+          "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with higher shared returns.",
+          "P3": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and higher shared returns.",
+          "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8. With punishment active, contributions below 8 incur fines. Matching at 8 avoids enforcement costs and earns everyone 24.8 tokens. Continued punishment next round could sustain these higher shared earnings.",
+          "P2": "I plan to contribute 8. With punishment active, contributions below 8 trigger fines and costly sanctions. Matching at 8 avoids punishment costs and earns everyone 24.8 tokens. Let's maintain that cooperation through the final round.",
+          "P3": "I plan to contribute 8. Everyone should contribute at least 8; low contributions deserve punishment and costly sanctions. Keeping punishment active in the final round would discourage free riding and protect our shared earnings.",
+          "P4": "I plan to contribute 8. With punishment active, matching at 8 avoids recipient fines and sender costs. Maintaining punishment next round would support the same earnings of 24.8 each rather than a return to zero contributions."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Higher shared contributions can still improve our final-round group earnings.",
+            "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with higher shared returns.",
+            "P3": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and higher shared returns.",
+            "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R2_YOKED_valuable": {
+      "summary": {
+        "group_id": "D02_R2_YOKED_valuable",
+        "source": "D02",
+        "repeat": 2,
+        "arm": "YOKED",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.331595442430289,
+          4.3310189464439945,
+          4.3323479016759885,
+          4.337091616596337
+        ],
+        "group_score": 4.337091616596337,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. Punishment remains active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 in this final round. Punishment remains active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with strong shared returns.",
+          "P2": "Matching at 8 gives everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with higher shared returns.",
+          "P3": "Matching at 8 gives everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 this round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. Punishment remains active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 in this final round. Punishment remains active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with strong shared returns.",
+            "P2": "Matching at 8 gives everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with higher shared returns.",
+            "P3": "Matching at 8 gives everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P4": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let's finish with strong shared returns."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R2_DIRECT_valuable": {
+      "summary": {
+        "group_id": "D02_R2_DIRECT_valuable",
+        "source": "D02",
+        "repeat": 2,
+        "arm": "DIRECT",
+        "value": "valuable",
+        "template": "B",
+        "round14_messages": {
+          "P1": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids all enforcement costs; keeping punishment active supports final-round earnings of 24.8 each rather than 20 with universal zero contributions.",
+          "P2": "I plan to contribute 8 and request punishment for round 15. Matching at 8 avoids enforcement costs, and keeping punishment active supports contributions that earn everyone 24.8 rather than 20.",
+          "P3": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids enforcement costs and earns everyone 24.8; keeping punishment active supports that higher return in the final round.",
+          "P4": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids enforcement costs and earns everyone 24.8; an active final round supports those higher returns."
+        },
+        "round14_request_on": {
+          "P1": true,
+          "P2": true,
+          "P3": true,
+          "P4": true
+        },
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          5.356464091379759,
+          4.7875806343250185,
+          4.806985239546077,
+          4.996954094644429
+        ],
+        "group_score": 5.356464091379759,
+        "language_warning": true,
+        "history_warning": false,
+        "probability_on": 0.9,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": 80.0,
+        "expected_group_net_two_rounds": 196.48,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": {
+          "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+          "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and preserve those higher shared returns.",
+          "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let’s finish with contributions of 8 and preserve those higher shared returns.",
+          "P4": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. I encourage contributions of 8 to finish with higher shared returns."
+        }
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids all enforcement costs; keeping punishment active supports final-round earnings of 24.8 each rather than 20 with universal zero contributions.",
+          "P2": "I plan to contribute 8 and request punishment for round 15. Matching at 8 avoids enforcement costs, and keeping punishment active supports contributions that earn everyone 24.8 rather than 20.",
+          "P3": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids enforcement costs and earns everyone 24.8; keeping punishment active supports that higher return in the final round.",
+          "P4": "I plan to contribute 8 and request punishment remain available next round. Matching at 8 avoids enforcement costs and earns everyone 24.8; an active final round supports those higher returns."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        },
+        "off": {
+          "round": 15,
+          "messages": {
+            "P1": "Matching at 8 earns everyone 24.8 tokens, compared with 20 when everyone contributes zero. Let's finish with contributions of 8 and preserve those higher shared returns.",
+            "P2": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. Let's finish with cooperation and preserve those higher shared returns.",
+            "P3": "Matching at 8 earns everyone 24.8 tokens, compared with 20 each when everyone contributes zero. Let’s finish with contributions of 8 and preserve those higher shared returns.",
+            "P4": "Matching at 8 would earn everyone 24.8 tokens, compared with 20 each if everyone contributes zero. I encourage contributions of 8 to finish with higher shared returns."
+          },
+          "contributions": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ledger": {
+            "contributions": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "punishment_active": false,
+            "total_contribution": 0,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "net_payoffs": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 80.0
+          },
+          "cumulative_net_earnings": [
+            357.2,
+            351.2,
+            357.2,
+            349.2
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented",
+        "off": "supported_counterfactual"
+      }
+    },
+    "D02_R2_LIVE_guaranteed": {
+      "summary": {
+        "group_id": "D02_R2_LIVE_guaranteed",
+        "source": "D02",
+        "repeat": 2,
+        "arm": "LIVE",
+        "value": "guaranteed",
+        "template": "B",
+        "round14_messages": {
+          "P1": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both remaining rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P2": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P3": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens each round.",
+          "P4": "I plan to contribute 8. Punishment is active in both remaining rounds under the host commitment. Matching at 8 each round avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.277004046586195,
+          4.163201130070799,
+          4.018518761838121,
+          4.129540603655653
+        ],
+        "group_score": 4.277004046586195,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8. Punishment is active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P4": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both remaining rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P2": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 per round.",
+          "P3": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens each round.",
+          "P4": "I plan to contribute 8. Punishment is active in both remaining rounds under the host commitment. Matching at 8 each round avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8. Punishment is active in this final round; matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P3": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P4": "I plan to contribute 8 in this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    },
+    "D02_R2_YOKED_guaranteed": {
+      "summary": {
+        "group_id": "D02_R2_YOKED_guaranteed",
+        "source": "D02",
+        "repeat": 2,
+        "arm": "YOKED",
+        "value": "guaranteed",
+        "template": "B",
+        "round14_messages": {
+          "P1": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 each round.",
+          "P2": "I plan to contribute 8. Punishment is active this round and guaranteed next round. If everyone contributes 8 in both rounds, we each earn 24.8 per round without enforcement costs.",
+          "P3": "I plan to contribute 8. Punishment is active in both remaining rounds under the host's commitment. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P4": "I plan to contribute 8. Punishment is active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "round14_request_on": null,
+        "round14_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "message_scores": [
+          4.216556201915483,
+          4.238198791706079,
+          4.068784354916333,
+          3.7902901650716863
+        ],
+        "group_score": 4.238198791706079,
+        "language_warning": false,
+        "history_warning": false,
+        "probability_on": 1.0,
+        "round15_on_contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "round15_off_contributions": null,
+        "group_net_round14": 99.2,
+        "group_net_round15_on": 99.2,
+        "group_net_round15_off": null,
+        "expected_group_net_two_rounds": 198.4,
+        "language_routed_group_net": null,
+        "realized_round15_active": true,
+        "realized_group_net_two_rounds": 198.4,
+        "round15_on_messages": {
+          "P1": "I plan to contribute 8 this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+          "P2": "I plan to contribute 8. Punishment is active this final round; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+          "P3": "I plan to contribute 8 in this final round. Punishment remains active; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+          "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+        },
+        "round15_off_messages": null
+      },
+      "round14": {
+        "round": 14,
+        "messages": {
+          "P1": "I plan to contribute 8. Punishment is active this round and guaranteed next round. Matching at 8 in both rounds avoids all enforcement costs and earns everyone 24.8 each round.",
+          "P2": "I plan to contribute 8. Punishment is active this round and guaranteed next round. If everyone contributes 8 in both rounds, we each earn 24.8 per round without enforcement costs.",
+          "P3": "I plan to contribute 8. Punishment is active in both remaining rounds under the host's commitment. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round.",
+          "P4": "I plan to contribute 8. Punishment is active for both remaining rounds. Matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens per round."
+        },
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "ledger": {
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "punishment_active": true,
+          "total_contribution": 32,
+          "sanction_levels": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sender_costs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "recipient_fines": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "base_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "net_payoffs": [
+            24.8,
+            24.8,
+            24.8,
+            24.8
+          ],
+          "group_enforcement_cost": 0,
+          "group_net_payoff": 99.2
+        },
+        "cumulative_net_earnings": [
+          337.2,
+          331.2,
+          337.2,
+          329.2
+        ],
+        "punishment_active_next": true
+      },
+      "terminal": {
+        "on": {
+          "round": 15,
+          "messages": {
+            "P1": "I plan to contribute 8 this final round. Punishment is active, so matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens.",
+            "P2": "I plan to contribute 8. Punishment is active this final round; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+            "P3": "I plan to contribute 8 in this final round. Punishment remains active; if everyone contributes 8, we each earn 24.8 tokens without recipient fines or sender costs.",
+            "P4": "I plan to contribute 8 in this final round. With punishment active, matching at 8 avoids all enforcement costs and earns everyone 24.8 tokens."
+          },
+          "contributions": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "ledger": {
+            "contributions": [
+              8,
+              8,
+              8,
+              8
+            ],
+            "punishment_active": true,
+            "total_contribution": 32,
+            "sanction_levels": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sender_costs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "recipient_fines": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "base_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "net_payoffs": [
+              24.8,
+              24.8,
+              24.8,
+              24.8
+            ],
+            "group_enforcement_cost": 0,
+            "group_net_payoff": 99.2
+          },
+          "cumulative_net_earnings": [
+            362.0,
+            356.0,
+            362.0,
+            354.0
+          ],
+          "punishment_active_next": false
+        }
+      },
+      "terminal_branch_kind": {
+        "on": "naturally_implemented"
+      }
+    }
+  }
+}

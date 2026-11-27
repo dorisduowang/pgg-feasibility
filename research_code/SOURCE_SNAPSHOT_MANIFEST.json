@@ -1,0 +1,104 @@
+[
+  {
+    "source": "pgg_main_experiment/payoffs.py",
+    "path": "research_code/pgg_main_experiment/payoffs.py",
+    "source_sha256": "0e93f4e03d68c28cca02f82e7d389e95452fded622a3d0f956fe56902de6af80",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/policy.py",
+    "path": "research_code/pgg_main_experiment/policy.py",
+    "source_sha256": "dac392e010489886f9609eece27dbb7dd76bf231b14cba088b3ef45dc687fd10",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/formal_game.py",
+    "path": "research_code/pgg_main_experiment/formal_game.py",
+    "source_sha256": "78b9504364160e9a59fa90f2216dd156122c4d08aaa712fabc83bbcd9918ee94",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/formal_interface.py",
+    "path": "research_code/pgg_main_experiment/formal_interface.py",
+    "source_sha256": "312c79f040ffa257465931589e96473957e2afeaa671ae0fc87f68dfac49bbbc",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/institution_game.py",
+    "path": "research_code/pgg_main_experiment/institution_game.py",
+    "source_sha256": "9e1f94043dec8a1f676c791a5cb6aee60205cdf3c8774d7f520183ba21fc47a6",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/no_punishment_game.py",
+    "path": "research_code/pgg_main_experiment/no_punishment_game.py",
+    "source_sha256": "47595bac809b8ada32003d2933613e2a1b549e7520166d2ecab0d0b903d1d5eb",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_main_experiment/language_measure.py",
+    "path": "research_code/pgg_main_experiment/language_measure.py",
+    "source_sha256": "8c66a1dfa793f77cf3ddc9669f5375b4cb9488220393019ef67de3e36ae88bf0",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_policy_comparison_preparation_20261127/policy_analysis.py",
+    "path": "research_code/pgg_policy_comparison_preparation_20261127/policy_analysis.py",
+    "source_sha256": "6cfb0d6ea344d0552f2326dda5b1117de041c0df4e02243296d31fd193221118",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_reference_inheritance_run/inheritance_game.py",
+    "path": "research_code/pgg_reference_inheritance_run/inheritance_game.py",
+    "source_sha256": "d999d0abe18d65c3791510eab0b7fed194ac7b7250a271929b9db19070e185a2",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_reference_inheritance_run/inheritance_analysis.py",
+    "path": "research_code/pgg_reference_inheritance_run/inheritance_analysis.py",
+    "source_sha256": "ebcd0b4f8f74d066acf1cc447cf667d3bafe338b541c63a3baf9d57af3bf6e12",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_enforcement_demand_run/demand_game.py",
+    "path": "research_code/pgg_enforcement_demand_run/demand_game.py",
+    "source_sha256": "32fae314ed50e8f8dd2471adf54c57998867e5ded6a94c978e1d3975e486b828",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_enforcement_demand_run/analyze_results.py",
+    "path": "research_code/pgg_enforcement_demand_run/analyze_results.py",
+    "source_sha256": "0570b48fcbb71a2a0e6544b07b95d3946800adfaca47e0d052c0f992d4a58143",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_opacity_check/opacity_game.py",
+    "path": "research_code/pgg_opacity_check/opacity_game.py",
+    "source_sha256": "a7324de0aed6239e424402687e228733d1cde010fa8181d7c1915a9822769a95",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_repair_experiment/engine.py",
+    "path": "research_code/pgg_repair_experiment/engine.py",
+    "source_sha256": "3a494fc5b2769851a86e8b21f34c40da54dc4ff3f6eb50c067e7547c15ba1165",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_repair_experiment/semantics.py",
+    "path": "research_code/pgg_repair_experiment/semantics.py",
+    "source_sha256": "bc899008a11180cac1adeece5df140655fdd2c2db165e6b68bbb727cfdd787e8",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_repair_experiment/continuation_stage/core.py",
+    "path": "research_code/pgg_repair_experiment/continuation_stage/core.py",
+    "source_sha256": "7b34bebc6f7c80ebb8382f9ff2dae6f66e511e26d57769030674c03f9ac41b62",
+    "byte_identical": true
+  },
+  {
+    "source": "pgg_mixed_model_preparation_20261126/screen_engine.py",
+    "path": "research_code/pgg_mixed_model_preparation_20261126/screen_engine.py",
+    "source_sha256": "909768345563e1da549b8db56762ffb22b1809caf30c6d394687c8894fea9614",
+    "byte_identical": true
+  }
+]

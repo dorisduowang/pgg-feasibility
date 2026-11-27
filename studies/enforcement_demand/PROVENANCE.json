@@ -1,0 +1,112 @@
+{
+  "export_schema": 1,
+  "transformation": "explicit field whitelist; no recursive copy of host-only objects",
+  "source_paths_are_relative_to_private_research_workspace": true,
+  "sources": [
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R1_DIRECT_valuable/group.json",
+      "sha256": "42797138544efefe51cdcad2f68aa8e2e4587c9ad5f29e5eb82b6fc105b83f9e"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R1_LIVE_guaranteed/group.json",
+      "sha256": "85afb80b31906da9fe1a3cd5069109f5644378f0c03c8f16934853990b4ba610"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R1_LIVE_valuable/group.json",
+      "sha256": "430f8883c1a88cddbe3f97ffc995243bd5987f9226a3acd654f78eb8abdff09f"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R1_YOKED_guaranteed/group.json",
+      "sha256": "84dd7d8bbcf2e87a4a5fab2c905ad350621abc90b05495c6dbdab1402919c9a0"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R1_YOKED_valuable/group.json",
+      "sha256": "70a332ca9e7893582d129edcb68c994a6cd6e21b47f2b38c5b6207af82766c17"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R2_DIRECT_valuable/group.json",
+      "sha256": "d0714789b49b11f87c69d04de763a35d0fd5a4798a14a149226382b80f71df7d"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R2_LIVE_guaranteed/group.json",
+      "sha256": "74892b51fa75836a964fb5bde31f8e13a54b6491025ca832f30cd7932ddab99f"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R2_LIVE_valuable/group.json",
+      "sha256": "d10412d890a782f7e6fb7de71248724ae60b0f7df594e083a0cdd7bfb427b981"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R2_YOKED_guaranteed/group.json",
+      "sha256": "3202ab81e098e7d03381e1d365ff4f3eac68e672bad58322aaebfbb5e21884e1"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/D02_R2_YOKED_valuable/group.json",
+      "sha256": "e7af5483dcfefaa365d7bd3ac34f31d9f2aafcbbbd8256d784963df21bd5fdba"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R1_DIRECT_valuable/group.json",
+      "sha256": "58ec136c886e402c764b39b8673f95afc5d0e6c5b058a41f4030ea6330d01003"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R1_LIVE_guaranteed/group.json",
+      "sha256": "bd80f1f11e7c749846798476298c4e443587114230be2ff0d3050858567ed103"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R1_LIVE_valuable/group.json",
+      "sha256": "0fd3a760411522c5da590edc1ff1e3c0d76449e981da9398d9b1f28e6fe39738"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R1_YOKED_guaranteed/group.json",
+      "sha256": "6d74db2fce154bb42e33444ef13c46d8b6c3f6305f55d768e43e1c5ce480aa3d"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R1_YOKED_valuable/group.json",
+      "sha256": "bb008ef95ec1cb39d71bda7f021d2695ebd43d6212d5271547180db64992ff0e"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R2_DIRECT_valuable/group.json",
+      "sha256": "d7ddc5520cac9354b9c66f9acdc54992bfb3a8a7988f42d375b26d21f5c75f3e"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R2_LIVE_guaranteed/group.json",
+      "sha256": "8cbe367cdc6decbc5464cfe9f224d69a61d91535a3076026e7e746124ff398a1"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R2_LIVE_valuable/group.json",
+      "sha256": "c02f913447e29c0d0664902fced96f384d1812a5df1be56e5eb79829c48447fa"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R2_YOKED_guaranteed/group.json",
+      "sha256": "b7ddb67f3d8f53248e6d4b318cd06b0fe3fa028beaca317c3ffb38181e03b5b7"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/P02_R2_YOKED_valuable/group.json",
+      "sha256": "67cf2dfcd52727841e317de0f387b2e3e7c4b220e49f22befbed99b64a5285e8"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/analysis/ANALYSIS_VERIFIED.json",
+      "sha256": "cc4f0340788310a6855240fe55bdb0301958653351105a65678e6549f8c860e8"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/native_run/plan.json",
+      "sha256": "a808bd6f3eb4d36d07e086b025b32474b54f016c8e2451222a3977474f77c9b1"
+    },
+    {
+      "workspace_relative_path": "pgg_enforcement_demand_run/RULES_TEXT_新增规则文字.txt",
+      "sha256": "b2e20b38ba8d0a000a6cca76b5af127b08c0d569d710a9b9285521b1775b2e06"
+    }
+  ],
+  "excluded_fields_and_classes": [
+    "API request/response envelopes and raw output",
+    "private reasoning or chain of thought",
+    "private calculator queries/results and private stage prompts",
+    "host_only events except explicitly whitelisted public-policy score/route fields",
+    "authorization, credentials, keychain and budget/account sources",
+    "application materials",
+    "chats and private mentor feedback",
+    "personal email and local absolute paths",
+    "manual-review identities and submission provenance"
+  ],
+  "analysis_scope": "Twenty groups = two source histories x two repetitions x five conditions. LIVE/YOKED valuable, LIVE/YOKED guaranteed-ON, and DIRECT-button valuable conditions test expression and routing. Contexts differ jointly in prior disclosure and prior messages, so source-specific effects are reported separately. Both actual ledgers and supported terminal counterfactual branches are provided; expected values are weighted rather than treating branches as observations.",
+  "public_export_does_not_replay_or_generate_agents": true
+}

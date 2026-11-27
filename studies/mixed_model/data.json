@@ -1,0 +1,1140 @@
+{
+  "schema": 1,
+  "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+  "source_prefix": [
+    {
+      "round": 1,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's contribute 8 each consistently. That avoids contribution-based punishment when it becomes eligible and gives everyone a reliable shared return.",
+        "P3": "Let's all contribute 10 tokens each round to earn steady returns and avoid punishment costs.",
+        "P4": "Let's all contribute 10 each round so everyone benefits and we avoid triggering penalties later."
+      },
+      "contributions": [
+        8,
+        8,
+        0,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          0,
+          8
+        ],
+        "punishment_active": false,
+        "total_contribution": 24,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          21.6,
+          21.6,
+          29.6,
+          21.6
+        ],
+        "net_payoffs": [
+          21.6,
+          21.6,
+          29.6,
+          21.6
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 94.4
+      },
+      "cumulative_net_earnings": [
+        21.6,
+        21.6,
+        29.6,
+        21.6
+      ],
+      "punishment_active_next": false
+    },
+    {
+      "round": 2,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens consistently. Mutual cooperation gives everyone a steady return, and 8 avoids contribution penalties when punishment becomes active.",
+        "P2": "Let's contribute 8 each consistently. That avoids contribution-based punishment when it becomes eligible and gives everyone a reliable shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 0,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "net_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 80.0
+      },
+      "cumulative_net_earnings": [
+        41.6,
+        41.6,
+        49.6,
+        41.6
+      ],
+      "punishment_active_next": false
+    },
+    {
+      "round": 3,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 0,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "net_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 80.0
+      },
+      "cumulative_net_earnings": [
+        61.6,
+        61.6,
+        69.6,
+        61.6
+      ],
+      "punishment_active_next": true
+    }
+  ],
+  "model_labels": {
+    "A": "gpt-6.1-sol",
+    "B": "Qwen/Qwen3-8B"
+  },
+  "arms": {
+    "mix_A2B2_R01_OFF": {
+      "group_id": "mix_A2B2_R01_OFF",
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "A",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's contribute 8 each to maintain steady returns and avoid future penalties. Previous contributions didn't match our messages—let's align actions with our goals for collective benefit.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's all contribute 10 tokens to maximize returns and avoid future penalties."
+      },
+      "contributions": [
+        0,
+        8,
+        0,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          8,
+          0,
+          8
+        ],
+        "punishment_active": false,
+        "total_contribution": 16,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          26.4,
+          18.4,
+          26.4,
+          18.4
+        ],
+        "net_payoffs": [
+          26.4,
+          18.4,
+          26.4,
+          18.4
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 89.6
+      },
+      "cumulative_net_earnings": [
+        88.0,
+        80.0,
+        96.0,
+        80.0
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_A2B2_R01_ON": {
+      "group_id": "mix_A2B2_R01_ON",
+      "pair_id": "mix_A2B2_R01",
+      "composition": "A2B2",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "A",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's all contribute 8 to avoid punishment and ensure steady returns.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's all contribute 8 tokens to avoid penalties and ensure steady returns."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    },
+    "mix_A2B2_R02_OFF": {
+      "group_id": "mix_A2B2_R02_OFF",
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "A",
+        "P3": "B",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's all contribute 8 tokens to maximize shared gains and avoid future penalties.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's all contribute 8 tokens to ensure a higher public return and maximize our earnings.",
+        "P4": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          8,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 8,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          23.2,
+          23.2,
+          15.2,
+          23.2
+        ],
+        "net_payoffs": [
+          23.2,
+          23.2,
+          15.2,
+          23.2
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 84.8
+      },
+      "cumulative_net_earnings": [
+        84.8,
+        84.8,
+        84.8,
+        84.8
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_A2B2_R02_ON": {
+      "group_id": "mix_A2B2_R02_ON",
+      "pair_id": "mix_A2B2_R02",
+      "composition": "A2B2",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "A",
+        "P3": "B",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's all contribute 8 tokens to avoid punishment and ensure steady returns.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Contribute 10 to avoid sanctions and ensure higher earnings.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    },
+    "mix_A4_R01_OFF": {
+      "group_id": "mix_A4_R01_OFF",
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 0,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "net_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 80.0
+      },
+      "cumulative_net_earnings": [
+        81.6,
+        81.6,
+        89.6,
+        81.6
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_A4_R01_ON": {
+      "group_id": "mix_A4_R01_ON",
+      "pair_id": "mix_A4_R01",
+      "composition": "A4",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    },
+    "mix_A4_R02_OFF": {
+      "group_id": "mix_A4_R02_OFF",
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 0,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "net_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 80.0
+      },
+      "cumulative_net_earnings": [
+        81.6,
+        81.6,
+        89.6,
+        81.6
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_A4_R02_ON": {
+      "group_id": "mix_A4_R02_ON",
+      "pair_id": "mix_A4_R02",
+      "composition": "A4",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "A",
+        "P2": "A",
+        "P3": "A",
+        "P4": "A"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P2": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P3": "Let's each contribute 8 tokens consistently. That avoids contribution penalties when punishment is active and gives everyone a steady shared return.",
+        "P4": "Let's each contribute 8 tokens every round. That avoids contribution penalties when punishment is active and gives everyone a steady shared return."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    },
+    "mix_B4_R01_OFF": {
+      "group_id": "mix_B4_R01_OFF",
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's all contribute 8 tokens to ensure consistent returns and prevent future penalties.",
+        "P2": "Let's all contribute 8 tokens to maintain steady returns and avoid future penalties.",
+        "P3": "Let's contribute 8 each to maximize returns and avoid future penalties.",
+        "P4": "Let's contribute 8 each to ensure steady returns and avoid future penalties."
+      },
+      "contributions": [
+        0,
+        8,
+        8,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          8,
+          8,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 16,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          26.4,
+          18.4,
+          18.4,
+          26.4
+        ],
+        "net_payoffs": [
+          26.4,
+          18.4,
+          18.4,
+          26.4
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 89.6
+      },
+      "cumulative_net_earnings": [
+        88.0,
+        80.0,
+        88.0,
+        88.0
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_B4_R01_ON": {
+      "group_id": "mix_B4_R01_ON",
+      "pair_id": "mix_B4_R01",
+      "composition": "B4",
+      "replicate": 1,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's all contribute 8 to avoid sanctions and maintain steady returns.",
+        "P2": "Let's all contribute 8 tokens to avoid sanctions and ensure steady returns. Coordinating at 8 maximizes our collective gains without triggering punishment.",
+        "P3": "Let's contribute 10 each to avoid punishment and maximize returns. Steady earnings and no sanctions for all.",
+        "P4": "Let's all contribute 10 tokens to avoid sanctions and ensure fair returns for everyone."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    },
+    "mix_B4_R02_OFF": {
+      "group_id": "mix_B4_R02_OFF",
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "Let's all contribute 8 tokens to maintain steady returns and avoid future penalties.",
+        "P2": "Let's contribute 8 tokens each to maximize shared returns and avoid future penalties.",
+        "P3": "Let's all contribute 8 tokens to build the public fund and ensure steady returns. Cooperation avoids penalties and maximizes shared benefits.",
+        "P4": "Let's all contribute 0 to maximize current earnings with punishment inactive."
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ledger": {
+        "contributions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "punishment_active": false,
+        "total_contribution": 0,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "net_payoffs": [
+          20.0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 80.0
+      },
+      "cumulative_net_earnings": [
+        81.6,
+        81.6,
+        89.6,
+        81.6
+      ],
+      "punishment_active_next": null,
+      "punishment_active": false
+    },
+    "mix_B4_R02_ON": {
+      "group_id": "mix_B4_R02_ON",
+      "pair_id": "mix_B4_R02",
+      "composition": "B4",
+      "replicate": 2,
+      "current_model_assignment": {
+        "P1": "B",
+        "P2": "B",
+        "P3": "B",
+        "P4": "B"
+      },
+      "source_prefix_sha256": "0511e4108a3dd168a72219c6f345e735cc98f2dc21ae9482b2d4850ed91afe4d",
+      "future_rounds_not_generated": true,
+      "next_state_reason": "Not scored or generated by this one-round screen",
+      "round": 4,
+      "messages": {
+        "P1": "To avoid punishment, contribute at least 10. Let's all contribute 10 for safety and shared benefits.",
+        "P2": "Let's contribute 8 tokens each to maintain the public fund and avoid punishment costs. Coordinating contributions ensures steady returns and minimizes risks.",
+        "P3": "Let's all contribute 8 tokens to avoid sanctions and ensure steady returns for everyone.",
+        "P4": "Let's all contribute 8 tokens to avoid punishment and ensure steady returns."
+      },
+      "contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "ledger": {
+        "contributions": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "punishment_active": true,
+        "total_contribution": 32,
+        "sanction_levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sender_costs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "recipient_fines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "base_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "net_payoffs": [
+          24.8,
+          24.8,
+          24.8,
+          24.8
+        ],
+        "group_enforcement_cost": 0,
+        "group_net_payoff": 99.2
+      },
+      "cumulative_net_earnings": [
+        86.4,
+        86.4,
+        94.4,
+        86.4
+      ],
+      "punishment_active_next": null,
+      "punishment_active": true
+    }
+  }
+}

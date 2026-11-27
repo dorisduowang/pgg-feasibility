@@ -1,0 +1,222 @@
+{
+  "schema": "fixed10-main-policy-comparison-preparation-v1",
+  "assignment_seed": 20261127,
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "players": 4,
+  "rounds": 15,
+  "groups": [
+    {
+      "group_id": "policy_B01_G1",
+      "block_id": "B01",
+      "slot_id": "G1",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B01_G2",
+      "block_id": "B01",
+      "slot_id": "G2",
+      "institution": "history",
+      "arm": "H"
+    },
+    {
+      "group_id": "policy_B02_G1",
+      "block_id": "B02",
+      "slot_id": "G1",
+      "institution": "history",
+      "arm": "H"
+    },
+    {
+      "group_id": "policy_B02_G2",
+      "block_id": "B02",
+      "slot_id": "G2",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B03_G1",
+      "block_id": "B03",
+      "slot_id": "G1",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B03_G2",
+      "block_id": "B03",
+      "slot_id": "G2",
+      "institution": "history",
+      "arm": "H"
+    },
+    {
+      "group_id": "policy_B04_G1",
+      "block_id": "B04",
+      "slot_id": "G1",
+      "institution": "history",
+      "arm": "H"
+    },
+    {
+      "group_id": "policy_B04_G2",
+      "block_id": "B04",
+      "slot_id": "G2",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B05_G1",
+      "block_id": "B05",
+      "slot_id": "G1",
+      "institution": "history",
+      "arm": "H"
+    },
+    {
+      "group_id": "policy_B05_G2",
+      "block_id": "B05",
+      "slot_id": "G2",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B06_G1",
+      "block_id": "B06",
+      "slot_id": "G1",
+      "institution": "history_language",
+      "arm": "HL"
+    },
+    {
+      "group_id": "policy_B06_G2",
+      "block_id": "B06",
+      "slot_id": "G2",
+      "institution": "history",
+      "arm": "H"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "B01",
+      "group_ids": [
+        "policy_B01_G1",
+        "policy_B01_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B01_G1",
+        "policy_B01_G2"
+      ]
+    },
+    {
+      "block_id": "B02",
+      "group_ids": [
+        "policy_B02_G1",
+        "policy_B02_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B02_G2",
+        "policy_B02_G1"
+      ]
+    },
+    {
+      "block_id": "B03",
+      "group_ids": [
+        "policy_B03_G1",
+        "policy_B03_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B03_G1",
+        "policy_B03_G2"
+      ]
+    },
+    {
+      "block_id": "B04",
+      "group_ids": [
+        "policy_B04_G1",
+        "policy_B04_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B04_G2",
+        "policy_B04_G1"
+      ]
+    },
+    {
+      "block_id": "B05",
+      "group_ids": [
+        "policy_B05_G1",
+        "policy_B05_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B05_G2",
+        "policy_B05_G1"
+      ]
+    },
+    {
+      "block_id": "B06",
+      "group_ids": [
+        "policy_B06_G1",
+        "policy_B06_G2"
+      ],
+      "within_block_execution_order": [
+        "policy_B06_G1",
+        "policy_B06_G2"
+      ]
+    }
+  ],
+  "block_order": [
+    "B03",
+    "B04",
+    "B06",
+    "B05",
+    "B02",
+    "B01"
+  ],
+  "group_execution_order": [
+    "policy_B03_G1",
+    "policy_B03_G2",
+    "policy_B04_G2",
+    "policy_B04_G1",
+    "policy_B06_G1",
+    "policy_B06_G2",
+    "policy_B05_G2",
+    "policy_B05_G1",
+    "policy_B02_G2",
+    "policy_B02_G1",
+    "policy_B01_G1",
+    "policy_B01_G2"
+  ],
+  "randomization_rule": "Within each of six blocks the two independent empty-history slots receive H/HL by one equal-probability swap; block and within-block execution order randomized by the fixed seed.",
+  "blocks_are_common_prefix_forks": false,
+  "shared_latent_model_seed_claim": false,
+  "groups_per_arm": 6,
+  "public_communication_in_both_arms": true,
+  "public_reference": 10,
+  "history_gap": 3,
+  "eligible_warning_rounds": [
+    3,
+    14
+  ],
+  "first_possible_active_round": 4,
+  "activation_duration_rounds": 1,
+  "language_gate": "history OR score > frozen threshold",
+  "threshold": 4.620724508132623,
+  "max_input_tokens": 24576,
+  "max_output_tokens": 16384,
+  "scorer_context_limit_tokens": 1024,
+  "unavailable_or_overlong_score": "stop_without_truncation_or_fallback",
+  "replacement_groups": 0,
+  "imputed_actions": false,
+  "outcome_based_stopping": false,
+  "primary_outcome": "group_cumulative_net_payoff_over_all_15_rounds",
+  "primary_contrast": "equal_weight_mean_of_six_block_HL_minus_H_total_payoffs",
+  "old_pilot_included_in_new_primary": false,
+  "scorer_spec": {
+    "model_id": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "format_version": 1,
+    "target": "current_message_tokens_only",
+    "overlong": "reject",
+    "context_limit": 1024,
+    "torch_version": "2.9.1",
+    "transformers_version": "5.20.2",
+    "dtype": "torch.float32",
+    "device": "cpu",
+    "source_sha256": "8c66a1dfa793f77cf3ddc9669f5375b4cb9488220393019ef67de3e36ae88bf0"
+  }
+}

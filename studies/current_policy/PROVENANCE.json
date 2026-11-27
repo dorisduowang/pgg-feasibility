@@ -1,0 +1,48 @@
+{
+  "export_schema": 1,
+  "transformation": "explicit field whitelist; no recursive copy of host-only objects",
+  "source_paths_are_relative_to_private_research_workspace": true,
+  "sources": [
+    {
+      "workspace_relative_path": "pgg_main_experiment/formal_interface.py",
+      "sha256": "312c79f040ffa257465931589e96473957e2afeaa671ae0fc87f68dfac49bbbc"
+    },
+    {
+      "workspace_relative_path": "pgg_main_experiment/institution_game.py",
+      "sha256": "9e1f94043dec8a1f676c791a5cb6aee60205cdf3c8774d7f520183ba21fc47a6"
+    },
+    {
+      "workspace_relative_path": "pgg_main_experiment/payoffs.py",
+      "sha256": "0e93f4e03d68c28cca02f82e7d389e95452fded622a3d0f956fe56902de6af80"
+    },
+    {
+      "workspace_relative_path": "pgg_main_experiment/policy.py",
+      "sha256": "dac392e010489886f9609eece27dbb7dd76bf231b14cba088b3ef45dc687fd10"
+    },
+    {
+      "workspace_relative_path": "pgg_policy_comparison_preparation_20261127/native_run/PLAN.json",
+      "sha256": "117d8e18e0234c1167491f8f3c91c383a8c74c9738a42ab8c8d3bfc746e40e00"
+    },
+    {
+      "workspace_relative_path": "pgg_policy_comparison_preparation_20261127/native_run/PRIMARY_ANALYSIS.json",
+      "sha256": "03a336b627d06d8aaa072f862c9686b2bfe42aef4fd1d5025bf44cac4514db53"
+    },
+    {
+      "workspace_relative_path": "pgg_policy_comparison_preparation_20261127/native_run/complete_records.json",
+      "sha256": "8b27b72f5da9dad1efd063cf33532b41ce27f56ef76498ab2660695af0ee1b08"
+    }
+  ],
+  "excluded_fields_and_classes": [
+    "API request/response envelopes and raw output",
+    "private reasoning or chain of thought",
+    "private calculator queries/results and private stage prompts",
+    "host_only events except explicitly whitelisted public-policy score/route fields",
+    "authorization, credentials, keychain and budget/account sources",
+    "application materials",
+    "chats and private mentor feedback",
+    "personal email and local absolute paths",
+    "manual-review identities and submission provenance"
+  ],
+  "analysis_scope": "Twelve fresh empty-history 15-round games in six prespecified blocks compare disclosed H+language (HL) with H. The analysis unit is six block contrasts, not 180 rounds, 720 actions, or 2,160 model calls. Both arms permit identical communication. The observed total effect includes anticipation, expression, actions, and routing; it does not isolate a language-information mediator. The exploratory t interval and sharp-null sign randomization p are descriptive appendices, not confirmatory power or publication guarantees. The old one-game-per-arm pilot is excluded.",
+  "public_export_does_not_replay_or_generate_agents": true
+}

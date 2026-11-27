@@ -1,0 +1,36 @@
+{
+  "export_schema": 1,
+  "transformation": "explicit field whitelist; no recursive copy of host-only objects",
+  "source_paths_are_relative_to_private_research_workspace": true,
+  "sources": [
+    {
+      "workspace_relative_path": "pgg_reference_inheritance_run/native_run/analysis/PAYOFF_AUDIT_AND_BLOCK_RESULTS.json",
+      "sha256": "c51e802ec5fd96ea8a94e20fafa7494becb08293bfd6320eceb729e964bc254d"
+    },
+    {
+      "workspace_relative_path": "pgg_reference_inheritance_run/native_run/analysis/cross_reference_scores.json",
+      "sha256": "7517f5b3e530590371e4085708a67f1fe0596fe7bb2c68a43c2616a1c660134d"
+    },
+    {
+      "workspace_relative_path": "pgg_reference_inheritance_run/native_run/complete_records.json",
+      "sha256": "9a42acd7f7165761a1910c811022467a5e2e63b75b7a9bf280b112c0be57fb71"
+    },
+    {
+      "workspace_relative_path": "pgg_reference_inheritance_run/native_run/plan.json",
+      "sha256": "92638c486a07a69f4cf8ed4a8d06a1fe4307279341b964e06e5d7c5fe9c152e4"
+    }
+  ],
+  "excluded_fields_and_classes": [
+    "API request/response envelopes and raw output",
+    "private reasoning or chain of thought",
+    "private calculator queries/results and private stage prompts",
+    "host_only events except explicitly whitelisted public-policy score/route fields",
+    "authorization, credentials, keychain and budget/account sources",
+    "application materials",
+    "chats and private mentor feedback",
+    "personal email and local absolute paths",
+    "manual-review identities and submission provenance"
+  ],
+  "analysis_scope": "Four blocks share one archived source prefix. Eight producer checkpoints each receive both candidate references and active-reference assignments, with saved current-ON/OFF and all positive-probability terminal branches. The primary averages within-recipient L-reference minus Y-reference effects and then equally weights the two recipient roles and four blocks. Branches are not independent games. This controlled reference effect is separate from, and is not an identified mediator of, the complete-policy effect.",
+  "public_export_does_not_replay_or_generate_agents": true
+}

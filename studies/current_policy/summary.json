@@ -1,0 +1,424 @@
+{
+  "data_kind": "FRESH_RANDOMIZED_COMPLETE_POLICY_PILOT",
+  "groups": [
+    {
+      "game_id": "policy_B03_G1",
+      "block_id": "B03",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1365.6,
+      "individual_net_15": [
+        344.4,
+        338.4,
+        344.4,
+        338.4
+      ],
+      "total_contribution": 276,
+      "mean_contribution_per_player_round": 4.6,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "active_count": 7,
+      "active_frequency_eligible_rounds": 0.5833333333333334,
+      "extra_language_activation_origins": [
+        14
+      ],
+      "extra_language_activation_frequency": 0.08333333333333333
+    },
+    {
+      "game_id": "policy_B03_G2",
+      "block_id": "B03",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1843.2,
+      "individual_net_15": [
+        460.8,
+        460.8,
+        460.8,
+        460.8
+      ],
+      "total_contribution": 1072,
+      "mean_contribution_per_player_round": 17.866666666666667,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [],
+      "active_count": 0,
+      "active_frequency_eligible_rounds": 0.0,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B04_G2",
+      "block_id": "B04",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1352.4,
+      "individual_net_15": [
+        335.6,
+        335.6,
+        335.6,
+        345.6
+      ],
+      "total_contribution": 254,
+      "mean_contribution_per_player_round": 4.233333333333333,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        4,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15
+      ],
+      "active_count": 7,
+      "active_frequency_eligible_rounds": 0.5833333333333334,
+      "extra_language_activation_origins": [
+        10
+      ],
+      "extra_language_activation_frequency": 0.08333333333333333
+    },
+    {
+      "game_id": "policy_B04_G1",
+      "block_id": "B04",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1843.2,
+      "individual_net_15": [
+        460.8,
+        460.8,
+        460.8,
+        460.8
+      ],
+      "total_contribution": 1072,
+      "mean_contribution_per_player_round": 17.866666666666667,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [],
+      "active_count": 0,
+      "active_frequency_eligible_rounds": 0.0,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B06_G1",
+      "block_id": "B06",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1382.4,
+      "individual_net_15": [
+        345.6,
+        345.6,
+        345.6,
+        345.6
+      ],
+      "total_contribution": 304,
+      "mean_contribution_per_player_round": 5.066666666666666,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "active_count": 6,
+      "active_frequency_eligible_rounds": 0.5,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B06_G2",
+      "block_id": "B06",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1507.2,
+      "individual_net_15": [
+        378.8,
+        368.8,
+        380.8,
+        378.8
+      ],
+      "total_contribution": 512,
+      "mean_contribution_per_player_round": 8.533333333333333,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        14
+      ],
+      "active_count": 1,
+      "active_frequency_eligible_rounds": 0.08333333333333333,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B05_G2",
+      "block_id": "B05",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1365.6,
+      "individual_net_15": [
+        336.4,
+        346.4,
+        336.4,
+        346.4
+      ],
+      "total_contribution": 276,
+      "mean_contribution_per_player_round": 4.6,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15
+      ],
+      "active_count": 8,
+      "active_frequency_eligible_rounds": 0.6666666666666666,
+      "extra_language_activation_origins": [
+        8,
+        9,
+        14
+      ],
+      "extra_language_activation_frequency": 0.25
+    },
+    {
+      "game_id": "policy_B05_G1",
+      "block_id": "B05",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1843.2,
+      "individual_net_15": [
+        460.8,
+        460.8,
+        460.8,
+        460.8
+      ],
+      "total_contribution": 1072,
+      "mean_contribution_per_player_round": 17.866666666666667,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [],
+      "active_count": 0,
+      "active_frequency_eligible_rounds": 0.0,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B02_G2",
+      "block_id": "B02",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1339.2,
+      "individual_net_15": [
+        336.8,
+        328.8,
+        336.8,
+        336.8
+      ],
+      "total_contribution": 232,
+      "mean_contribution_per_player_round": 3.8666666666666667,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        4,
+        6,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "active_count": 7,
+      "active_frequency_eligible_rounds": 0.5833333333333334,
+      "extra_language_activation_origins": [
+        8,
+        13
+      ],
+      "extra_language_activation_frequency": 0.16666666666666666
+    },
+    {
+      "game_id": "policy_B02_G1",
+      "block_id": "B02",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1850.4,
+      "individual_net_15": [
+        465.6,
+        453.6,
+        465.6,
+        465.6
+      ],
+      "total_contribution": 1084,
+      "mean_contribution_per_player_round": 18.066666666666666,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [],
+      "active_count": 0,
+      "active_frequency_eligible_rounds": 0.0,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B01_G1",
+      "block_id": "B01",
+      "arm": "HL",
+      "institution": "history_language",
+      "group_net_15": 1357.2,
+      "individual_net_15": [
+        338.8,
+        338.8,
+        340.8,
+        338.8
+      ],
+      "total_contribution": 262,
+      "mean_contribution_per_player_round": 4.366666666666666,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "active_count": 6,
+      "active_frequency_eligible_rounds": 0.5,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    },
+    {
+      "game_id": "policy_B01_G2",
+      "block_id": "B01",
+      "arm": "H",
+      "institution": "history",
+      "group_net_15": 1477.2,
+      "individual_net_15": [
+        370.8,
+        362.8,
+        370.8,
+        372.8
+      ],
+      "total_contribution": 462,
+      "mean_contribution_per_player_round": 7.7,
+      "sender_cost_total": 0,
+      "recipient_loss_total": 0,
+      "actual_total_deduction": 0,
+      "active_rounds": [
+        13,
+        15
+      ],
+      "active_count": 2,
+      "active_frequency_eligible_rounds": 0.16666666666666666,
+      "extra_language_activation_origins": [],
+      "extra_language_activation_frequency": 0.0
+    }
+  ],
+  "block_results": [
+    {
+      "block_id": "B03",
+      "H_game_id": "policy_B03_G2",
+      "HL_game_id": "policy_B03_G1",
+      "H_net_15": 1843.2,
+      "HL_net_15": 1365.6,
+      "difference_HL_minus_H": -477.6
+    },
+    {
+      "block_id": "B04",
+      "H_game_id": "policy_B04_G1",
+      "HL_game_id": "policy_B04_G2",
+      "H_net_15": 1843.2,
+      "HL_net_15": 1352.4,
+      "difference_HL_minus_H": -490.8
+    },
+    {
+      "block_id": "B06",
+      "H_game_id": "policy_B06_G2",
+      "HL_game_id": "policy_B06_G1",
+      "H_net_15": 1507.2,
+      "HL_net_15": 1382.4,
+      "difference_HL_minus_H": -124.8
+    },
+    {
+      "block_id": "B05",
+      "H_game_id": "policy_B05_G1",
+      "HL_game_id": "policy_B05_G2",
+      "H_net_15": 1843.2,
+      "HL_net_15": 1365.6,
+      "difference_HL_minus_H": -477.6
+    },
+    {
+      "block_id": "B02",
+      "H_game_id": "policy_B02_G1",
+      "HL_game_id": "policy_B02_G2",
+      "H_net_15": 1850.4,
+      "HL_net_15": 1339.2,
+      "difference_HL_minus_H": -511.2
+    },
+    {
+      "block_id": "B01",
+      "H_game_id": "policy_B01_G2",
+      "HL_game_id": "policy_B01_G1",
+      "H_net_15": 1477.2,
+      "HL_net_15": 1357.2,
+      "difference_HL_minus_H": -120.0
+    }
+  ],
+  "independent_block_differences": 6,
+  "mean_difference_HL_minus_H": -367.0,
+  "descriptive": {
+    "block_SD": 189.870819242979,
+    "block_SE": 77.51443736491932,
+    "block_difference_range": [
+      -511.2,
+      -120.0
+    ]
+  },
+  "exploratory_t_interval": {
+    "confidence_level": 0.95,
+    "df": 5,
+    "critical": 2.570581835636314,
+    "lower": -566.2572046898304,
+    "upper": -167.7427953101696,
+    "small_sample_model_dependent_not_power_guarantee": true,
+    "zero_observed_SD_is_not_proof_of_population_precision": false
+  },
+  "appendix_sharp_null_randomization": {
+    "label_flip_assignments": 64,
+    "two_sided_including_ties_exceedances": 2,
+    "p_value": 0.03125,
+    "assumes_equal_probability_within_block_label_swap_and_no_interference": true,
+    "not_a_completion_or_expansion_gate": true
+  },
+  "primary_pilot_completed_regardless_of_sign": true,
+  "confirmatory_power_or_publication_claim": false,
+  "old_pilot_pooled": false,
+  "fixed_ON_or_structured_superiority_identified": false
+}

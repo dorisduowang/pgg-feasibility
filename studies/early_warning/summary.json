@@ -1,0 +1,3445 @@
+{
+  "status": "exploratory_local_prediction_audit_completed",
+  "H_games": 6,
+  "action_trajectory_families": {
+    "f868af7d775f6b6ad537ab4aeff14107593f7ce4d156da3c1808ce83c350415a": [
+      "policy_B01_G2"
+    ],
+    "68786b30c3714e48c91786918ae1b9f925e55dea35434a8a866de7a805271179": [
+      "policy_B02_G1"
+    ],
+    "562356d0bc40f3dece80c11b5d77768a143a0f155a559055d9843ca408ee3a7e": [
+      "policy_B03_G2",
+      "policy_B04_G1",
+      "policy_B05_G1"
+    ],
+    "3e3009349d7359c25601cde474010f83883a54c2221029e0f9e69e52dceb0d8b": [
+      "policy_B06_G2"
+    ]
+  },
+  "eligible_transitions": 72,
+  "candidate_transitions": 69,
+  "risk_events": 8,
+  "unpunished_drop_events": 8,
+  "events": [
+    {
+      "id": "policy_B01_G2/after_04",
+      "game_id": "policy_B01_G2",
+      "decision_round": 4,
+      "predicted_round": 5,
+      "current_contributions": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "next_contributions": [
+        10,
+        10,
+        10,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B01_G2/after_05",
+      "game_id": "policy_B01_G2",
+      "decision_round": 5,
+      "predicted_round": 6,
+      "current_contributions": [
+        10,
+        10,
+        10,
+        8
+      ],
+      "next_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B01_G2/after_11",
+      "game_id": "policy_B01_G2",
+      "decision_round": 11,
+      "predicted_round": 12,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B01_G2/after_13",
+      "game_id": "policy_B01_G2",
+      "decision_round": 13,
+      "predicted_round": 14,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": true,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B02_G1/after_13",
+      "game_id": "policy_B02_G1",
+      "decision_round": 13,
+      "predicted_round": 14,
+      "current_contributions": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "next_contributions": [
+        8,
+        20,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B02_G1/after_14",
+      "game_id": "policy_B02_G1",
+      "decision_round": 14,
+      "predicted_round": 15,
+      "current_contributions": [
+        8,
+        20,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B03_G2/after_13",
+      "game_id": "policy_B03_G2",
+      "decision_round": 13,
+      "predicted_round": 14,
+      "current_contributions": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "next_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B03_G2/after_14",
+      "game_id": "policy_B03_G2",
+      "decision_round": 14,
+      "predicted_round": 15,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B04_G1/after_13",
+      "game_id": "policy_B04_G1",
+      "decision_round": 13,
+      "predicted_round": 14,
+      "current_contributions": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "next_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B04_G1/after_14",
+      "game_id": "policy_B04_G1",
+      "decision_round": 14,
+      "predicted_round": 15,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B05_G1/after_13",
+      "game_id": "policy_B05_G1",
+      "decision_round": 13,
+      "predicted_round": 14,
+      "current_contributions": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "next_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B05_G1/after_14",
+      "game_id": "policy_B05_G1",
+      "decision_round": 14,
+      "predicted_round": 15,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B06_G2/after_10",
+      "game_id": "policy_B06_G2",
+      "decision_round": 10,
+      "predicted_round": 11,
+      "current_contributions": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "next_contributions": [
+        10,
+        10,
+        8,
+        10
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B06_G2/after_11",
+      "game_id": "policy_B06_G2",
+      "decision_round": 11,
+      "predicted_round": 12,
+      "current_contributions": [
+        10,
+        10,
+        8,
+        10
+      ],
+      "next_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 0,
+      "drop_without_any_le7": true
+    },
+    {
+      "id": "policy_B06_G2/after_12",
+      "game_id": "policy_B06_G2",
+      "decision_round": 12,
+      "predicted_round": 13,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": false,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    },
+    {
+      "id": "policy_B06_G2/after_14",
+      "game_id": "policy_B06_G2",
+      "decision_round": 14,
+      "predicted_round": 15,
+      "current_contributions": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "next_contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "current_on": true,
+      "next_H_on": false,
+      "added_language_activation_possible": true,
+      "next_any_contribution_le7": 1,
+      "drop_without_any_le7": false
+    }
+  ],
+  "metrics": {
+    "game_id": {
+      "all_eligible": {
+        "H": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04815032855273804,
+          "equal_game_log_loss": 0.17891102894850855,
+          "equal_game_total_MAE": 2.844811160696944,
+          "equal_game_total_RMSE": 5.801820424918933,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20027586709378298,
+              "log_loss": 0.6879012381536986,
+              "total_MAE": 5.419906363994014,
+              "total_MSE": 68.6890877981369,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 2,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0018457122238350586,
+              "log_loss": 0.03519832973065829,
+              "total_MAE": 1.5871450230791606,
+              "total_MSE": 12.14846669849149,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08118478302505251,
+              "log_loss": 0.24396757069195016,
+              "total_MAE": 6.166487113793384,
+              "total_MSE": 105.0378595343094,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04698101166324244,
+          "equal_game_log_loss": 0.22890521366598268,
+          "equal_game_total_MAE": 3.6561170688547464,
+          "equal_game_total_RMSE": 7.194763274056588,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.19230009707561893,
+              "log_loss": 0.9723125519206359,
+              "total_MAE": 8.221845990624432,
+              "total_MSE": 143.90565480095452,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0015374687372397388,
+              "log_loss": 0.03427226010063808,
+              "total_MAE": 1.51141838332054,
+              "total_MSE": 10.848144981951338,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001453554996251597,
+              "log_loss": 0.03313108889860359,
+              "total_MAE": 1.2020357687743015,
+              "total_MSE": 4.378026337440462,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.00154452148980618,
+              "log_loss": 0.03463999044187972,
+              "total_MAE": 1.252732050163918,
+              "total_MSE": 4.443046879776213,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0014844729024329891,
+              "log_loss": 0.03366374302531385,
+              "total_MAE": 1.2281088110206924,
+              "total_MSE": 4.4158449934887845,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08356595477810524,
+              "log_loss": 0.2654116476088249,
+              "total_MAE": 8.520561409224596,
+              "total_MSE": 142.59699342466953,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04903023113082051,
+          "equal_game_log_loss": 0.2260283253173834,
+          "equal_game_total_MAE": 3.6133407499675947,
+          "equal_game_total_RMSE": 7.279213969908465,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.21950779731115488,
+              "log_loss": 0.989533009372565,
+              "total_MAE": 9.834063053550866,
+              "total_MSE": 163.8221774055199,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 3,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001144287284683674,
+              "log_loss": 0.030072489197535187,
+              "total_MAE": 1.6953990560672327,
+              "total_MSE": 11.261558855128888,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0012937586331118105,
+              "log_loss": 0.03225889564982273,
+              "total_MAE": 1.824828823800609,
+              "total_MSE": 6.695722531154165,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0021243382548569814,
+              "log_loss": 0.03995802175136615,
+              "total_MAE": 0.994317892925304,
+              "total_MSE": 4.143560952008726,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001012883029355019,
+              "log_loss": 0.02724207280479879,
+              "total_MAE": 1.2489295230629107,
+              "total_MSE": 3.9514788344577263,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.0690983222717607,
+              "log_loss": 0.23710546312821248,
+              "total_MAE": 6.082506150398646,
+              "total_MSE": 128.04723753999386,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 10,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04768403338432139,
+          "equal_game_log_loss": 0.21198380417117157,
+          "equal_game_total_MAE": 3.5913697901328425,
+          "equal_game_total_RMSE": 7.258050118545382,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20891178716512168,
+              "log_loss": 0.9060032176608193,
+              "total_MAE": 9.771776070168464,
+              "total_MSE": 162.80923201328227,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010941355132445003,
+              "log_loss": 0.02917400632689747,
+              "total_MAE": 1.7194710101826551,
+              "total_MSE": 11.402643240202034,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010422722339877984,
+              "log_loss": 0.02881487545861702,
+              "total_MAE": 1.8328029906822352,
+              "total_MSE": 6.83892928640424,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0016761585316621707,
+              "log_loss": 0.03525275101042098,
+              "total_MAE": 0.9916364786791423,
+              "total_MSE": 3.9876275491026654,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0009338213414881095,
+              "log_loss": 0.026013465282203007,
+              "total_MAE": 1.2581312646520537,
+              "total_MSE": 3.906503536250188,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.072446025520424,
+              "log_loss": 0.2466445092880715,
+              "total_MAE": 5.9744009264325015,
+              "total_MSE": 127.1308135146585,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 10,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04691013384454399,
+          "equal_game_log_loss": 0.15533029704251586,
+          "equal_game_total_MAE": 2.264398912964566,
+          "equal_game_total_RMSE": 5.62326932386677,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20027586709378298,
+              "log_loss": 0.6879012381536986,
+              "total_MAE": 5.419906363994014,
+              "total_MSE": 68.6890877981369,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 2,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.5294842848127943e-07,
+              "log_loss": 0.00011297340944628862,
+              "total_MAE": 1.0,
+              "total_MSE": 12.0,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08118478302505251,
+              "log_loss": 0.24396757069195016,
+              "total_MAE": 6.166487113793384,
+              "total_MSE": 105.0378595343094,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "H": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.034326550113755856,
+          "equal_game_log_loss": 0.12621540818343047,
+          "equal_game_total_MAE": 2.591326918146054,
+          "equal_game_total_RMSE": 5.521429719757799,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0018457122238350586,
+              "log_loss": 0.03519832973065829,
+              "total_MAE": 1.5871450230791606,
+              "total_MSE": 12.14846669849149,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001865202991252551,
+              "log_loss": 0.03546634503824807,
+              "total_MAE": 1.298442821105036,
+              "total_MSE": 5.3637691423670875,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.08852654902260097,
+              "log_loss": 0.26425191031618583,
+              "total_MAE": 5.539866393978131,
+              "total_MSE": 99.08260048299361,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.03774233558904642,
+          "equal_game_log_loss": 0.14542722936061805,
+          "equal_game_total_MAE": 3.231998756587681,
+          "equal_game_total_RMSE": 6.425448656468795,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.12928068399720435,
+              "log_loss": 0.4482528036178133,
+              "total_MAE": 5.717285907033544,
+              "total_MSE": 75.37484950561205,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0015374687372397388,
+              "log_loss": 0.03427226010063808,
+              "total_MAE": 1.51141838332054,
+              "total_MSE": 10.848144981951338,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001453554996251597,
+              "log_loss": 0.03313108889860359,
+              "total_MAE": 1.2020357687743015,
+              "total_MSE": 4.378026337440462,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.00154452148980618,
+              "log_loss": 0.03463999044187972,
+              "total_MAE": 1.252732050163918,
+              "total_MSE": 4.443046879776213,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0014844729024329891,
+              "log_loss": 0.03366374302531385,
+              "total_MAE": 1.2281088110206924,
+              "total_MSE": 4.4158449934887845,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.09115331141134368,
+              "log_loss": 0.28860349007945985,
+              "total_MAE": 8.48041161921309,
+              "total_MSE": 148.25842992323103,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.039950696280842794,
+          "equal_game_log_loss": 0.14236760373719928,
+          "equal_game_total_MAE": 3.3097332145898033,
+          "equal_game_total_RMSE": 6.486854926237402,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.1587821299051158,
+              "log_loss": 0.46776794004350164,
+              "total_MAE": 8.175756666246267,
+              "total_MSE": 92.37935126189304,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 6,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001144287284683674,
+              "log_loss": 0.030072489197535187,
+              "total_MAE": 1.6953990560672327,
+              "total_MSE": 11.261558855128888,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0012937586331118105,
+              "log_loss": 0.03225889564982273,
+              "total_MAE": 1.824828823800609,
+              "total_MSE": 6.695722531154165,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0021243382548569814,
+              "log_loss": 0.03995802175136615,
+              "total_MAE": 0.994317892925304,
+              "total_MSE": 4.143560952008726,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001012883029355019,
+              "log_loss": 0.02724207280479879,
+              "total_MAE": 1.2489295230629107,
+              "total_MSE": 3.9514788344577263,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.07534678057793348,
+              "log_loss": 0.25690620297617134,
+              "total_MAE": 5.919167325436496,
+              "total_MSE": 134.04404856966013,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.03853761876199105,
+          "equal_game_log_loss": 0.13857065274948022,
+          "equal_game_total_MAE": 3.286795885868976,
+          "equal_game_total_RMSE": 6.463056613891973,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.14747819497267153,
+              "log_loss": 0.44479369876857744,
+              "total_MAE": 8.097203261060566,
+              "total_MSE": 91.1312859255772,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010941355132445003,
+              "log_loss": 0.02917400632689747,
+              "total_MAE": 1.7194710101826551,
+              "total_MSE": 11.402643240202034,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010422722339877984,
+              "log_loss": 0.02881487545861702,
+              "total_MAE": 1.8328029906822352,
+              "total_MSE": 6.83892928640424,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0016761585316621707,
+              "log_loss": 0.03525275101042098,
+              "total_MAE": 0.9916364786791423,
+              "total_MSE": 3.9876275491026654,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0009338213414881095,
+              "log_loss": 0.026013465282203007,
+              "total_MAE": 1.2581312646520537,
+              "total_MSE": 3.906503536250188,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.07900112997889217,
+              "log_loss": 0.2673751196501653,
+              "total_MAE": 5.821530309957205,
+              "total_MSE": 133.3596152287003,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.03308635540556182,
+          "equal_game_log_loss": 0.10263467627743776,
+          "equal_game_total_MAE": 2.0109146704136758,
+          "equal_game_total_RMSE": 5.333500144929146,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.5294842848127943e-07,
+              "log_loss": 0.00011297340944628862,
+              "total_MAE": 1.0,
+              "total_MSE": 12.0,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.3333333333333333,
+              "total_MSE": 1.3333333333333333,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.08852654902260097,
+              "log_loss": 0.26425191031618583,
+              "total_MAE": 5.539866393978131,
+              "total_MSE": 99.08260048299361,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      },
+      "candidate_nonterminal": {
+        "H": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.035914693525825235,
+          "equal_game_log_loss": 0.13271538660428633,
+          "equal_game_total_MAE": 2.6634473383304833,
+          "equal_game_total_RMSE": 5.686015870048205,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0020133373913526296,
+              "log_loss": 0.038274934168594905,
+              "total_MAE": 1.7314309342681753,
+              "total_MSE": 13.252872761990716,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002034729792368644,
+              "log_loss": 0.03863245885658602,
+              "total_MAE": 1.2099261446116196,
+              "total_MSE": 5.382061086864965,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002034729792368644,
+              "log_loss": 0.03863245885658602,
+              "total_MAE": 1.2099261446116196,
+              "total_MSE": 5.382061086864965,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002034729792368644,
+              "log_loss": 0.03863245885658602,
+              "total_MAE": 1.2099261446116196,
+              "total_MSE": 5.382061086864965,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.09737920392415138,
+              "log_loss": 0.2906768349483707,
+              "total_MAE": 6.093853033375944,
+              "total_MSE": 108.99086053129297,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.03935275874231007,
+          "equal_game_log_loss": 0.15226775416220953,
+          "equal_game_total_MAE": 3.347221631834715,
+          "equal_game_total_RMSE": 6.624240528754042,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.12928068399720435,
+              "log_loss": 0.4482528036178133,
+              "total_MAE": 5.717285907033544,
+              "total_MSE": 75.37484950561205,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.001677211418686699,
+              "log_loss": 0.03733817654430372,
+              "total_MAE": 1.6488200545314982,
+              "total_MSE": 11.834339980310551,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0015856835356195752,
+              "log_loss": 0.0361088556742411,
+              "total_MAE": 1.1030343033299217,
+              "total_MSE": 4.298854299340149,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0016849196622942169,
+              "log_loss": 0.03775486607113259,
+              "total_MAE": 1.157814110751996,
+              "total_MSE": 4.367376121773592,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0016194112942036468,
+              "log_loss": 0.036688797991419796,
+              "total_MAE": 1.1279226342269306,
+              "total_MSE": 4.323682674135309,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.10026864254585192,
+              "log_loss": 0.31746302507434676,
+              "total_MAE": 9.328452781134398,
+              "total_MSE": 163.08427291555415,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.04129094225292084,
+          "equal_game_log_loss": 0.14859173316607566,
+          "equal_game_total_MAE": 3.3286347882218394,
+          "equal_game_total_RMSE": 6.643968501983681,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.1587821299051158,
+              "log_loss": 0.46776794004350164,
+              "total_MAE": 8.175756666246267,
+              "total_MSE": 92.37935126189304,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 6,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0012483029102453756,
+              "log_loss": 0.03277546379470911,
+              "total_MAE": 1.6099160608720446,
+              "total_MSE": 11.653793499787154,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0014113504449764019,
+              "log_loss": 0.03514617477195749,
+              "total_MAE": 1.5536724934722408,
+              "total_MSE": 5.2032862003162865,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002317456144486935,
+              "log_loss": 0.043572054642725816,
+              "total_MAE": 0.862216287316183,
+              "total_MSE": 3.9757082390962752,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0011049554769737191,
+              "log_loss": 0.029691944829591498,
+              "total_MAE": 1.2591631634441556,
+              "total_MSE": 4.1933121043888,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.08288145863572677,
+              "log_loss": 0.28259682091396837,
+              "total_MAE": 6.511084057980146,
+              "total_MSE": 147.44845342662614,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.0399261335830249,
+          "equal_game_log_loss": 0.1447657811699987,
+          "equal_game_total_MAE": 3.3041107734792803,
+          "equal_game_total_RMSE": 6.618437801583439,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.14747819497267153,
+              "log_loss": 0.44479369876857744,
+              "total_MAE": 8.097203261060566,
+              "total_MSE": 91.1312859255772,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.001193398294099022,
+              "log_loss": 0.03168987684959657,
+              "total_MAE": 1.6295577408292947,
+              "total_MSE": 11.772332244456198,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0011368142413411481,
+              "log_loss": 0.03129613004309687,
+              "total_MAE": 1.5488467608909013,
+              "total_MSE": 5.2274571312023435,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.001828500028509692,
+              "log_loss": 0.03839988399948608,
+              "total_MAE": 0.8629234275512652,
+              "total_MSE": 3.8232336764550494,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0010186509847533688,
+              "log_loss": 0.028302491790637808,
+              "total_MAE": 1.282450109590728,
+              "total_MSE": 4.172427871310595,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.0869012429767746,
+              "log_loss": 0.2941126055685973,
+              "total_MAE": 6.4036833409529255,
+              "total_MSE": 146.69557675157034,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.034561772397748804,
+          "equal_game_log_loss": 0.10702000148122752,
+          "equal_game_total_MAE": 2.1335488072830078,
+          "equal_game_total_RMSE": 5.508177984878486,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 1.0909090909090908,
+              "total_MSE": 13.090909090909092,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.36363636363636365,
+              "total_MSE": 1.4545454545454546,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.36363636363636365,
+              "total_MSE": 1.4545454545454546,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 0.36363636363636365,
+              "total_MSE": 1.4545454545454546,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.09737920392415138,
+              "log_loss": 0.2906768349483707,
+              "total_MAE": 6.093853033375944,
+              "total_MSE": 108.99086053129297,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "family": {
+      "all_eligible": {
+        "H": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04986051061689143,
+          "equal_game_log_loss": 0.1876971768030228,
+          "equal_game_total_MAE": 3.9289872971919757,
+          "equal_game_total_RMSE": 7.035545407724275,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20027586709378298,
+              "log_loss": 0.6879012381536986,
+              "total_MAE": 5.419906363994014,
+              "total_MSE": 68.6890877981369,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 2,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0018457122238350586,
+              "log_loss": 0.03519832973065829,
+              "total_MAE": 1.5871450230791606,
+              "total_MSE": 12.14846669849149,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08118478302505251,
+              "log_loss": 0.24396757069195016,
+              "total_MAE": 6.166487113793384,
+              "total_MSE": 105.0378595343094,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04797542050329928,
+          "equal_game_log_loss": 0.23611491046841146,
+          "equal_game_total_MAE": 4.807295616711844,
+          "equal_game_total_RMSE": 8.352386731675105,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.19230009707561893,
+              "log_loss": 0.9723125519206359,
+              "total_MAE": 8.221845990624432,
+              "total_MSE": 143.90565480095452,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0015374687372397388,
+              "log_loss": 0.03427226010063808,
+              "total_MAE": 1.51141838332054,
+              "total_MSE": 10.848144981951338,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0034470252438063725,
+              "log_loss": 0.04773401779701409,
+              "total_MAE": 3.548130727761025,
+              "total_MSE": 40.45117869341168,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.003540680235249958,
+              "log_loss": 0.04899832870972312,
+              "total_MAE": 3.530749226647854,
+              "total_MSE": 40.40683510741047,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0034612969497754276,
+              "log_loss": 0.04796065667363288,
+              "total_MAE": 3.511067962692618,
+              "total_MSE": 40.36537768437655,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08356595477810524,
+              "log_loss": 0.2654116476088249,
+              "total_MAE": 8.520561409224596,
+              "total_MSE": 142.59699342466953,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.050186662773940655,
+          "equal_game_log_loss": 0.2346807924031498,
+          "equal_game_total_MAE": 4.67414872874246,
+          "equal_game_total_RMSE": 8.25964528304963,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.21950779731115488,
+              "log_loss": 0.989533009372565,
+              "total_MAE": 9.834063053550866,
+              "total_MSE": 163.8221774055199,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 3,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001144287284683674,
+              "log_loss": 0.030072489197535187,
+              "total_MAE": 1.6953990560672327,
+              "total_MSE": 11.261558855128888,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0027946764431915883,
+              "log_loss": 0.04669961575418982,
+              "total_MAE": 3.795337542595348,
+              "total_MSE": 38.43608623472212,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.006345559753814559,
+              "log_loss": 0.06625548451731078,
+              "total_MAE": 3.002020070971985,
+              "total_MSE": 33.97931005820236,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.002229333579038522,
+              "log_loss": 0.038418692449085336,
+              "total_MAE": 3.635566498870683,
+              "total_MSE": 33.784071117257014,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.0690983222717607,
+              "log_loss": 0.23710546312821248,
+              "total_MAE": 6.082506150398646,
+              "total_MSE": 128.04723753999386,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 10,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04876938005181297,
+          "equal_game_log_loss": 0.22080640863704817,
+          "equal_game_total_MAE": 4.652884484072875,
+          "equal_game_total_RMSE": 8.234237268341314,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20891178716512168,
+              "log_loss": 0.9060032176608193,
+              "total_MAE": 9.771776070168464,
+              "total_MSE": 162.80923201328227,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010941355132445003,
+              "log_loss": 0.02917400632689747,
+              "total_MAE": 1.7194710101826551,
+              "total_MSE": 11.402643240202034,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0026080962900295566,
+              "log_loss": 0.04477934263028671,
+              "total_MAE": 3.807642459897181,
+              "total_MSE": 38.2889973616659,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0052544691340906625,
+              "log_loss": 0.05952816755726584,
+              "total_MAE": 3.00250160947207,
+              "total_MSE": 33.52773030501033,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0023017666879674267,
+              "log_loss": 0.038709208358948116,
+              "total_MAE": 3.641514828284384,
+              "total_MSE": 33.65656391322711,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.072446025520424,
+              "log_loss": 0.2466445092880715,
+              "total_MAE": 5.9744009264325015,
+              "total_MSE": 127.1308135146585,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 10,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 72,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04691811832196913,
+          "equal_game_log_loss": 0.1559111163854985,
+          "equal_game_total_MAE": 3.1741447928942326,
+          "equal_game_total_RMSE": 6.702874412894998,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.20027586709378298,
+              "log_loss": 0.6879012381536986,
+              "total_MAE": 5.419906363994014,
+              "total_MSE": 68.6890877981369,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 2,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.5294842848127943e-07,
+              "log_loss": 0.00011297340944628862,
+              "total_MAE": 1.0,
+              "total_MSE": 12.0,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 12,
+              "positives": 2,
+              "brier": 0.08118478302505251,
+              "log_loss": 0.24396757069195016,
+              "total_MAE": 6.166487113793384,
+              "total_MSE": 105.0378595343094,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "H": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.036036732177909266,
+          "equal_game_log_loss": 0.13500155603794473,
+          "equal_game_total_MAE": 3.6755030546410854,
+          "equal_game_total_RMSE": 6.80617110359182,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0018457122238350586,
+              "log_loss": 0.03519832973065829,
+              "total_MAE": 1.5871450230791606,
+              "total_MSE": 12.14846669849149,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.005285567119559367,
+              "log_loss": 0.05303864074727661,
+              "total_MAE": 3.4667950940950996,
+              "total_MSE": 37.03932702465432,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.08852654902260097,
+              "log_loss": 0.26425191031618583,
+              "total_MAE": 5.539866393978131,
+              "total_MSE": 99.08260048299361,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.03873674442910325,
+          "equal_game_log_loss": 0.1526369261630469,
+          "equal_game_total_MAE": 4.383177304444778,
+          "equal_game_total_RMSE": 7.699619210237965,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.12928068399720435,
+              "log_loss": 0.4482528036178133,
+              "total_MAE": 5.717285907033544,
+              "total_MSE": 75.37484950561205,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0015374687372397388,
+              "log_loss": 0.03427226010063808,
+              "total_MAE": 1.51141838332054,
+              "total_MSE": 10.848144981951338,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0034470252438063725,
+              "log_loss": 0.04773401779701409,
+              "total_MAE": 3.548130727761025,
+              "total_MSE": 40.45117869341168,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.003540680235249958,
+              "log_loss": 0.04899832870972312,
+              "total_MAE": 3.530749226647854,
+              "total_MSE": 40.40683510741047,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0034612969497754276,
+              "log_loss": 0.04796065667363288,
+              "total_MAE": 3.511067962692618,
+              "total_MSE": 40.36537768437655,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.09115331141134368,
+              "log_loss": 0.28860349007945985,
+              "total_MAE": 8.48041161921309,
+              "total_MSE": 148.25842992323103,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.04110712792396294,
+          "equal_game_log_loss": 0.15102007082296567,
+          "equal_game_total_MAE": 4.3705411933646685,
+          "equal_game_total_RMSE": 7.570605723199691,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.1587821299051158,
+              "log_loss": 0.46776794004350164,
+              "total_MAE": 8.175756666246267,
+              "total_MSE": 92.37935126189304,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 6,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.001144287284683674,
+              "log_loss": 0.030072489197535187,
+              "total_MAE": 1.6953990560672327,
+              "total_MSE": 11.261558855128888,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0027946764431915883,
+              "log_loss": 0.04669961575418982,
+              "total_MAE": 3.795337542595348,
+              "total_MSE": 38.43608623472212,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.006345559753814559,
+              "log_loss": 0.06625548451731078,
+              "total_MAE": 3.002020070971985,
+              "total_MSE": 33.97931005820236,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.002229333579038522,
+              "log_loss": 0.038418692449085336,
+              "total_MAE": 3.635566498870683,
+              "total_MSE": 33.784071117257014,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.07534678057793348,
+              "log_loss": 0.25690620297617134,
+              "total_MAE": 5.919167325436496,
+              "total_MSE": 134.04404856966013,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.03962296542948264,
+          "equal_game_log_loss": 0.14739325721535682,
+          "equal_game_total_MAE": 4.34831057980901,
+          "equal_game_total_RMSE": 7.5428424789595825,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.14747819497267153,
+              "log_loss": 0.44479369876857744,
+              "total_MAE": 8.097203261060566,
+              "total_MSE": 91.1312859255772,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0010941355132445003,
+              "log_loss": 0.02917400632689747,
+              "total_MAE": 1.7194710101826551,
+              "total_MSE": 11.402643240202034,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0026080962900295566,
+              "log_loss": 0.04477934263028671,
+              "total_MAE": 3.807642459897181,
+              "total_MSE": 38.2889973616659,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0052544691340906625,
+              "log_loss": 0.05952816755726584,
+              "total_MAE": 3.00250160947207,
+              "total_MSE": 33.52773030501033,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 0.0023017666879674267,
+              "log_loss": 0.038709208358948116,
+              "total_MAE": 3.641514828284384,
+              "total_MSE": 33.65656391322711,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.07900112997889217,
+              "log_loss": 0.2673751196501653,
+              "total_MAE": 5.821530309957205,
+              "total_MSE": 133.3596152287003,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 69,
+          "positive_transitions": 8,
+          "equal_game_Brier": 0.033094339882986955,
+          "equal_game_log_loss": 0.10321549562042037,
+          "equal_game_total_MAE": 2.9206605503433423,
+          "equal_game_total_RMSE": 6.461701888996477,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.5294842848127943e-07,
+              "log_loss": 0.00011297340944628862,
+              "total_MAE": 1.0,
+              "total_MSE": 12.0,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 12,
+              "positives": 1,
+              "brier": 1.596895485025977e-05,
+              "log_loss": 0.0011616386859652622,
+              "total_MAE": 2.1528250931926665,
+              "total_MSE": 27.94806834593616,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 11,
+              "positives": 2,
+              "brier": 0.08852654902260097,
+              "log_loss": 0.26425191031618583,
+              "total_MAE": 5.539866393978131,
+              "total_MSE": 99.08260048299361,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      },
+      "candidate_nonterminal": {
+        "H": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.03777165490130043,
+          "equal_game_log_loss": 0.1416957037548904,
+          "equal_game_total_MAE": 3.3206497210623644,
+          "equal_game_total_RMSE": 6.414364258963785,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0020133373913526296,
+              "log_loss": 0.038274934168594905,
+              "total_MAE": 1.7314309342681753,
+              "total_MSE": 13.252872761990716,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.005748652543319027,
+              "log_loss": 0.0565930931577942,
+              "total_MAE": 2.5243309100753817,
+              "total_MSE": 23.008645831328902,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.005748652543319027,
+              "log_loss": 0.0565930931577942,
+              "total_MAE": 2.5243309100753817,
+              "total_MSE": 23.008645831328902,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.005748652543319027,
+              "log_loss": 0.0565930931577942,
+              "total_MAE": 2.5243309100753817,
+              "total_MSE": 23.008645831328902,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.09737920392415138,
+              "log_loss": 0.2906768349483707,
+              "total_MAE": 6.093853033375944,
+              "total_MSE": 108.99086053129297,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HN": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.04042325616147139,
+          "equal_game_log_loss": 0.15933615245996555,
+          "equal_game_total_MAE": 3.9826517471649936,
+          "equal_game_total_RMSE": 7.223948468200321,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.12928068399720435,
+              "log_loss": 0.4482528036178133,
+              "total_MAE": 5.717285907033544,
+              "total_MSE": 75.37484950561205,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 0,
+                "tn": 8,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.001677211418686699,
+              "log_loss": 0.03733817654430372,
+              "total_MAE": 1.6488200545314982,
+              "total_MSE": 11.834339980310551,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0037317535972420392,
+              "log_loss": 0.05044547294802098,
+              "total_MAE": 2.4202484950719594,
+              "total_MSE": 20.98703411588788,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.00383392267881686,
+              "log_loss": 0.05182472121643083,
+              "total_MAE": 2.4012868574939548,
+              "total_MSE": 20.938659294795656,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.003747322731026463,
+              "log_loss": 0.05069271535887784,
+              "total_MAE": 2.3798163877246066,
+              "total_MSE": 20.893433015122284,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.10026864254585192,
+              "log_loss": 0.31746302507434676,
+              "total_MAE": 9.328452781134398,
+              "total_MSE": 163.08427291555415,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.04253648830826398,
+          "equal_game_log_loss": 0.15723519442868752,
+          "equal_game_total_MAE": 4.012075093292693,
+          "equal_game_total_RMSE": 7.292764234865108,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.1587821299051158,
+              "log_loss": 0.46776794004350164,
+              "total_MAE": 8.175756666246267,
+              "total_MSE": 92.37935126189304,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 2,
+                "tn": 6,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0012483029102453756,
+              "log_loss": 0.03277546379470911,
+              "total_MAE": 1.6099160608720446,
+              "total_MSE": 11.653793499787154,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002989294603617108,
+              "log_loss": 0.048590159608457834,
+              "total_MAE": 2.7924552735281365,
+              "total_MSE": 21.944713222784227,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.006913442591235817,
+              "log_loss": 0.07137034540596195,
+              "total_MAE": 2.0489841197888286,
+              "total_MSE": 20.535935324921663,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.002404301203642987,
+              "log_loss": 0.04031043680552634,
+              "total_MAE": 2.9342543813407334,
+              "total_MSE": 25.144214375953744,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.08288145863572677,
+              "log_loss": 0.28259682091396837,
+              "total_MAE": 6.511084057980146,
+              "total_MSE": 147.44845342662614,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "HNS_TEXT": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.0410825171383025,
+          "equal_game_log_loss": 0.15336483894767225,
+          "equal_game_total_MAE": 3.990325303825999,
+          "equal_game_total_RMSE": 7.266797780852853,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.14747819497267153,
+              "log_loss": 0.44479369876857744,
+              "total_MAE": 8.097203261060566,
+              "total_MSE": 91.1312859255772,
+              "confusion_at_point5": {
+                "tp": 1,
+                "fp": 1,
+                "tn": 7,
+                "fn": 1
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.001193398294099022,
+              "log_loss": 0.03168987684959657,
+              "total_MAE": 1.6295577408292947,
+              "total_MSE": 11.772332244456198,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0027396429280989805,
+              "log_loss": 0.04569848760079231,
+              "total_MAE": 2.808726414199114,
+              "total_MSE": 21.868606247314755,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.005714370477512925,
+              "log_loss": 0.0636595670172627,
+              "total_MAE": 2.0585290543170456,
+              "total_MSE": 20.285674619885256,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0024682531806579327,
+              "log_loss": 0.040234797881207124,
+              "total_MAE": 2.9442520115970483,
+              "total_MSE": 25.084624138043885,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.0869012429767746,
+              "log_loss": 0.2941126055685973,
+              "total_MAE": 6.4036833409529255,
+              "total_MSE": 146.69557675157034,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 9,
+                "fn": 1
+              }
+            }
+          ]
+        },
+        "H_LOOKUP": {
+          "games": 6,
+          "rows": 64,
+          "positive_transitions": 3,
+          "equal_game_Brier": 0.034561772397748804,
+          "equal_game_log_loss": 0.10702000148122752,
+          "equal_game_total_MAE": 2.4971851709193715,
+          "equal_game_total_RMSE": 6.01316942479437,
+          "per_game": [
+            {
+              "game_id": "policy_B01_G2",
+              "rows": 10,
+              "positives": 2,
+              "brier": 0.10999143046234147,
+              "log_loss": 0.3514431739389944,
+              "total_MAE": 4.525621628503923,
+              "total_MSE": 55.59474229276174,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 8,
+                "fn": 2
+              }
+            },
+            {
+              "game_id": "policy_B02_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 1.0909090909090908,
+              "total_MSE": 13.090909090909092,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B03_G2",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 1.0909090909090908,
+              "total_MSE": 13.090909090909092,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B04_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 1.0909090909090908,
+              "total_MSE": 13.090909090909092,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B05_G1",
+              "rows": 11,
+              "positives": 0,
+              "brier": 0.0,
+              "log_loss": 0.0,
+              "total_MAE": 1.0909090909090908,
+              "total_MSE": 13.090909090909092,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 0,
+                "tn": 11,
+                "fn": 0
+              }
+            },
+            {
+              "game_id": "policy_B06_G2",
+              "rows": 10,
+              "positives": 1,
+              "brier": 0.09737920392415138,
+              "log_loss": 0.2906768349483707,
+              "total_MAE": 6.093853033375944,
+              "total_MSE": 108.99086053129297,
+              "confusion_at_point5": {
+                "tp": 0,
+                "fp": 1,
+                "tn": 8,
+                "fn": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "policy_value_identified": false,
+  "real_structured_reporting_condition_collected": false,
+  "unrestricted_language_information_ruled_out": false
+}

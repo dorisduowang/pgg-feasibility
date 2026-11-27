@@ -1,0 +1,40 @@
+{
+  "export_schema": 1,
+  "transformation": "explicit field whitelist; no recursive copy of host-only objects",
+  "source_paths_are_relative_to_private_research_workspace": true,
+  "sources": [
+    {
+      "workspace_relative_path": "pgg_language_early_warning_audit_20261127/FEATURES_AND_TARGETS.json",
+      "sha256": "818d149a58597fc9f324e8161d17bb3d3edab2d2e4ae3e41022c0a49dd8e31a1"
+    },
+    {
+      "workspace_relative_path": "pgg_language_early_warning_audit_20261127/FOLD_AUDIT.json",
+      "sha256": "eb8b3ed00db0c3ce5fcda45f25d64f8ae175bd057a97bc3eb774e72081f5019c"
+    },
+    {
+      "workspace_relative_path": "pgg_language_early_warning_audit_20261127/OUT_OF_FOLD_PREDICTIONS.json",
+      "sha256": "69508ae4f7f2bff61fd0706921c9e110525d67dc6c2eee39c29aafaa1b4478fe"
+    },
+    {
+      "workspace_relative_path": "pgg_language_early_warning_audit_20261127/RESULTS.json",
+      "sha256": "0c7a041ef00860a0207b28a522e104f2e354d224357cbef39f5f137f5839fecc"
+    },
+    {
+      "workspace_relative_path": "pgg_language_early_warning_audit_20261127/run_audit.py",
+      "sha256": "3f8b73435eb526a284ff72a9b2a743299b410c78112e406f29b616caaccaab76"
+    }
+  ],
+  "excluded_fields_and_classes": [
+    "API request/response envelopes and raw output",
+    "private reasoning or chain of thought",
+    "private calculator queries/results and private stage prompts",
+    "host_only events except explicitly whitelisted public-policy score/route fields",
+    "authorization, credentials, keychain and budget/account sources",
+    "application materials",
+    "chats and private mentor feedback",
+    "personal email and local absolute paths",
+    "manual-review identities and submission provenance"
+  ],
+  "analysis_scope": "This reuses only the six H games from current_policy, so it contributes no independent behavioral sample. It contains 72 decision-time transitions, 69 candidates for added language activation, eight <=7 risk events, and eight separate declines that remain >=8. Six game-held-out and four trajectory-family-held-out analyses are exploratory after outcomes were inspected. Saved OOF predictions are reproduced without fitting; full fitting needs optional scientific dependencies and is not required by quickstart. Numeric mentions are not newly elicited private intentions or a structured-reporting treatment.",
+  "public_export_does_not_replay_or_generate_agents": true
+}

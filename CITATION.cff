@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its research artifacts."
+title: "Language and automated enforcement in public goods games"
+authors:
+  - family-names: Wang
+    given-names: Duo
+type: software
+version: "2026.11.27"
+date-released: 2026-11-27
+url: "https://github.com/dorisduowang/pgg-feasibility"
+repository-code: "https://github.com/dorisduowang/pgg-feasibility"
+abstract: "Experiments, public game data, analytical benchmarks and offline reproductions for language-conditioned enforcement and collective earnings."
