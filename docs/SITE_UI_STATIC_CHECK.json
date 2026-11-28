@@ -1,12 +1,13 @@
 {
   "kind": "PURE_STATIC_UI_CHECK_NOT_MODEL_DATA",
-  "passed": 10,
+  "passed": 11,
   "checks": [
-    "all registry renders eight of 34",
+    "registry opens with completed studies",
+    "all registry renders eight of 33",
     "featured renderer uses the completed announcement study",
     "ID search opacity finds shelved design",
     "version search finds registered version text",
-    "planned status displays exactly two unrun studies",
+    "planned status displays only the current unrun comparison",
     "archived status paginates 16 correctly",
     "unmatched query displays explicit empty state",
     "GitHub deep reading works for mirrored site",
@@ -14,10 +15,12 @@
     "non-web schemes and machine paths rejected"
   ],
   "registry_counts": {
-    "all": 34,
+    "all": 33,
     "completed": 16,
     "archived": 16,
-    "planned": 2
+    "planned": 1
   },
-  "limitations": ["Minimal DOM stubs test renderer behavior and URL rewriting; browser visual interaction is checked separately."]
+  "limitations": [
+    "Minimal DOM stubs test renderer behavior and URL rewriting; browser visual interaction is checked separately."
+  ]
 }
