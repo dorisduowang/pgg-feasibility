@@ -1,8 +1,10 @@
 # Coverage of the research questions
 
-The complete H/H+L policy pilot is finished. It estimates the total effect of a
-disclosed language-warning policy on full-game group net earnings. It does not
-complete the distinct rule-learning and communication questions below.
+The 60-block announcement experiment is finished. It separates monitoring
+disclosure from announced future language control in rounds 1 to 3, before
+punishment is available. The earlier full-game pilot remains a separate
+6-block comparison. Neither is a matched test of the rule-learning questions
+below.
 
 | Question                                                     | Existing evidence                                                                                                                                                                                                                                    | What is still missing                                                                                                                                             |
 | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -29,6 +31,7 @@ opacity-by-communication comparison.
 
 ## Evidence and provenance
 
+- [Completed announcement experiment](../studies/announcement_screen/)
 - [Full/coarse disclosure diagnostic](study-history.md#disclosure)
 - [Early Qwen chat/no-chat feasibility](study-history.md#qwen-six)
 - [Public versus private preparation](study-history.md#public-private-control)

@@ -6,7 +6,7 @@
 python3 reproduce.py
 ```
 
-Only Python's standard library is required. The command checks five separate
+Only Python's standard library is required. The command checks 6 separate
 saved-data studies and prints a compact summary. Use `--full` for all
 recomputed group values and prediction tables. It does not generate agent
 responses, read credentials, load a language scorer, or download weights.
@@ -14,6 +14,7 @@ responses, read credentials, load a language scorer, or download weights.
 Each study also has a standalone entry:
 
 ```bash
+python3 studies/announcement_screen/reproduce.py
 python3 studies/current_policy/reproduce.py
 python3 studies/reference_inheritance/reproduce.py
 python3 studies/early_warning/reproduce.py
@@ -86,7 +87,8 @@ verification above.
 
 ## Study units
 
-The complete-policy primary has six block differences from 12 fresh games.
+The announcement primary has 60 block differences from 180 fresh openings.
+The earlier complete-policy study has 6 block differences from 12 full games.
 The reference experiment has four producer-pair blocks from a shared prefix;
 its branches are dependent counterfactual continuations. The warning audit
 reuses six H games, adding no behavioral sample. The mixed-model screen is a

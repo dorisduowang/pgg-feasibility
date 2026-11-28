@@ -1,69 +1,52 @@
 {
   "status": "passed",
-  "five_studies_verified": true,
-  "root_summary_lines": 43,
-  "full_flag_verified": true,
-  "works_outside_repository_cwd": true,
+  "studies_verified": 6,
   "new_model_calls": 0,
   "new_scorer_calls": 0,
-  "source_files_mutated": false,
   "secret_email_absolute_path_pattern_findings": [],
   "excluded_object_key_findings": [],
-  "offline_ledger_software_tests_passed": 4,
-  "scope": "Only explicitly listed five-study export files, not other contributors files. Source hashes identify originals; public-file hashes below identify transformed outputs.",
-  "results": {
-    "current_policy": {
-      "verified": true,
-      "independent_units": 6,
-      "fresh_games": 12,
-      "mean_net_H": 1727.4,
-      "mean_net_HL": 1360.4,
-      "mean_HL_minus_H": -367.00000000000006,
-      "percent_difference_relative_to_H": -21.24580294083594
-    },
-    "reference_inheritance": {
-      "verified": true,
-      "independent_blocks": 4,
-      "primary_mean_delta_ref": -7.2960000000000065,
-      "secondary_mean_policy_by_reference_interaction": 0.0
-    },
-    "early_warning": {
-      "verified": true,
-      "source_games": 6,
-      "transitions": 72,
-      "candidate_transitions": 69,
-      "risk_events": 8,
-      "unpunished_drop_events": 8
-    },
-    "enforcement_demand": {
-      "verified": true,
-      "source_histories": 2,
-      "blocks_source_by_repeat": 4,
-      "groups": 20
-    },
-    "mixed_model": {
-      "verified": true,
-      "paired_states": 6,
-      "positive_pairs": 6,
-      "negative_pairs": 0,
-      "behavioral_gate_pass": false
-    }
-  },
+  "application_documents_uploaded": false,
+  "scope": "6 named public study exports; field-whitelisted data and local reproduction, excluding operational and application files.",
   "files": [
     {
-      "path": "analysis/test_public_reproduction.py",
-      "sha256": "89958e206b4ae75fa05343194647a3f5333bfb03364103fc44c50995a7ae3d46",
-      "bytes": 1718
+      "path": "studies/announcement_screen/EXPORT_VERIFICATION.json",
+      "sha256": "1da39e412ad1a27c4e48279121ac188fed0ac83f6b8fb49032c376d35fac8a23",
+      "bytes": 1534
     },
     {
-      "path": "reproduce.py",
-      "sha256": "589c7032f2c9a6dfb785b0c300427989a0ac7121acbac791a457debeb762db76",
-      "bytes": 1480
+      "path": "studies/announcement_screen/PROVENANCE.json",
+      "sha256": "171a7c5ae81a95ada955e61e7871897ef91fee011125d06b73e8a388e09df72e",
+      "bytes": 1464
     },
     {
-      "path": "studies/PUBLIC_DATA_SCHEMA.md",
-      "sha256": "77835026c7fbe2e22b3fb40d8f1a8a10664e49cdca93b11ac98b3d449565bd7f",
-      "bytes": 6435
+      "path": "studies/announcement_screen/README.md",
+      "sha256": "7046f418dedd528581ba8a1fd0a1392228842d3289d802a56eddfc2a43044315",
+      "bytes": 3319
+    },
+    {
+      "path": "studies/announcement_screen/data.json",
+      "sha256": "88111e68cae82765cb81da50f3c653c05ff584cf44dc501b57b125e918c6b098",
+      "bytes": 1028668
+    },
+    {
+      "path": "studies/announcement_screen/design.json",
+      "sha256": "c84b056622e281932fb690b696577a4d3f842f292c30ab785742d45db03da3bb",
+      "bytes": 50286
+    },
+    {
+      "path": "studies/announcement_screen/public_rules.json",
+      "sha256": "17a33dcd897a1046a9492e65a8b80ad406df54cdd6f93dda2ca9df77108399a7",
+      "bytes": 16012
+    },
+    {
+      "path": "studies/announcement_screen/reproduce.py",
+      "sha256": "a01c43718176f870cf4f8a293abfc3b691b18fc7ec8ed3feb25a177597aa25bf",
+      "bytes": 7358
+    },
+    {
+      "path": "studies/announcement_screen/summary.json",
+      "sha256": "85b519a2f861f047a3b9738decf5284f2b0a444deb9c8a61d44a66290d3ca12f",
+      "bytes": 2506
     },
     {
       "path": "studies/current_policy/PROVENANCE.json",

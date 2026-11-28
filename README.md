@@ -1,88 +1,83 @@
 # Language and automated enforcement in public goods games
 
-**An independent research project by Duo Wang (Doris Wang).**
+An independent research project by Duo Wang (Doris Wang).
 
-How does making public language an input to automatic enforcement change
-cooperation, strategic expression, and collective earnings? This repository
-contains experimental records, analytical benchmarks, public game data,
-figures, and offline reproductions of a continuing research project.
+When agents know their words can activate punishment, the monitor becomes part
+of the game. I study how that control changes cooperation before enforcement
+begins and how the resulting messages become the monitor's future reference.
 
 ## Current result
 
-Twelve fresh 15-round games were allocated to six blocks. Each contained one
-contribution-history policy (H) and one history-plus-language policy (H+L).
-Both allowed public communication. In this fixed-reference-10 implementation,
-adding the language rule **reduced mean group net earnings by 367.0 tokens
-(21.25%)**, with a negative contrast in every block.
+In **60 randomized blocks**, announcing future language control reduced opening
+group earnings by **54.19 tokens (16.45%)** relative to describing the same
+monitor without giving its scores control over punishment or payoffs. Each
+block contained 1 fresh game under each of 3 conditions. Games announced 15
+rounds, while collection paused after round 3. Punishment was unavailable in
+all observed rounds.
 
-| Full-game outcome, six games per policy |       H |     H+L |
-| --------------------------------------- | ------: | ------: |
-| Group net earnings, all 15 rounds       | 1,727.4 | 1,360.4 |
-| Contribution per player-round           |   14.65 |    4.46 |
-| Rounds with punishment active           |    0.50 |    6.83 |
-| Actual sanction deductions              |       0 |       0 |
+| Opening outcome                             |      H | SHADOW |   LIVE |
+| ------------------------------------------- | -----: | -----: | -----: |
+| Mean group earnings, rounds 1 to 3          | 325.28 | 329.51 | 275.32 |
+| Games with all 12 contributions equal to 20 |   9/60 |  13/60 |   0/60 |
 
-The pre-specified exploratory 95% t interval for the six block differences is
-[-566.26, -167.74]. The loss came from lower contributions, not realized
-punishment costs. Contributions already differed during the first three
-rounds, when enforcement was unavailable. This is the total effect of the
-disclosed policy; these paths do not separately identify mediation.
+LIVE minus SHADOW is −54.19 with a pre-specified 98.75% interval
+[−70.37, −38.01]. SHADOW minus H is +4.23 [−14.61, 23.07]. The pre-specified
+position rule places SHADOW closer to H, without establishing their equivalence.
+This identifies an opening effect of the announcement arrangement in the fixed
+model and wording.
 
-![Full-game earnings and all six policy contrasts](figures/full_policy_comparison.svg)
+![Opening earnings and pre-specified announcement contrasts](figures/announcement_comparison.svg)
 
-## Complementary evidence
+[Public data and offline reproduction](studies/announcement_screen/)
 
-- **Complete-policy comparison:** the 12-game study above. Old pilot games are
-  excluded from its primary estimate. [Data and reproduction](studies/current_policy/)
-- **Controlled reference inheritance:** a separate four-pair experiment changes
-  which policy-generated messages become a later scoring reference. Fresh
-  communication and free contributions produce a mean controlled,
-  probability-weighted continuation effect of -7.296 group tokens. This is not
-  an identified mediator of the -367.0 policy contrast.
-  [Data and reproduction](studies/reference_inheritance/)
-- **Incremental-warning audit:** whole-game-held-out analysis of the six H games
-  finds no stable predictive increment from the tested lexical features where
-  language could add enforcement. This does not rule out all language methods.
-  [Data and reproduction](studies/early_warning/)
+## How this changes the earlier result
 
-The [study registry](data/research_registry.json) and
-[research history](docs/study-history.md) cover earlier enforcement-demand,
-mixed-model, communication and interface diagnostics, alongside shelved and
-unexecuted designs. Rule versions and experimental units are kept separate.
+The earlier 6-block pilot observed 12 full 15-round games. Mean group earnings
+were 1,727.4 under H and 1,360.4 under the language policy, a difference of
+−367.0 tokens (−21.25%) with exploratory 95% interval [−566.26, −167.74].
+Actual deductions were zero, so its observed loss came from lower contributions.
 
-## Explore
+The comparable opening LIVE minus H gap was −91.8 then and −49.96 in the new
+sample. Fully cooperative H openings were 4/6 and 9/60. This makes the earlier
+opening estimate's small-sample sensitivity visible. The old full-game outcome
+remains a separate observation, since the new study has no rounds 4 to 15 from
+which to estimate a revised full-game magnitude.
 
-- [Illustrated research note](https://dorisduowang.github.io/pgg-feasibility/), preserving the original Qwen interactions with current research updates
-- [Complete study registry](https://dorisduowang.github.io/pgg-feasibility/research.html)
-- [Research overview](docs/overview.md)
-- [Question coverage and unfinished tests](docs/research-question-coverage.md)
-- [Game and analytical benchmarks](docs/theory.md)
-- [Related work](docs/related-work.md)
-- [Planned mechanism study](docs/future-mechanism.md), explicitly unexecuted
-- [Data and reproducibility](docs/reproduction.md)
-- [Original Qwen feasibility article](archive/qwen-20261120/)
+The [complete-game records](studies/current_policy/) remain available alongside
+the [controlled reference experiment](studies/reference_inheritance/). In that
+separate experiment, changing which policy-generated messages became the
+monitor's reference reduced probability-weighted continuation earnings by 7.296
+tokens across 4 producer pairs. It is a controlled reference effect rather than
+an identified mediator of either policy contrast.
 
-## Reproduce without model calls
+## Where the project goes next
+
+The announcement experiment locates a design problem where language receives
+punishment control. The next task is to specify that control rule around the
+payoff consequences of enforcement, then evaluate complete-game earnings after
+agents adapt. The [design note](docs/future-mechanism.md) connects this task to
+reference updating. Earlier learning questions remain in the
+[coverage record](docs/research-question-coverage.md).
+
+## Explore and reproduce
+
+The [illustrated research note](https://dorisduowang.github.io/pgg-feasibility/)
+retains the original interactive Qwen case. The
+[research record](https://dorisduowang.github.io/pgg-feasibility/research.html)
+connects the latest experiment to the versioned
+[study registry](data/research_registry.json). The
+[overview](docs/overview.md) gives the research argument and
+[history](docs/study-history.md) preserves earlier diagnostics.
 
 ```bash
 python3 reproduce.py
 ```
 
-This standard-library entry audits saved data. It does not read API credentials,
-generate responses, download model weights, or incur API charges. Study-specific
-instructions are in the reproduction guide.
+The standard-library entry checks 6 saved-data studies without model calls.
+[Reproduction instructions](docs/reproduction.md) explain each export and
+analysis. The [theory note](docs/theory.md) states the payoff benchmark, while
+[related work](docs/related-work.md) positions the mechanism.
 
-For a local site preview, run `python3 -m http.server 8000` and open
-`http://localhost:8000/`.
-
-## Scope and citation
-
-The main comparison has one agent model and six games per arm; the reference
-study has four producer pairs from one common history. Players, messages,
-branches and API returns are not additional independent experimental units.
-The project does not establish language superiority over structured reports,
-optimal adaptive timing, human generalization, or a first-ever feedback theory.
-
-Application documents, private correspondence, credentials and provider-internal
-responses are not included. Use [CITATION.cff](CITATION.cff) when citing this
-evolving research artifact. Updated 2026-11-27.
+Application documents and operational access records are not part of this
+public project. Citation information is in [CITATION.cff](CITATION.cff).
+Updated 2026-11-27.

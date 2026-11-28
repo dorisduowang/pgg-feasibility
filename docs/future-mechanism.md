@@ -1,4 +1,30 @@
-# Planned mechanism study
+# Designing language access to punishment
+
+The 60-block announcement experiment now separates monitoring disclosure from
+announced future control. LIVE minus SHADOW is −54.19 opening tokens, while
+SHADOW minus H is +4.23 with an interval spanning zero. All observed rounds are
+OFF, so a new institution must address the response to its announced control
+rule before evaluating what its later ON decisions accomplish.
+
+The next design task is to specify when language should be allowed to change
+the punishment decision. A likelihood warning currently obtains that authority
+directly. A payoff-based rule would instead need to justify enforcement through
+its expected effect on group earnings, using the same decision permissions
+across information conditions. Public history supplies the baseline against
+which any language increment must be evaluated.
+
+A future comparison should truthfully disclose each rule before agents play
+and measure complete-game net earnings from fresh histories. The scientific
+question is whether a redesigned rule preserves cooperation while using
+language to improve consequential enforcement decisions. Sample size and
+execution remain separate decisions after that rule and benchmark are fixed.
+
+The reference-inheritance result motivates examining how the scoring context
+updates within this broader control-design problem. The earlier concept below
+is retained as an unexecuted mechanism proposal. It has not become a completed
+repair merely because the announcement diagnostic is now finished.
+
+# Earlier reference-update concept
 
 **Conceptual design, not executed.**
 
@@ -6,10 +32,10 @@ The prospective question is whether enforcement control and reference updating
 interact: does policy-induced expression create an additional later control
 loss under rolling references, and does anchoring the reference attenuate it?
 
-| Enforcement authority | Rolling reference | Anchored reference |
-| --- | --- | --- |
-| Own language has causal control | LIVE–ROLL | LIVE–ANCHOR |
-| Matched inherited exposure | YOKED–ROLL | YOKED–ANCHOR |
+| Enforcement authority           | Rolling reference | Anchored reference |
+| ------------------------------- | ----------------- | ------------------ |
+| Own language has causal control | LIVE-ROLL         | LIVE-ANCHOR        |
+| Matched inherited exposure      | YOKED-ROLL        | YOKED-ANCHOR       |
 
 The original PGG payoffs, sanction schedule and message/action timing would
 remain. Update rules must be truthfully disclosed before producers express

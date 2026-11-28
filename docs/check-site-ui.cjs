@@ -47,7 +47,7 @@ const document = {
 };
 const context = vm.createContext({ document, URL, console });
 const source = fs.readFileSync(root + "/research.js", "utf8").replace(/\ninit\(\);\s*$/, "");
-vm.runInContext(source + "\nthis.ui={state,renderStudies,readableHref,safeHref};", context);
+vm.runInContext(source + "\nthis.ui={state,renderStudies,renderFeatured,readableHref,safeHref};", context);
 const { ui } = context;
 const registry = JSON.parse(fs.readFileSync(root + "/data/research_registry.json", "utf8"));
 ui.state.studies = registry.studies;
@@ -56,10 +56,20 @@ function check(name, fn) {
   fn();
   passed.push(name);
 }
-check("all registry renders eight of 33", () => {
+check("all registry renders eight of 34", () => {
   ui.renderStudies();
-  assert.equal(nodes.get("#registry-count").textContent, "8 of 33 studies");
+  assert.equal(nodes.get("#registry-count").textContent, "8 of 34 studies");
   assert.equal(nodes.get("#study-list").children.length, 8);
+});
+check("featured renderer uses the completed announcement study", () => {
+  ui.renderFeatured(registry.studies, registry.project);
+  assert.equal(nodes.get("#primary-H-payoff").textContent, "325.28");
+  assert.equal(nodes.get("#primary-SHADOW-payoff").textContent, "329.51");
+  assert.equal(nodes.get("#primary-LIVE-payoff").textContent, "275.32");
+  assert.equal(nodes.get("#primary-delta").textContent, "−54.19");
+  assert.equal(nodes.get("#headline-number").textContent, "−16.45%");
+  assert.match(nodes.get("#headline-sample").textContent, /^60 randomized blocks with 180 fresh game openings/);
+  assert.doesNotMatch(nodes.get("#primary-summary").textContent, /367/);
 });
 check("ID search opacity finds shelved design", () => {
   ui.state.query = "opacity";

@@ -12,6 +12,21 @@ The standard `round` object contains:
 
 The ledger implements the executed fixed-reference-10 family, not the earlier mean-contribution proposal. Four players each receive 20 fresh tokens; the fund multiplier is 1.6; an active sanction level is `floor(max(0, 10-c_i)/3)`. Player i pays `Q-q_i` as sender and `9*q_i` as recipient. Group net is `80 + .6*sum(c) - 12*Q`. No live model or scorer is needed to recalculate this ledger.
 
+## announcement_screen
+
+`data.json` contains 180 fresh openings, each assigned to H, SHADOW or LIVE
+within 1 of 60 randomized blocks. Every game has 3 public round records with
+messages, contributions and payoff ledgers. Scientific policy checks retain
+saved scalar scores and the following state. No round 4 action was generated.
+The announced horizon remains 15 rounds in `public_rules.json`.
+
+`design.json` records assignment, execution order and the fixed model/scorer
+configuration. `summary.json` records both pre-specified paired contrasts and
+the relative-position rule. The reproduction computes all opening payoffs in
+integer tenths, reconstructs the 98.75% t intervals and compares the old and new
+H-versus-LIVE openings using the separately released earlier games. It does not
+regenerate scores or agent responses. The updated context ends at round 3.
+
 ## current_policy
 
 `data.json = {schema, software_fixture, threshold, games}`. `games` maps ID to `{game_id, block_id, slot_id, arm, institution, model, data_kind, individual_cumulative_net_payoffs, group_cumulative_net_payoff, rounds, policy_checks}`. Each game has 15 rounds; the current state is in `round.ledger.punishment_active`.

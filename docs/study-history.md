@@ -1,6 +1,6 @@
 # Versioned study history
 
-The current complete-policy pilot uses six fresh randomized blocks. The earlier diagnostics below explain the development of the question; their observations are not pooled into that primary sample. The registry preserves completed checks, stopped screens, shelved arguments and unexecuted designs.
+The latest announcement study contains 60 randomized blocks with 180 fresh openings. The earlier full-game pilot contains 6 blocks and 12 complete games. Their observations remain separate, and the historical record below preserves the development of the research question.
 
 All payoff numbers are game tokens. A message count, model-return count or branch count is never presented as an independent sample size. The downloadable historical file contains whitelisted aggregates, not raw provider records or model reasoning.
 
@@ -15,6 +15,25 @@ All payoff numbers are game tokens. A message count, model-return count or branc
 - Accurate numerical reports or coded dialogue summaries in a pilot do not prove universal sufficiency of every structured communication protocol.
 - Mixed-model screening revealed positive ON effects at one history; it does not establish negative effects elsewhere or language information value.
 - Free out-of-fold forecast analysis cannot supply unobserved ON counterfactual actions or convert prediction error into welfare gains.
+
+## Latest announcement study
+
+<a id="announcement-screen"></a>
+
+Each of 60 randomized blocks contains 1 fresh H, SHADOW and LIVE opening.
+SHADOW describes the same monitoring technology as LIVE while explicitly
+excluding language scores from punishment and payoff rules. All 3 observed
+rounds precede any possible active punishment.
+
+Mean opening earnings are 325.28, 329.51 and 275.32 respectively. LIVE minus
+SHADOW is −54.19 with pre-specified 98.75% interval [−70.37, −38.01]. SHADOW
+minus H is +4.23 [−14.61, 23.07]. The pre-specified classification is closer
+to H, without an equivalence claim.
+
+The comparable LIVE minus H opening difference is −49.96, compared with −91.8
+in the earlier full-game pilot. H full-cooperation counts are 9/60 and 4/6.
+These new openings do not replace the older −367 complete-game estimate.
+[Public records and reproduction](../studies/announcement_screen/).
 
 ## Research families
 
