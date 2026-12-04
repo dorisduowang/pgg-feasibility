@@ -408,7 +408,7 @@
       </section>
 
       <section id="human-text-audit" aria-labelledby="human-text-title">
-        <h2 id="human-text-title">Do human text clusters capture strategy or amount of explanation?</h2>
+        <h2 id="human-text-title">What remains after matching comment length?</h2>
         <p>
           A separate exploratory analysis uses 433 nonblank private pregame comments from the human dataset above. Reading comments near the cluster
           centers exposed a masking artifact: 70 bare numerical replies all became the same input, <code>amount</code>. Comparing the original and
@@ -416,13 +416,49 @@
           adjusted Rand index of 0.956 between partitions.
         </p>
         <p>
-          The two groups also differ in median length: 9 versus 21 words. A length-matched semantic check has not yet been completed, so these
-          clusters do not establish separate persuasion strategies or player types. Weak separation instead motivates examining how much explanation a
-          request provides, before treating any boundary as a distinct strategy. These human requests are separate from the AI players' public
-          messages.
+          The completed length audit finds that word count alone predicts the fixed cluster labels with 71.1% balanced accuracy across held-out
+          sessions. Exact matching within session and word count retains 58 pairs, or 116 of the 363 comments. Both matched groups have a median of
+          6.5 words, compared with 9 versus 21 in the full retained sample. This overlap covers 32% of the comments and is concentrated among shorter
+          requests.
+        </p>
+        <figure class="wide">
+          <a href="figures/human_text_length_audit.svg"
+            ><img
+              class="research-figure"
+              src="figures/human_text_length_audit.svg"
+              width="1260"
+              height="500"
+              loading="lazy"
+              alt="Length-matched human comments: both clusters have median 6.5 words. Each has 26 clearly reason-giving comments out of 58; the shorter-median cluster also has 8 unclear cases."
+          /></a>
+          <figcaption>
+            Cluster names refer to their original median lengths. All 58 pairs share a session and exact word count. The reason review is one
+            assistant's coding with cluster labels and outcomes hidden; unclear cases remain separate.
+          </figcaption>
+        </figure>
+        <p>
+          In those pairs, each cluster contains 26 comments with an explicit reason. The shorter-median cluster has 24 without one and 8 unclear; the
+          longer-median cluster has 32 without one and none unclear. These observations do not support labeling one group as reason-giving and the
+          other as bare requests. The source authors' technical-comment code appears in 2 versus 8 matched comments, suggesting a narrower content
+          difference worth distinguishing from whether any reason is present.
+        </p>
+        <details class="source-block">
+          <summary>Content prediction and sensitivity to length adjustment</summary>
+          <p>
+            Predicting the source technical code from a length spline gives held-session log loss 0.3989. Adding a cluster fitted only on the training
+            sessions changes it to 0.3946; lower is better. AUC changes from 0.8121 to 0.8199, with log-loss gains in 4 of 6 sessions. The increment
+            is small and uneven. Refitting clusters after removing their embedding dimensions' fitted spline association with length gives ARI −0.0015
+            with the original partition, showing sensitivity to this representation change rather than a causal share due to length.
+          </p>
+        </details>
+        <p>
+          Length is a substantial axis of this partition, alongside some information about how requests are formulated. The completed checks favor
+          describing gradual variation in expression; they do not validate two distinct strategies or personalities. These human requests remain a
+          separate measurement benchmark for the AI games, rather than an explanation of their policy effect.
           <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/measurement-and-compliance.md#human-text-clustering"
-            >Measurement scope and remaining check</a
-          >.
+            >Completed audit and interpretation</a
+          >
+          · <a href="https://github.com/dorisduowang/pgg-feasibility/tree/main/analysis/human_text_length">Data, code and review records</a>.
         </p>
       </section>
 

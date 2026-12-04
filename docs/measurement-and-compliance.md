@@ -85,17 +85,70 @@ Reading comments near the cluster centers exposed a masking artifact: 70 bare
 numerical replies collapsed to the same input, `amount`. On the same remaining
 363 comments, original and masked representations yield silhouette scores of
 0.083 and 0.091, a gap of 0.008 rather than the full-sample gap of 0.043. The
-adjusted Rand index between these partitions is 0.956. This is an aggregate
-report from the separate exploratory text analysis; the agent-data script below
-does not regenerate human embeddings or clusters.
+adjusted Rand index between these partitions is 0.956. The new length audit
+reproduces all three values from the same cached encoder revision.
 
-The groups' median lengths are 9 and 21 words. A length-matched semantic
-validation is still outstanding. The next measurement check is to compare
-comments of similar length and inspect whether substantive reasoning still
-separates them, without labeling groups by the amount of text alone. Until
-then, these clusters do not demonstrate discrete strategies or personalities.
-Weak separation motivates studying a continuous range of explanation; it does
-not establish such a scale as a validated construct.
+### Completed length audit
+
+The fixed masked partition has 209 shorter-median and 154 longer-median
+comments, with medians of 9 and 21 words. A length-only spline classifier,
+evaluated by leaving out entire sessions, predicts those fixed labels with
+balanced accuracy 0.7109 and AUC 0.6967. This is an association with an already
+fitted partition, not independent evidence of a strategy class.
+
+Exact matching within session and original whitespace word count retains
+58 pairs (116/363 comments, 31.96%). Each comment is used at most once. The
+word-count distribution is identical between matched clusters, with median
+6.5 in each. The matched sample covers the short-comment overlap and cannot
+stand for the entire long-comment tail.
+
+| Content among the 58 pairs       | Shorter-median cluster | Longer-median cluster |
+| -------------------------------- | ---------------------: | --------------------: |
+| Explicit reason: yes             |                     26 |                    26 |
+| Explicit reason: no              |                     24 |                    32 |
+| Explicit reason: unclear         |                      8 |                     0 |
+| Original authors' technical code |                      2 |                     8 |
+
+The explicit-reason review used all 116 comments, shuffled without cluster,
+pairing, source codes or game outcomes. It is one assistant's exploratory
+coding, not independent human validation. A benefit claim counts as a reason
+without needing to be correct; a bare request does not. Unclear cases stay
+separate. The identical yes counts do not establish equal underlying reason
+rates, but the observations do not support calling one cluster reason-giving
+and the other bare requests.
+
+The source authors' technical-comment code provides a separate content label.
+Predicting it with a length spline gives held-session log loss 0.39891 and
+Brier loss 0.12796. Adding a k=2 cluster fitted within each training fold gives
+0.39461 and 0.12562, respectively. AUC changes from 0.81210 to 0.81988; log
+loss improves in 4 of 6 sessions. The fully pooled fixed-label sensitivity is
+preserved in the package, but the stricter training-fold result is used for
+interpretation. Neither model uses game outcomes.
+
+Removing each masked embedding dimension's fitted spline association with
+length and refitting k=2 yields ARI −0.00146 with the original partition.
+That sensitivity shows the original division depends on how length-related
+variation is represented. It does not isolate a causal length effect or
+establish that all remaining variation is semantic.
+
+Together, these checks identify a substantial length axis and a small, uneven
+increment for the source content label. A continuous description of request
+formulation fits this evidence better than naming two strategies or
+personalities. These measurements do not establish persuasion success and
+do not explain the separate agent-policy earnings effect.
+
+The [public audit package](../analysis/human_text_length/) includes data,
+cached embeddings, exact pairing, review codebook/codes and offline analysis:
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 analysis/human_text_length/reproduce.py
+```
+
+This statistical refit uses no model service. Reconstructing the existing
+features used the locally cached MiniLM revision, with no downloads, paid
+calls or new games. The package states its dependencies and distinguishes
+local sentence encodings from new API calls.
 
 ## Recompute the agent-data diagnostics
 

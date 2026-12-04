@@ -32,7 +32,18 @@ This entry checks the timing of compliance, trailing-average forecasts against
 persistence on identical targets, and narrow literal contribution proposals.
 It adds no games or model calls. The
 [measurement note](measurement-and-compliance.md) distinguishes these agent
-diagnostics from a separate aggregate report on human text clustering.
+diagnostics from the separate completed human clustering length audit.
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 analysis/human_text_length/reproduce.py
+```
+
+The [human audit](../analysis/human_text_length/) uses NumPy, pandas and
+scikit-learn with released cached embeddings. It verifies length-only
+prediction, exact within-session matching, content-code prediction with
+training-fold clusters, and the saved reason review. It needs no encoder
+inference, credentials or network access.
 
 The scripts reconstruct integer-tenth-token payoff ledgers, routing and
 study-specific values, or recompute prediction errors from saved held-out

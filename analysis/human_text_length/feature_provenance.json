@@ -1,0 +1,15 @@
+{
+  "source_csv_sha256": "66c045765827309e8a7e011660ba603038cc4c51c5f7ebda7dba1efc0039c771",
+  "source": "Morgan, Mason and Shupp (2019), Mendeley Data v1; CC BY 4.0",
+  "source_url": "https://data.mendeley.com/datasets/wz77fd99cz/1",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dimensions": 384,
+  "normalized": true,
+  "local_sentence_encodings": 866,
+  "new_API_calls": 0,
+  "new_agent_decisions": 0,
+  "research_spend_usd": 0,
+  "retained_rows": 363,
+  "export_fields": "Verbatim public comments, original anonymous IDs and source content codes; no game outcomes or chosen policymaker rules."
+}

@@ -1,0 +1,408 @@
+[
+  {
+    "pair": 1,
+    "session": 1,
+    "words": 2,
+    "short_row": 53,
+    "long_row": 17
+  },
+  {
+    "pair": 2,
+    "session": 1,
+    "words": 2,
+    "short_row": 52,
+    "long_row": 16
+  },
+  {
+    "pair": 3,
+    "session": 1,
+    "words": 2,
+    "short_row": 55,
+    "long_row": 9
+  },
+  {
+    "pair": 4,
+    "session": 1,
+    "words": 2,
+    "short_row": 54,
+    "long_row": 18
+  },
+  {
+    "pair": 5,
+    "session": 1,
+    "words": 2,
+    "short_row": 33,
+    "long_row": 10
+  },
+  {
+    "pair": 6,
+    "session": 1,
+    "words": 3,
+    "short_row": 7,
+    "long_row": 29
+  },
+  {
+    "pair": 7,
+    "session": 1,
+    "words": 5,
+    "short_row": 22,
+    "long_row": 30
+  },
+  {
+    "pair": 8,
+    "session": 1,
+    "words": 6,
+    "short_row": 44,
+    "long_row": 19
+  },
+  {
+    "pair": 9,
+    "session": 1,
+    "words": 7,
+    "short_row": 41,
+    "long_row": 20
+  },
+  {
+    "pair": 10,
+    "session": 1,
+    "words": 8,
+    "short_row": 23,
+    "long_row": 31
+  },
+  {
+    "pair": 11,
+    "session": 1,
+    "words": 8,
+    "short_row": 39,
+    "long_row": 21
+  },
+  {
+    "pair": 12,
+    "session": 1,
+    "words": 10,
+    "short_row": 35,
+    "long_row": 40
+  },
+  {
+    "pair": 13,
+    "session": 1,
+    "words": 10,
+    "short_row": 63,
+    "long_row": 61
+  },
+  {
+    "pair": 14,
+    "session": 1,
+    "words": 12,
+    "short_row": 32,
+    "long_row": 51
+  },
+  {
+    "pair": 15,
+    "session": 1,
+    "words": 13,
+    "short_row": 50,
+    "long_row": 57
+  },
+  {
+    "pair": 16,
+    "session": 1,
+    "words": 19,
+    "short_row": 37,
+    "long_row": 36
+  },
+  {
+    "pair": 17,
+    "session": 1,
+    "words": 22,
+    "short_row": 34,
+    "long_row": 27
+  },
+  {
+    "pair": 18,
+    "session": 3,
+    "words": 2,
+    "short_row": 73,
+    "long_row": 114
+  },
+  {
+    "pair": 19,
+    "session": 3,
+    "words": 6,
+    "short_row": 68,
+    "long_row": 111
+  },
+  {
+    "pair": 20,
+    "session": 3,
+    "words": 6,
+    "short_row": 110,
+    "long_row": 76
+  },
+  {
+    "pair": 21,
+    "session": 3,
+    "words": 13,
+    "short_row": 115,
+    "long_row": 80
+  },
+  {
+    "pair": 22,
+    "session": 3,
+    "words": 16,
+    "short_row": 88,
+    "long_row": 136
+  },
+  {
+    "pair": 23,
+    "session": 3,
+    "words": 17,
+    "short_row": 83,
+    "long_row": 129
+  },
+  {
+    "pair": 24,
+    "session": 3,
+    "words": 18,
+    "short_row": 131,
+    "long_row": 124
+  },
+  {
+    "pair": 25,
+    "session": 3,
+    "words": 19,
+    "short_row": 70,
+    "long_row": 128
+  },
+  {
+    "pair": 26,
+    "session": 3,
+    "words": 24,
+    "short_row": 98,
+    "long_row": 133
+  },
+  {
+    "pair": 27,
+    "session": 3,
+    "words": 49,
+    "short_row": 122,
+    "long_row": 93
+  },
+  {
+    "pair": 28,
+    "session": 5,
+    "words": 2,
+    "short_row": 167,
+    "long_row": 143
+  },
+  {
+    "pair": 29,
+    "session": 5,
+    "words": 4,
+    "short_row": 153,
+    "long_row": 154
+  },
+  {
+    "pair": 30,
+    "session": 8,
+    "words": 2,
+    "short_row": 171,
+    "long_row": 233
+  },
+  {
+    "pair": 31,
+    "session": 8,
+    "words": 2,
+    "short_row": 172,
+    "long_row": 232
+  },
+  {
+    "pair": 32,
+    "session": 8,
+    "words": 2,
+    "short_row": 173,
+    "long_row": 231
+  },
+  {
+    "pair": 33,
+    "session": 8,
+    "words": 4,
+    "short_row": 213,
+    "long_row": 230
+  },
+  {
+    "pair": 34,
+    "session": 8,
+    "words": 5,
+    "short_row": 240,
+    "long_row": 180
+  },
+  {
+    "pair": 35,
+    "session": 8,
+    "words": 5,
+    "short_row": 170,
+    "long_row": 179
+  },
+  {
+    "pair": 36,
+    "session": 8,
+    "words": 5,
+    "short_row": 188,
+    "long_row": 178
+  },
+  {
+    "pair": 37,
+    "session": 8,
+    "words": 5,
+    "short_row": 244,
+    "long_row": 181
+  },
+  {
+    "pair": 38,
+    "session": 8,
+    "words": 19,
+    "short_row": 220,
+    "long_row": 243
+  },
+  {
+    "pair": 39,
+    "session": 8,
+    "words": 36,
+    "short_row": 239,
+    "long_row": 242
+  },
+  {
+    "pair": 40,
+    "session": 10,
+    "words": 2,
+    "short_row": 262,
+    "long_row": 305
+  },
+  {
+    "pair": 41,
+    "session": 10,
+    "words": 6,
+    "short_row": 302,
+    "long_row": 271
+  },
+  {
+    "pair": 42,
+    "session": 10,
+    "words": 6,
+    "short_row": 286,
+    "long_row": 256
+  },
+  {
+    "pair": 43,
+    "session": 10,
+    "words": 7,
+    "short_row": 296,
+    "long_row": 297
+  },
+  {
+    "pair": 44,
+    "session": 10,
+    "words": 9,
+    "short_row": 274,
+    "long_row": 258
+  },
+  {
+    "pair": 45,
+    "session": 10,
+    "words": 10,
+    "short_row": 254,
+    "long_row": 257
+  },
+  {
+    "pair": 46,
+    "session": 10,
+    "words": 13,
+    "short_row": 301,
+    "long_row": 284
+  },
+  {
+    "pair": 47,
+    "session": 10,
+    "words": 17,
+    "short_row": 265,
+    "long_row": 255
+  },
+  {
+    "pair": 48,
+    "session": 10,
+    "words": 21,
+    "short_row": 251,
+    "long_row": 247
+  },
+  {
+    "pair": 49,
+    "session": 10,
+    "words": 25,
+    "short_row": 310,
+    "long_row": 266
+  },
+  {
+    "pair": 50,
+    "session": 11,
+    "words": 2,
+    "short_row": 332,
+    "long_row": 335
+  },
+  {
+    "pair": 51,
+    "session": 11,
+    "words": 2,
+    "short_row": 333,
+    "long_row": 315
+  },
+  {
+    "pair": 52,
+    "session": 11,
+    "words": 3,
+    "short_row": 346,
+    "long_row": 343
+  },
+  {
+    "pair": 53,
+    "session": 11,
+    "words": 3,
+    "short_row": 347,
+    "long_row": 344
+  },
+  {
+    "pair": 54,
+    "session": 11,
+    "words": 4,
+    "short_row": 320,
+    "long_row": 342
+  },
+  {
+    "pair": 55,
+    "session": 11,
+    "words": 15,
+    "short_row": 355,
+    "long_row": 353
+  },
+  {
+    "pair": 56,
+    "session": 11,
+    "words": 20,
+    "short_row": 356,
+    "long_row": 324
+  },
+  {
+    "pair": 57,
+    "session": 11,
+    "words": 27,
+    "short_row": 319,
+    "long_row": 357
+  },
+  {
+    "pair": 58,
+    "session": 11,
+    "words": 31,
+    "short_row": 361,
+    "long_row": 334
+  }
+]

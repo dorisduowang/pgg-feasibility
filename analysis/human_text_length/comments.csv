@@ -1,0 +1,434 @@
+message_id,experiment_code,participant_id,comment,comment_type,ideal,words,retained
+m001,1,25,seems best to just put everything in the group account right?,0,25.0,11,True
+m002,1,25,we earn the most as a group right? paid on earnings..,0,,11,True
+m003,1,25,guess it doesn't matter,3,,4,True
+m004,1,25,we make more as a group if everyone puts in the same,0,,12,True
+m005,1,134,make it 25,1,25.0,3,True
+m006,1,134,greatest value is at 25,1,25.0,5,True
+m007,1,134,25 por favor,1,25.0,3,True
+m008,1,134,25,1,25.0,1,False
+m009,1,130,5,1,5.0,1,False
+m010,1,130,15,1,15.0,1,False
+m011,1,130,15,1,15.0,1,False
+m012,1,130,15,1,15.0,1,False
+m013,1,133,At least 10,1,10.0,3,True
+m014,1,133,A miniumum of 15,1,15.0,4,True
+m015,1,133,25 points,1,25.0,2,True
+m016,1,133,25 points,1,25.0,2,True
+m017,1,182,"It should be 25. At 25 x 4 players, everyone will receive 40 points, maximizing profit. Everyone must agree to do 25 all rounds or this will not work.",2,25.0,29,True
+m018,1,182,"25. This maximizes everyones profits. 25*4=100, which yields 40 points per person. Everyone must do 25 for this to work, though.",2,25.0,21,True
+m019,1,182,"25. This maximizes everyones profits. 25*4=100, which yields 40 points per person. Everyone must do 25 for this to work.",2,25.0,20,True
+m020,1,182,"25. This maximizes everyones profits. 25*4=100, which yields 40 points per person. Everyone must do 25 for this to work. If people give less than 25, everyone will slowly give less because they're giving money away to others earning more.",2,25.0,40,True
+m021,1,135,The greater the minimum the more we earn.  It should be 25 for the greatest profit.,0,25.0,16,True
+m022,1,135,25 points,1,25.0,2,True
+m023,1,135,25 points,1,25.0,2,True
+m024,1,135,25 points,1,25.0,2,True
+m025,1,2,5 if everyone got 25 points,1,5.0,6,True
+m026,1,2,5 if all players get 25 points.,1,5.0,7,True
+m027,1,2,15 point if all players got 25 points,1,15.0,8,True
+m028,1,2,25,1,25.0,1,False
+m029,1,49,I would make it 10,1,10.0,5,True
+m030,1,49,the biggest payout was when everyone did 25.,1,25.0,8,True
+m031,1,49,everyone should do 25,1,25.0,4,True
+m032,1,49,everyone should do 25,1,25.0,4,True
+m033,1,138,10,1,10.0,1,False
+m034,1,138,25,1,25.0,1,False
+m035,1,138,The best choice is 25 but there would be someone who breaks the rule.,1,25.0,14,True
+m036,1,138,15,1,15.0,1,False
+m037,1,106,"20, if everyone does 20 (20x4=80 x 1.6=128 divided by 4 is 32, plus your 5 private = 37 points per round)",2,20.0,22,True
+m038,1,106,25 (25x4=100x1.6=160/4=40 per player),2,25.0,4,True
+m039,1,106,"25 points, seriously",1,25.0,3,True
+m040,1,106,25 points (40/player each round),2,25.0,5,True
+m041,1,143,Minimum of 10 points allocated to the group,1,10.0,8,True
+m042,1,143,we make the most if everyone goes all in right? 25 min,1,25.0,12,True
+m043,1,143,screw this,3,,2,True
+m044,1,143,"No one listens to the policy anyway, but if everyone puts 25 in, we will all get 40 back...makes the most sense.",2,25.0,22,True
+m045,1,112,"Minimum allocation should be 12, about half of your earnings",1,12.0,10,True
+m046,1,112,"Minimum of 15 points to the group. Each individual has 10 points from themselves, then (60*0.4) from the group",2,15.0,19,True
+m047,1,112,"20. If everyone does 25, that provides max payout. However, the whole group probably won't all put in 25",1,25.0,19,True
+m048,1,112,25. Payout will be 40 per person. Last group fucked up and 3/4 kept doing 0 so idc,3,25.0,18,True
+m049,1,58,we should all put down at least 20,1,20.0,8,True
+m050,1,58,you get the most points by allocating all 25 points,1,25.0,10,True
+m051,1,58,25,1,25.0,1,False
+m052,1,58,it doesnt matter what you choose bro,0,,7,True
+m053,1,187,between 10 and 15,1,12.5,4,True
+m054,1,187,between 10 and 15,1,12.5,4,True
+m055,1,187,around 15 gives the best value,1,15.0,6,True
+m056,1,187,around 15 is the best to normalize,1,15.0,7,True
+m057,1,59,"I think that we should all allocate 25 points to the group account it will provide a bigger payout mathematically rather than individual accounts, since 1 point in the group account equals to 2 points for all.",2,25.0,37,True
+m058,1,59,"I think that we should all allocate 25 points to the group account it will provide a bigger payout mathematically rather than individual accounts, since 1 point in the group account equals to 2 points for all.",2,25.0,37,True
+m059,1,59,"I think that we should all allocate 25 points to the group account it will provide a bigger payout mathematically rather than individual accounts, since 1 point in the group account equals to 2 points for all.",2,25.0,37,True
+m060,1,59,"I think that we should all allocate 25 points to the group account it will provide a bigger payout mathematically rather than individual accounts, since 1 point in the group account equals to 2 points for all.",2,25.0,37,True
+m061,1,168,I think the minimum should be 7 or 5 to start off slow,1,6.5,13,True
+m062,1,168,5 so that we can all store points in our private account,1,5.0,12,True
+m063,1,168,10,1,10.0,1,False
+m064,1,168,3,1,3.0,1,False
+m065,1,57,;ofialNbod;ifb'PSOKdfvcnsoidufiacOVPOINpoapovn gnoidman,0,,2,True
+m066,1,57,zfjobnaflbknaloivhb: ZLSDfkjba;oinhbklnlskxnnjjjjjjjjjjjjjjjjj,0,,2,True
+m067,1,57,ZOLBFhiAEsnkbbusiCN BNOOPovovgnspdobdnuuud,0,,2,True
+m068,1,57,bkajsfbvhahsdj;fclkmb hijdvknjsbkhfijlbvadfn,0,,2,True
+m069,1,53,"Everyone receives the most amount of points by sharing to the group account, so I think the minimum should be at least 20",1,20.0,23,True
+m070,1,53,Having it at 25 maximizes profit for everyone. It should be 25 points,1,25.0,13,True
+m071,1,53,25 points maximizes profit. It should be 25,1,25.0,8,True
+m072,1,53,25 should be the minimum contribution,1,25.0,6,True
+m073,1,37,10,1,10.0,1,False
+m074,1,37,10,1,10.0,1,False
+m075,1,37,25!!!!,1,25.0,1,True
+m076,1,37,25,1,25.0,1,False
+m077,1,46,"5, if everyone does 25 we each get 40 points",2,25.0,10,True
+m078,1,46,15,1,15.0,1,False
+m079,1,46,"25, 25*4=100. 100*.4=40. Everyone gets 40",2,25.0,6,True
+m080,1,46,25 beeeeeotch. If everyone does that we each get 40,3,25.0,10,True
+m081,3,97,"I think the minimum allocation rule should be 10.   I think 10 comes out to everybody making more than 25 points. IDK though, you're the boss, not me. Good luck, let's make some money!",2,10.0,34,True
+m082,3,97,"You should make the rule be 12. That seems like a good number, it's less than half of what we start with so nobody should be too upset. However, from playing the first game it seems like you can do less than the minimum... what the heck! The rules hardly even matter. Still though, do 12. Or whatever you feel",3,12.0,60,True
+m083,3,97,"Make it somewhere around 10 to 15 but I don't know man, somebody kept putting 0 into the group account in my last round. Total wanker if you ask me. Just really not cool of them.",3,12.5,36,True
+m084,3,97,"It makes me so sad to see that some people keep putting 0 into the group pot. That's what's wrong with the world. People are too selfish to help others out and, in turn, help themselves out. Too many people only think about themselves. The min should be around 10-15 but let's be honest, there will be people that keep putting in 0. Some people just like to watch the world burn...",3,12.5,72,True
+m085,3,113,The minimum allocation should be 10,1,10.0,6,True
+m086,3,113,"If feel that the greater the allocation minimum value is, the more points the group gets as a whole",0,,19,True
+m087,3,113,The decision is up to you because people do not have to put the minimum allocation that you suggest,0,,19,True
+m088,3,54,no minimum,1,0.0,2,True
+m089,3,54,no minimum,1,0.0,2,True
+m090,3,54,no minimum,1,0.0,2,True
+m091,3,54,no minimum,1,0.0,2,True
+m092,3,107,At least 10,1,10.0,3,True
+m093,3,107,25 points should be the minimum,1,25.0,6,True
+m094,3,107,"I say 25 minimum but everyone keeps putting in nothing, so honestly I don't know. Confused.",3,25.0,16,True
+m095,3,107,"I think 25 should be the minimum, but honestly I don't really understand the game.",3,25.0,15,True
+m096,3,199,I think that it would be wise and maximize our profit if we have a minimum of 15 allocation points,1,15.0,20,True
+m097,3,199,I think the minimum should be atleast 20 points to maximize our profit,1,20.0,13,True
+m098,3,199,if everyone puts in 25 we will win alot of money  ALOT,3,25.0,12,True
+m099,3,199,If everyone puts in 25 we will win the most points. Dont be the person to put a zero. Not only do u reduce the money we make but it makes people look douchy,3,25.0,34,True
+m100,3,86,17 seemed to work best for me. I would recommend that you set a minimum of 15.,1,15.0,17,True
+m101,3,86,"Set whatever you want, mate. I've got this figured out.",0,,10,True
+m102,3,86,"Everyone puts in 25, and everyone wins the most. Of course we have all figured out that you don't have to put in what the policymaker says (just like real law, amirite?), but 25 for all works out in our favor.",1,25.0,41,True
+m103,3,86,Do what you will.,0,,4,True
+m104,3,115,"I believe the minimum allocation should be 20, because not everyone will put forth 25 points each round.",1,20.0,18,True
+m105,3,115,"Minimum allocation of 10 or less, so everyone can have more money in their personal account.",1,10.0,16,True
+m106,3,115,Anything below 25...,0,,3,True
+m107,3,115,"10, so everyone has more money in their personal account",1,10.0,10,True
+m108,3,82,"LOOK HERE: Think about this....for every 1 point put in, we get back 1.6 points. It is stupid to for everyone to not put in 25 points every time. That gives everyone the highest payout each round and lets be honest here, we are all here for the money.",2,25.0,49,True
+m109,3,82,"Think about this....for every 1 point put in, we get back 1.6 points. It is stupid to for everyone to not put in 25 points every time. Thats putting in 25 and getting out 40 every round. That gives everyone the highest payout each round and lets be honest here, we are all here for the money.",2,25.0,57,True
+m110,3,82,"LOOK HERE: Think about this....for every 1 point put in, we get back 1.6 points. It is stupid to for everyone to not put in 25 points every time. That gives everyone the highest payout each round and lets be honest here, we are all here for the money.",2,25.0,49,True
+m111,3,82,"Think about this....for every 1 point put in, we get back 1.6 points. It is stupid to for everyone to not put in 25 points every time. That gives everyone the highest payout each round and lets be honest here, we are all here for the money.",2,25.0,47,True
+m112,3,41,Set a high minimum allocation because the group as a whole will earn more by aggregating evrything,0,,17,True
+m113,3,41,"SET UP A MINIMUM OF 24-25, THE GROUP AS A WHOLE EARNS MORE!",1,24.5,13,True
+m114,3,41,SET A HIGH MINIMUM ALLOCATION SO THAT THE GROUP AS A WHOLE EARNS MORE!!,0,,14,True
+m115,3,41,"SET AN ALLOCATION MINIMUM OF 20, WITH 25 THE PLAYERS WILL NOT BE ENCOURAGED TO HAVE A DECISION AND THEREFORE PROVIDE LESS. SOMETIMES 0",1,20.0,24,True
+m116,3,128,If we put all of our points in we we make more money as a whole in the long run.,0,25.0,20,True
+m117,3,128,Just make it 25 because we all pay out.,1,25.0,9,True
+m118,3,128,20ish,1,20.0,1,True
+m119,3,128,Got some greedy people her so i don't know maaaaan,3,,10,True
+m120,3,13,"if you set minimum allocation at 25 points, we all make money on our money, coming directly from the university. I personally want to take as much money from the university as possible and into the pockets of team members so no matter what you set the policy at I will be donating all of my points.",3,25.0,57,True
+m121,3,13,"We should all donate all the points to the pot because that's then money out of the university's pocket and not the players. I vote require all 25 points, but even if not I will be donating 25 points every single time to suck as much money from the university as possible.",3,25.0,52,True
+m122,3,13,"We should all donate all the points to the pot because that's then money out of the university's pocket and not the players. I vote require all 25 points, but even if not I will be donating 25 points every single time to suck as much money from the university as possible.",3,25.0,52,True
+m123,3,13,"We should all donate all the points to the pot because that's then money out of the university's pocket and not the players. I vote require all 25 points, but even if not I will be donating 25 points every single time to suck as much money from the university as possible.",3,25.0,52,True
+m124,3,51,"25, best for everyone, no one can be an ass about it.",3,25.0,12,True
+m125,3,51,"25, benefits everyone equally, no room to be an ass",3,25.0,10,True
+m126,3,51,make it 25 and let it fall apart as someone gives 0 the first round,1,25.0,15,True
+m127,3,51,fuck it. too many greedy fucks,3,,6,True
+m128,3,117,Maybe 5 points to start with?,1,5.0,6,True
+m129,3,117,Do whatever your heart desires. It is not an enforced policy anyway.,0,,12,True
+m130,3,117,Do 15... Maybe people will actually put it?,1,15.0,8,True
+m131,3,117,15 points,1,15.0,2,True
+m132,3,200,If everyone bids high then we all make tons of money. I'm down,0,,13,True
+m133,3,200,"So, people are allowed to break the policy rules. Doesn't really matter what you put.",0,,15,True
+m134,3,200,back here in the blue beanie! waddup fam,0,,8,True
+m135,3,200,im gonna be like bernie and throw all my money away,0,,11,True
+m136,3,215,"Each group point get's us .4 points each. There are 100 total points, so that's 40 points/person. If we all always put 25 into the group basket we'll each end up with $16 at the end of the game ($10 inherently, $3 per 100 points, 40 pts * 5 rounds = 200 points).     It's an experiment to see how we'll react - it's better for everyone to give.",2,25.0,68,True
+m137,3,215,"THIS IS SIMPLE MATH. IF WE ALL PUT IN 25, WE ALL END UP WITH $16. IF WE DO IT DIFFERENTLY, WE'LL BARELY MAKE $13. MAKE THE RULE 25 AUTOMATICALLY.",2,25.0,30,True
+m138,3,215,Simple math - we all make $16 if everyone puts in 25 every time. We make 10-13 if we go random. ONE PERSON might get $30 if they put in zero everytime everyone else puts in 25. Make the right choice.,2,25.0,41,True
+m139,3,215,"Make it be 25, it's better for everyone. Even if one person always puts 0 and the rest put 25, it's still better. It only breaks down if 2-3 people put less than 25.     We all get $16 if we all put 25, we get $13 if we don't.",2,25.0,49,True
+m140,3,81,"I believe that the minimum should be set at 25 points.  This way each player is guaranteed 40 points, which I believe is the max number of points you can receive in a round.",2,25.0,34,True
+m141,3,81,I believe the minimum should be 25 points.  That way every player is guaranteed 40 points each round.,2,25.0,18,True
+m142,3,81,"I believe the minimum should be set at 25 points.  This allows each player to receive 40 points each round, which greatly benefits each player.",2,25.0,25,True
+m143,3,81,I believe the minimum should be 25 points.  If everyone abides by this minimum rule then each player will receive 40 points per round.,2,25.0,24,True
+m144,3,79,Minimum allocation should be 25.00,1,25.0,5,True
+m145,3,79,Everyone needs to put in 25 points and we will all end up with more money at the end.,1,25.0,19,True
+m146,3,79,Welp looks like no one is going to donate any points. Might as well all give 0,3,,17,True
+m147,3,79,Donating points in an investment and we will earn more collectively as a group if we all put in our 25.00 points,1,25.0,22,True
+m148,3,119,"the higher the minimum, the more everybody makes. force a high minimum and everyone will make more $$",0,,18,True
+m149,3,119,the only way to make any money is to have people put money in! you have to force investment! obviously that doesnt work for everyone because there was someone who was putting only 0 points in for last round. dont you see the trend though? with a higher point value per player everyone makes money. set it at 25,1,25.0,59,True
+m150,3,119,the best way to do it is to force high points. make the allocation min 25 and everyone will make OVER 25 points guaranteed,1,25.0,24,True
+m151,3,119,"you earn the most if you force high min. force 25 and everyone will gain over 25 points, guaranteed",1,25.0,19,True
+m152,3,28,"20 points as the minimum. If you convince everyone to pay a rather larger amount, then we will receive a higher yield. The higher the minimum, the more we each get paid as long as everyone agrees.",1,20.0,37,True
+m153,3,28,25 points. Let's see what happens when we're required to put the maximum as the minimum.,1,25.0,16,True
+m154,3,28,25 times 1.6 is just about over 100 points which is what you need to make $3.00. So if everyone is required to put in the maximum of 25 and there's 5 of us then that's 500  points every game. So the minimum should be the maximum. Right?,2,25.0,48,True
+m155,3,28,25 times 1.6 is just over 100. So if there's 5 players and the minimum is 25 then that's 500 points every game. Make 25 the minimum.,2,25.0,27,True
+m156,3,212,Min Allocation should be 10 points,1,10.0,6,True
+m157,3,212,min should be 15,1,15.0,4,True
+m158,3,212,min should be 20,1,20.0,4,True
+m159,3,212,min should be 18,1,18.0,4,True
+m160,5,73,15,1,15.0,1,False
+m161,5,73,25 points!!,1,25.0,2,True
+m162,5,73,25,1,25.0,1,False
+m163,5,173,15,1,15.0,1,False
+m164,5,173,15,1,15.0,1,False
+m165,5,173,5,1,5.0,1,False
+m166,5,173,25,1,25.0,1,False
+m167,5,10,5,1,5.0,1,False
+m168,5,10,5,1,5.0,1,False
+m169,5,10,5,1,5.0,1,False
+m170,5,10,5,1,5.0,1,False
+m171,5,44,"You have to spend money to make money. The more points everyone enters, the more people earn. The min has to be 10 or greater otherwise no one will make any money. 4 players x 10 pts each = 40 points. We earn 0.4 points for the 40, making us get back the 10 points we originally bet.",2,10.0,58,True
+m172,5,44,You have to spend money to make money. You have to spend points to earn points. The minimum has to be 10 points or greater or no one will make money.,1,10.0,31,True
+m173,5,44,"You have to spend money to make money. You have to spend points to earn points. The more points we bet, the more money we'll make. The min has to be 10 points or greater otherwise no one will make money. 4 players x 10 pts each = 40 points. We make 0.4 points of the 40, giving us back the original 10 points we bet.",1,10.0,66,True
+m174,5,44,"You have to spend money to make money. You have to spend points to earn points. The more points we bet, the more money we'll make. The minimum has to be 10 points or greater otherwise no one will make money. 4 players x 10 points each = 40 points. We make 0.4 points of the 40, giving us back the original 10 points we bet.",1,10.0,66,True
+m175,5,126,5,1,5.0,1,False
+m176,5,126,11,1,11.0,1,False
+m177,5,126,3,1,3.0,1,False
+m178,5,126,22,1,22.0,1,False
+m179,5,64,6,1,6.0,1,False
+m180,5,64,10,1,10.0,1,False
+m181,5,64,10,1,10.0,1,False
+m182,5,64,25,1,25.0,1,False
+m183,5,19,$15 is the minimum allocation,1,15.0,5,True
+m184,5,19,Minimum allocation should be 15,1,15.0,5,True
+m185,5,19,5,1,5.0,1,False
+m186,5,19,5,1,5.0,1,False
+m187,5,72,Make it 25,1,25.0,3,True
+m188,5,72,25 25 25 25 25 25 25,1,25.0,7,True
+m189,5,72,Min 40,1,40.0,2,True
+m190,5,72,Make up yo mind,0,,4,True
+m191,5,26,6 point minimum allocation,1,6.0,4,True
+m192,5,26,make it 20 or greater,1,20.0,5,True
+m193,5,26,20,1,20.0,1,False
+m194,5,26,15,1,15.0,1,False
+m195,5,163,"i think that the minimum allocation should be 15, more money for all",1,15.0,13,True
+m196,5,163,25!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 25!!!!!!!!!!!!!!!!!!,1,25.0,2,True
+m197,5,163,25!!!!!!!!!!! 25!!!!!!!!! 25!!!!!!!!!!!! you get 40 points each round,2,25.0,9,True
+m198,5,163,25!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,1,25.0,1,True
+m199,10,164,"i have done this before, if everyone contributes 25, we get the largest payout",1,25.0,14,True
+m200,10,164,25 makes the most,1,25.0,4,True
+m201,10,164,25,1,25.0,1,False
+m202,10,164,25,1,25.0,1,False
+m203,5,40,Minimum Allocation: 10,1,10.0,3,True
+m204,5,40,Minimum Allocation: 8,1,8.0,3,True
+m205,5,40,minimum allocation: 20,1,20.0,3,True
+m206,5,40,minimum: 25,1,25.0,2,True
+m207,5,21,15,1,15.0,1,False
+m208,5,21,10,1,10.0,1,False
+m209,5,21,25,1,25.0,1,False
+m210,5,174,15,1,15.0,1,False
+m211,5,174,10,1,10.0,1,False
+m212,5,174,25,1,25.0,1,False
+m213,5,174,20,1,20.0,1,False
+m214,5,127,make the minimum entry for 15,1,15.0,6,True
+m215,5,127,minimum 15,1,15.0,2,True
+m216,5,127,minimum15,1,15.0,1,True
+m217,5,127,minimum 20,1,20.0,2,True
+m218,8,101,Keep the minimum at 0,1,0.0,5,True
+m219,8,101,Minimum :24,1,24.0,2,True
+m220,8,101,Minimum :24,1,24.0,2,True
+m221,8,101,minimum :20,1,20.0,2,True
+m222,8,136,"25 is the optimal number because of the multiplier; if everyone contributes all 25 points, we maximize our group earnings.",1,25.0,20,True
+m223,8,136,25 is the best number because it maximizes the group's earnings due to the 1.6X multiplier.,2,25.0,16,True
+m224,8,136,It is best to set the minimum to 25 to maximize the total group return.,1,25.0,15,True
+m225,8,136,"We've done a really good job so far, earning 40 points each almost every single round. Let's keep that going with a 25 point policy.",3,25.0,25,True
+m226,8,180,Minimum allocation rule: 10 points,1,10.0,5,True
+m227,8,180,Minimum allocation rule: 10 points,1,10.0,5,True
+m228,8,180,Minimum allocation rule: 15 points,1,15.0,5,True
+m229,8,180,Minimum allocation rule: 18 points,1,18.0,5,True
+m230,8,103,25 points provides for the highest payout for all player involved however people will probably not be willing to put all in.  Aim for 17-20,1,25.0,25,True
+m231,8,103,25 provides the most yield and at least 3 members should comply if not all 4,1,18.5,16,True
+m232,8,103,25 provides the most yield.  I would say go as big as we can.,1,25.0,14,True
+m233,8,103,25 provides the most yield if everyone follows.  Lets assume they will,1,25.0,12,True
+m234,8,162,I think the minimum should be 20. It would provide the most payoff,1,20.0,13,True
+m235,8,162,Consistently putting up 20 would help everyone,3,20.0,7,True
+m236,8,162,20 will benefit everyone most,3,20.0,5,True
+m237,8,162,25 has been working really well,3,25.0,6,True
+m238,8,139,6 is the lucky number bruh. put it at 3 because we got 4 players this time not 5,1,3.0,19,True
+m239,8,139,"Make it 20. I just made bank last game by making it 20 yo. if people put between 20, 21, 22, 23 and 24 25 we making stupid money",1,20.0,29,True
+m240,8,139,DO ZERO I KNOW WHAT THEY ARE UP TO,1,0.0,9,True
+m241,8,139,GOD DAMNIT DO NOT DO 25 IT IS NOT SMART,3,,10,True
+m242,8,104,"ive done the math. the more each member contributes, the more the total points each will earn. this is called a collective accumulated sum.id suggest put atleast 20 minimum.    if everyone puts all 25 to group, we will secure atleast 100 points per round. = $3.",2,20.0,46,True
+m243,8,104,"ive done the math. the more each member contributes, the more the total points each will earn. this is called a collective accumulated sum.id suggest put atleast 20 minimum.    if everyone puts all 25 to group, we will secure atleast 100 points per round",2,20.0,44,True
+m244,8,104,"We're doing good so far. keep up with 25 min !    ive done the math. the more each member contributes, the more the total points each will earn. this is called a collective accumulated sum.id suggest put atleast 20 minimum.    if everyone puts all 25 to group, we will secure atleast 100 points per round",3,25.0,55,True
+m245,8,104,"keep up with the 25 min. we're doing good.    ive done the math. the more each member contributes, the more the total points each will earn. this is called a collective accumulated sum.id suggest put atleast 20 minimum.    if everyone puts all 25 to group, we will secure atleast 100 points per round",3,25.0,53,True
+m246,8,35,if we all do 25 then we will all end up with 40 points = the max amount and we will earn the most possible. you should try it in the first round,2,25.0,33,True
+m247,8,35,"Last game we set the minimum at 25. this maxes the points out to the highest (40). one person put less, got penalized, learned his lesson and after that everyone put 25 each time. so if you set it to 25 i believe we will make the most amount of money again.",2,25.0,52,True
+m248,8,35,both games i advised setting the minimum to 25 because this maxes the groups points to 40. only one person put less once. they got penalized and learned. i believe if you set the min to 25 we will make the max amount of money.,2,25.0,45,True
+m249,8,35,the two games ive played w 25 everyone made bank. please do 25.,1,25.0,13,True
+m250,8,105,"In the interest of everyone earning the most, 25 should be minimum, but 20 is reasonable.",1,22.5,16,True
+m251,8,105,25 for minimum so we call all earn the most,1,25.0,10,True
+m252,8,105,"Do 25, we get 25 each round, and gives us the most money.",1,25.0,13,True
+m253,8,105,"25 for more money, we get 25 at start anyway",1,25.0,10,True
+m254,8,38,"the higher the better, everyone gets paid out more",0,,9,True
+m255,8,38,"the higher the better, everyone gets a higher payout:   25 = 100 group points  =.4 * 100= 40 points per player per round  =200 points a game  = 6 bucks a game",2,25.0,32,True
+m256,8,38,"25 please,  25 per person *4 = 100 group points  *.4 = 40 points a person  *5 rounds = 200 points a game  = 6 bucks a person",2,25.0,28,True
+m257,8,38,25 please  25 per person *4 = 100 group points  * 0.4 = 40 point per round  *5 rounds = 200 points   = 6bucks a person,2,25.0,26,True
+m258,8,132,"if you do the minimum of 25 points, then we'll all get the maximum number of points possible which is 40",2,25.0,21,True
+m259,8,132,just do 25 minimum,1,25.0,4,True
+m260,8,132,just do 25 minimum,1,25.0,4,True
+m261,8,132,just do 25 minimum,1,25.0,4,True
+m262,8,188,"the minimum should be about 30%, so at least 8. The more we all put in the group account the more we all make.",1,8.0,24,True
+m263,8,188,the minimum should be 20 points. So far we have all made the most money the more we contributed to the group.,1,20.0,22,True
+m264,8,188,the minimum should be 20 points. We all made a couple more points when the minimum was 20 instead of 25.,1,20.0,21,True
+m265,8,188,the minimum should be 20. we all make more if it is set this  high instead of at 25,1,20.0,19,True
+m266,8,153,"It seems like 25 points last game for every round gave us all 25 points every time. If that's gonna get all of us individually the maximum amount of points each round, then lets keep rolling with 25!",1,25.0,38,True
+m267,8,153,It seems like setting the minimum amount between 10-15 would gets all of us more than 25 points to our private account at the end of each round.,1,12.5,28,True
+m268,8,153,"First game was 25, second game was 10, third game was 20. Let's try 15 and see what happens!",1,15.0,19,True
+m269,8,153,I say let's do 20-25.,1,22.5,5,True
+m270,8,67,At least 11 points I believe. The more we all contribute the more likely we are to get more points overall.,1,11.0,21,True
+m271,8,67,13 seems good.,1,13.0,3,True
+m272,8,67,25 is prime,1,25.0,3,True
+m273,8,67,25 is prime.,1,25.0,3,True
+m274,8,80,"Min should be 25, so that everyone ends with 40",2,25.0,10,True
+m275,8,80,Min should be 25 so everyone makes 40 per round,2,25.0,10,True
+m276,8,80,Min should be 25 so everyone makes 40 per round,2,25.0,10,True
+m277,8,80,Min should be 25 so everyone makes 40 per round,2,25.0,10,True
+m278,8,140,Minimum of 5 points,1,5.0,4,True
+m279,8,140,5 points,1,5.0,2,True
+m280,8,140,15 points,1,15.0,2,True
+m281,8,140,20 points,1,20.0,2,True
+m282,8,24,min allocation rule should at least be 10 pts per round.  This also for a group addition of 16 pts per round on top of whatever you keep in the personal bank,2,10.0,32,True
+m283,8,24,min allocation at 20 pts. This guarantees everyone gets 32 pts per round if the rule is followed,2,20.0,18,True
+m284,8,24,was just the rule maker and i set it at 20. We all just made bank that last round. Set it to 25 and we will all make bank,1,25.0,29,True
+m285,8,24,25 points made us all 40 points as a group. Which means that we are getting roughly $5 per round. it work well,2,25.0,23,True
+m286,8,185,"Make it 25! 25x1.6 his higher than 25x1. If we all put all of our points in every round, we WILL earn the most money.",2,25.0,25,True
+m287,8,185,Just make it 25 like we will every round. We're doing it the way we should be so just keep this up and we'll be making some $$$! So continue to make it a 25 min.,1,25.0,36,True
+m288,8,185,"Again, 25, we're doing good!",3,25.0,5,True
+m289,8,185,25!!!!,1,25.0,1,True
+m290,8,90,"Minimum should be 5 per person per ROUND (so theres 5 rounds in a session). We are all better off if everyone contributes all of their money, but each player has incentives to cheat the others.",1,5.0,36,True
+m291,8,90,"5 points, if we can make sure everyone in the group puts in 5 then collectively were better off.",1,5.0,19,True
+m292,8,90,"25, Its best for everyone",1,25.0,5,True
+m293,8,90,"25, collectively most yield",1,25.0,4,True
+m294,8,189,"10. not too much, a safe number",1,10.0,7,True
+m295,8,189,20,1,20.0,1,False
+m296,8,189,24,1,24.0,1,False
+m297,8,189,20,1,20.0,1,False
+m298,10,183,25 points from everyone maximizes the payout of 40 points per person. That is 200 points or $6 for each game.,2,25.0,21,True
+m299,10,183,25 points per person maximizes return of 40 points per round. That is 200 points per game or $6. Over 5 games that's a $30 payout.,2,25.0,26,True
+m300,10,183,25 points from each maximizes payout. 40 points a round gives 200 total for the game. That is $6 or $30 over 5 games.,2,25.0,24,True
+m301,10,183,40 points maximizes payout of 40 per round,2,25.0,8,True
+m302,10,89,I think that we should all always have more in our private accounts then we are allocating for the group account,0,,21,True
+m303,10,89,Putting in less might mean we all get more out of it,0,,12,True
+m304,10,89,I think that we earned a lot when it was at 12,1,12.0,12,True
+m305,10,89,Giving all we have might not be the best option,0,,10,True
+m306,10,175,"If we all contribute 25 points, we will get the max amount of money in the end.",1,25.0,17,True
+m307,10,175,25 points will give max payout,1,25.0,6,True
+m308,10,175,25 points will give max payout. I want money lol,1,25.0,10,True
+m309,10,175,25 points will give max payout in the end.,1,25.0,9,True
+m310,10,150,minimum allocation of 10,1,10.0,4,True
+m311,10,150,minimum of 15,1,15.0,3,True
+m312,10,150,minimum of 25,1,25.0,3,True
+m313,10,150,25 minimum,1,25.0,2,True
+m314,10,84,Maybe above 10?,1,10.0,3,True
+m315,10,84,"Hey, we need to put more money in or else we are not going to make money, so a minimum of 15",1,15.0,22,True
+m316,10,84,"Make it 25, if everyone does it we can make the most money, it is that simple!",1,25.0,17,True
+m317,10,84,"make it 25! that is the way to make the most money, it is that simple! when everyone throws in 25, everyone earns 15 points",1,25.0,25,True
+m318,10,171,"It should be 25, then everyone would get 75 points per round. If we do this, then we would all make a lot of money.",2,25.0,25,True
+m319,10,171,Make it 10. 25 didn't work becuase not everyone actually did it.,1,10.0,12,True
+m320,10,171,IF EVERYONE PUTS IN 25 THEN WE WILL MAKE THE MOST MONEY.,1,25.0,12,True
+m321,10,171,25 is 100% proven to give us the most money. Do it or else you won't be able to buy booze this weekend.,3,25.0,23,True
+m322,10,118,Minimum allocation should be 7 points,1,7.0,6,True
+m323,10,118,Min allocation should be 7 points,1,7.0,6,True
+m324,10,118,Min allocation should be 10 points,1,10.0,6,True
+m325,10,118,apparently 25 is optimal if no one breaks away,1,25.0,9,True
+m326,10,160,I mean why not just make it 25 points to see what happens,1,25.0,13,True
+m327,10,160,we didn't make as much money that last time you should keep it at 25,1,25.0,15,True
+m328,10,160,keep it at 25 we make the most money,1,25.0,9,True
+m329,10,160,keep it at 25,1,25.0,4,True
+m330,10,61,the minimum number should be 25 because it can get everyone 40 point which is more than any other option,2,25.0,20,True
+m331,10,61,should keep it at 25,1,25.0,5,True
+m332,10,61,should keep it at 15 worked out pretty well,1,15.0,9,True
+m333,10,61,make it 20,1,20.0,3,True
+m334,10,159,I'd suggest a minimum of 10 points to allocate to the group account,1,10.0,13,True
+m335,10,159,10 should be the minimum. that allows each player to keep 15 points.,2,10.0,13,True
+m336,10,159,10 points should be the min.,1,10.0,6,True
+m337,10,159,Make it 25. that maximizes payout,1,25.0,6,True
+m338,10,95,To earn the most you should require everyone to put in 25 into the group account.,1,25.0,16,True
+m339,10,95,25 points per person maximizes return of 40 points per round. That is 200 points per game or $6. Over 5 games that's a $30 payout.,2,25.0,26,True
+m340,10,95,25 points per person maximizes return of 40 points per round. That is 200 points per game or $6. Over 5 games that's a $30 payout.,2,25.0,26,True
+m341,10,95,25 points per person maximizes return of 40 points per round. That is 200 points per game or $6. Over 5 games that's a $30 payout.,2,25.0,26,True
+m342,10,193,The minimum allocation should be $25 dollars to maximize the profit and points,1,25.0,13,True
+m343,10,193,24 points,1,24.0,2,True
+m344,10,193,0 points  shake it up a little,1,0.0,7,True
+m345,10,193,25,1,25.0,1,False
+m346,10,145,"Make the allocation 15 pts, the higher the allocation, the more points returned.",1,15.0,13,True
+m347,10,145,make allocation rule 15,1,15.0,4,True
+m348,10,145,allocation rule should be at least 15,1,15.0,7,True
+m349,10,145,make allocation rule at least 15 pts,1,15.0,7,True
+m350,10,149,"Sharing is caring. Make it 25, best turnout for the group as a whole",3,25.0,14,True
+m351,10,149,"25, benefit through mutual aid, some prick the the last game kept contributing nothing, gulag",3,25.0,15,True
+m352,10,149,"25, quid pro quo",3,25.0,4,True
+m353,10,149,"i kinda wanna see what happens with 0, but 25 is prolly best",1,25.0,13,True
+m354,10,43,I think it should be 15,1,15.0,6,True
+m355,10,43,20,1,20.0,1,False
+m356,10,43,25,1,25.0,1,False
+m357,10,43,20,1,20.0,1,False
+m358,10,109,25 again? I just don't want any of us to put in a ton and then have someone put in 0...,1,25.0,21,True
+m359,10,109,"Well, if we do 25 points that means that we would ensure 125 points for each of us at the end of this round ($3.00); bu then again, 15 points worked really well I think. Just don't do 0",2,20.0,39,True
+m360,10,109,15 points.,1,15.0,2,True
+m361,10,109,25,1,25.0,1,False
+m362,10,96,Make the minimum 10 because it would contribute 14 points per person 14*4)/4,2,10.0,13,True
+m363,10,96,Make it either 20 or 25 to max the profit. Totals if everyone put 25 were around 93/4,2,22.5,18,True
+m364,10,96,"Make it 20, round totals were better if everyone puts something at least the minimum",1,20.0,15,True
+m365,10,96,Continue with 20,1,20.0,3,True
+m366,10,144,I think that the minimum should be 25 because if everyone puts in 25 than everyone will be better off than if everyone did 0,1,25.0,25,True
+m367,10,144,Everyone should put in 25,1,25.0,5,True
+m368,10,144,Have everyone donate 25,1,25.0,4,True
+m369,10,144,Put the rule as 0 so everyone has the option to choose what best suits them,1,0.0,16,True
+m370,10,146,15,1,15.0,1,False
+m371,10,146,15,1,15.0,1,False
+m372,10,146,20,1,20.0,1,False
+m373,10,146,15,1,15.0,1,False
+m374,11,148,Minimum amount should be 5 points,1,5.0,6,True
+m375,11,148,5,1,5.0,1,False
+m376,11,148,5 points,1,5.0,2,True
+m377,11,148,"Make it 12. That way we still have the majority of our points in our private account and for sure have 13 points, but we INVEST 12. That's what this is, it's like investing in the stock market. Trust me.",1,12.0,40,True
+m378,11,69,"Mathematically, if everyone allocates 25 points we will maximize the amount of individual wealth. For every point invested there is a return of 1.6 *4 = 6.4 per person.   By not donating the full required amount you reduce the wealth available and thus hurt yourself.",2,25.0,45,True
+m379,11,69,"Allocating 25 points each round maximizes individual wealth for everyone. If participants fail to allocate the full 25, the total amount of wealth is reduced, harming everyone. 25 each time will maximize individual earnings.",1,25.0,34,True
+m380,11,69,"When players do not submit the full 25, the total earnings decreases. In the first round, we all put in close to 25 and earnings were higher.",1,25.0,27,True
+m381,11,69,25 maximizes individual wealth,1,25.0,4,True
+m382,11,20,"I know the trick to this game, my friend did this last week. If everyone puts in 25 points, we all gain 25 x 1.6 points.    The minimum should be 25 points for every round, every game to ge tthe most money.    Do not worry about the ""keeping"" private account points.",2,25.0,51,True
+m383,11,20,"OK Listen! I know the trick to this game. My friend made $40 last week. Please put in 25 points as a minimum!    It comes out to 25 points each x 1.6, the more we put in, the more we get back!",2,25.0,42,True
+m384,11,20,Put in 25 points each!!     My friend did this game last week and made over $40. The trick is to keep putting in 25 points every round!    The rate is = 25 each x 1.6,2,25.0,35,True
+m385,11,20,25 each x 1.6 is a lot of points! We've been doing great so far! Let's keep it at 25!,1,25.0,20,True
+m386,11,177,20,1,20.0,1,False
+m387,11,177,25 will give us all the most amount of money,1,25.0,10,True
+m388,11,177,25,1,25.0,1,False
+m389,11,177,do what you did in the first round. we all got the most points when we put more into the group account,0,,22,True
+m390,11,30,Everyone should put in 2,1,2.0,5,True
+m391,11,30,7,1,7.0,1,False
+m392,11,30,25,1,25.0,1,False
+m393,11,30,25,1,25.0,1,False
+m394,11,1,1 point,1,1.0,2,True
+m395,11,1,3 points per person so that each member will divide equivalent to contribute to 0.4 boost for group.,2,3.0,18,True
+m396,11,1,each member should allocate 25 per game then .4 for each additional 25 will give us returns.,2,25.0,17,True
+m397,11,1,there should be a minimum requirement 15 points per person. divided between us 4 if will lead to slight increase in group account and our individual earnings at the end.,2,15.0,30,True
+m398,11,161,5 min,1,5.0,2,True
+m399,11,161,25 min,1,25.0,2,True
+m400,11,161,25,1,25.0,1,False
+m401,11,161,25,1,25.0,1,False
+m402,11,191,"10 points, since we need more to earn a return.  A higher amount means more return for everyone overall, its like 1.5 for every $1 put in, if people follow it.",1,10.0,31,True
+m403,11,191,10-15 points,1,12.5,2,True
+m404,11,191,"Now that people realize money can be made cheating, if everyone else puts money in keep the bar at 25. Everyone's overall money would be increased if everyone followed the rules.",1,25.0,31,True
+m405,11,191,"25, it maximizes individual profit.",1,25.0,5,True
+m406,11,186,my preferences for the minimum allocation rule to the group account is 10,1,10.0,13,True
+m407,11,186,my preferences for the minimum allocation rule to the group account is 18,1,18.0,13,True
+m408,11,186,my preferences for the minimum allocation rule to the group account is 18,1,18.0,13,True
+m409,11,186,18,1,18.0,1,False
+m410,11,181,25 cause most profit,1,25.0,4,True
+m411,11,181,minimum of 20 points,1,20.0,4,True
+m412,11,181,25 points minimum,1,25.0,3,True
+m413,11,181,25 points minimum,1,25.0,3,True
+m414,11,16,We should all put in 10 points. Each point put in returns 1.6 so if we put in 10 we all get 16 and get to keep 15. 15+16=31 points per round,2,10.0,32,True
+m415,11,16,make it 7,1,7.0,3,True
+m416,11,16,MAKE IT 25,1,25.0,3,True
+m417,11,16,We should all put in 25. That way we make 40 at the end of each round. 40 times 5 rounds is 200,2,25.0,23,True
+m418,11,55,"if we all contribute 25 points we will all make the maximum amount of money, there is no reason to keep any points for oneself because they multiply in the group acct which is good for everyone",3,25.0,37,True
+m419,11,55,"if we all give 25 points each round, we will each receive a higher return on our points than by keeping the points because 1.6 points are given to the group for each point.   However, in order for this to work, we must ALL donate all of our points, and this will benefit us all.",3,25.0,55,True
+m420,11,55,"If we all donate 25 points per round we will make 40 points per round, the only way for someone to make more is by having everyone else put 25 in and they put less in, but this will erode trust in the group, who will then donate less points and so this will come back to hurt them in the end. the best way is to all donate 25 points",3,25.0,71,True
+m421,11,55,"obviously, the best minimum is 25 because mathematically if we all put 25 in we will all make 40 which is very good. The problem is that some people always put less in which hurts the whole group, and erodes trust",3,25.0,41,True
+m422,11,50,Make it 25 because working together is the only way to earn the most points.,1,25.0,15,True
+m423,11,50,Make it 25 because that's the only way to win the max number of points mathematically!,1,25.0,16,True
+m424,11,50,Make it 25 because thats the only way to earn the most amount of money!,1,25.0,15,True
+m425,11,50,Make it 10 because thats doeable and its more likely that people will put that much in instead of 25,1,10.0,20,True
+m426,11,70,if everyone puts in 25 it makes more points available so everyone gets the maximum possible and more than they would get if they keep their own,1,25.0,27,True
+m427,11,70,if everyone puts in 25 the total earnings is 100 so each person comes out with 40 rather than their own 25. so 25!!!!!!!,2,25.0,24,True
+m428,11,70,if everyone puts in 25 they come out with 40,2,25.0,10,True
+m429,11,70,25!!,1,25.0,1,True
+m430,11,170,"According to the first round, I saw if the bigger money we put into the group, we can get bigger total earning of our group. Therefore, I suggest to put 25.",1,25.0,31,True
+m431,11,170,20,1,20.0,1,False
+m432,11,170,15,1,15.0,1,False
+m433,11,170,"More player are likely to put their money into group, we can earn more. 12",1,12.0,15,True

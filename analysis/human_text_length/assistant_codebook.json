@@ -1,0 +1,8 @@
+{
+  "coder": "one assistant, single pass; not an independent human gold standard",
+  "review_display": "review_id and verbatim comment only; cluster, source code, request code, action/payoff outcomes and pairing not shown",
+  "yes": "An explicit payoff/collective benefit, compliance contingency, past outcome, feasibility/gradualism, private-retention consequence or rule-institution consequence linked to the recommendation. An asserted benefit counts even without arithmetic or a correct argument.",
+  "no": "Bare amount/request, restated allocation arithmetic without consequences, personal allocation preference without a reason, or merely proposing to see what happens without a predicted/observed consequence.",
+  "unclear": "Uninterpretable strings, vague evaluation without an identifiable consequence, or ambiguous frustrated reactions.",
+  "scope": "Presence of an explicit reason, not its truth, persuasive effect, strategy, personality, honesty or quality. Counts are exploratory; coding choices were not preregistered."
+}

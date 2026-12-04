@@ -62,8 +62,11 @@ Averaging improves prediction over persistence in all 6 of those games but
 only 2 H games. That predictive gain can hide state-dependent compliance;
 it is not a welfare gain. The
 [measurement and compliance note](docs/measurement-and-compliance.md) also
-reports an exploratory literal-message audit and a separate human clustering
-check, including the unresolved length confound.
+reports an exploratory literal-message audit and a completed human clustering
+length check: 71.1% length-only balanced accuracy, 58 exactly matched pairs,
+and a small, uneven content-code increment beyond length. The
+[human audit package](analysis/human_text_length/) includes the outcome-free
+data export, cached features, code and review records.
 
 One candidate comparison would retain an additional enforcement channel while
 sourcing its warnings from the group's own messages or a paired group's
