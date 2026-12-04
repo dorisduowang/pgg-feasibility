@@ -22,6 +22,18 @@ python3 studies/enforcement_demand/reproduce.py
 python3 studies/mixed_model/reproduce.py
 ```
 
+Additional retrospective diagnostics of those same public games are verified with:
+
+```bash
+python3 analysis/existing_data_diagnostics.py
+```
+
+This entry checks the timing of compliance, trailing-average forecasts against
+persistence on identical targets, and narrow literal contribution proposals.
+It adds no games or model calls. The
+[measurement note](measurement-and-compliance.md) distinguishes these agent
+diagnostics from a separate aggregate report on human text clustering.
+
 The scripts reconstruct integer-tenth-token payoff ledgers, routing and
 study-specific values, or recompute prediction errors from saved held-out
 predictions. They compare their outputs with released summaries and stop on

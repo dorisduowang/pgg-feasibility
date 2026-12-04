@@ -56,7 +56,16 @@ an identified mediator of either policy contrast.
 
 ## Where the project goes next
 
-The next comparison would retain an additional enforcement channel while
+The compliance timing is now explicit: in the complete language-policy games,
+all 164 ON-state choices were 8, while 164 of 196 OFF-state choices were 0.
+Averaging improves prediction over persistence in all 6 of those games but
+only 2 H games. That predictive gain can hide state-dependent compliance;
+it is not a welfare gain. The
+[measurement and compliance note](docs/measurement-and-compliance.md) also
+reports an exploratory literal-message audit and a separate human clustering
+check, including the unresolved length confound.
+
+One candidate comparison would retain an additional enforcement channel while
 sourcing its warnings from the group's own messages or a paired group's
 messages. It would test whether opening behavior depends on that connection.
 The [design note](docs/future-mechanism.md) describes the comparison and the
@@ -74,13 +83,15 @@ connects the latest experiment to the versioned
 
 ```bash
 python3 reproduce.py
+python3 analysis/existing_data_diagnostics.py
 ```
 
-The standard-library entry checks 6 saved-data studies without model calls.
+The first standard-library entry checks 6 saved-data studies without model calls.
+The second checks the new descriptive diagnostics against the same released data.
 [Reproduction instructions](docs/reproduction.md) explain each export and
 analysis. The [theory note](docs/theory.md) states the payoff benchmark, while
 [related work](docs/related-work.md) positions the findings and open mechanism question.
 
 Application documents and operational access records are not part of this
 public project. Citation information is in [CITATION.cff](CITATION.cff).
-Updated 2026-11-27.
+Interpretation updated 2026-12-03; latest behavioral experiment completed 2026-11-27.

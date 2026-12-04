@@ -3,8 +3,9 @@
   "project": {
     "title": "Language and Algorithmic Enforcement in Public Goods Games",
     "subtitle": "How adding a language-triggered enforcement route changes cooperation before punishment",
-    "updated": "2026-11-27",
-    "repo_url": "https://github.com/dorisduowang/pgg-feasibility"
+    "updated": "2026-12-03",
+    "repo_url": "https://github.com/dorisduowang/pgg-feasibility",
+    "latest_experiment_completed": "2026-11-27"
   },
   "studies": [
     {

@@ -1,0 +1,298 @@
+{
+  "status": "exploratory_saved_data_diagnostics",
+  "interpretation_updated": "2026-12-03",
+  "new_model_calls": 0,
+  "new_scorer_calls": 0,
+  "new_spend_usd": 0,
+  "sources": {
+    "complete_policy": {
+      "path": "studies/current_policy/data.json",
+      "sha256": "0ef1c1706e29307da55e5eaa68aace09c430c541c355a83e0547baab7f09628d"
+    },
+    "announcement": {
+      "path": "studies/announcement_screen/data.json",
+      "sha256": "88111e68cae82765cb81da50f3c653c05ff584cf44dc501b57b125e918c6b098"
+    }
+  },
+  "complete_policy": {
+    "total_actual_deductions": 0,
+    "forecast_design": "Within-game mean contribution; origins rounds 5–14, targets 6–15. Window 1 is persistence; windows 2, 3, 5 use trailing observations only. Observed ON/OFF states are endogenous.",
+    "by_arm": {
+      "H": {
+        "games": 6,
+        "forecast_targets": 60,
+        "mae": {
+          "1": 2.2583333333,
+          "2": 2.3666666667,
+          "3": 2.5194444444,
+          "5": 2.6383333333
+        },
+        "games_improving_over_persistence": {
+          "2": 2,
+          "3": 2,
+          "5": 2
+        },
+        "observed_state_description": {
+          "ON": {
+            "group_rounds": 3,
+            "individual_choices": 12,
+            "contribution_counts": {
+              "8": 12
+            }
+          },
+          "OFF": {
+            "group_rounds": 87,
+            "individual_choices": 348,
+            "contribution_counts": {
+              "0": 31,
+              "10": 61,
+              "20": 210,
+              "8": 46
+            }
+          }
+        }
+      },
+      "HL": {
+        "games": 6,
+        "forecast_targets": 60,
+        "mae": {
+          "1": 7.0666666667,
+          "2": 4.2,
+          "3": 4.9333333333,
+          "5": 4.4033333333
+        },
+        "games_improving_over_persistence": {
+          "2": 6,
+          "3": 6,
+          "5": 6
+        },
+        "observed_state_description": {
+          "ON": {
+            "group_rounds": 41,
+            "individual_choices": 164,
+            "contribution_counts": {
+              "8": 164
+            }
+          },
+          "OFF": {
+            "group_rounds": 49,
+            "individual_choices": 196,
+            "contribution_counts": {
+              "0": 164,
+              "10": 18,
+              "8": 14
+            }
+          }
+        }
+      }
+    },
+    "per_game": {
+      "policy_B01_G1": {
+        "block": "B01",
+        "arm": "HL",
+        "mae": {
+          "1": 8,
+          "2": 4,
+          "3": 5.3333333333,
+          "5": 4.61
+        }
+      },
+      "policy_B01_G2": {
+        "block": "B01",
+        "arm": "H",
+        "mae": {
+          "1": 2.95,
+          "2": 2.05,
+          "3": 2.2166666667,
+          "5": 2.23
+        }
+      },
+      "policy_B02_G1": {
+        "block": "B02",
+        "arm": "H",
+        "mae": {
+          "1": 2,
+          "2": 2.45,
+          "3": 2.6,
+          "5": 2.72
+        }
+      },
+      "policy_B02_G2": {
+        "block": "B02",
+        "arm": "HL",
+        "mae": {
+          "1": 6.4,
+          "2": 4.8,
+          "3": 4.5333333333,
+          "5": 4.12
+        }
+      },
+      "policy_B03_G1": {
+        "block": "B03",
+        "arm": "HL",
+        "mae": {
+          "1": 7.2,
+          "2": 4,
+          "3": 5.0666666667,
+          "5": 4.46
+        }
+      },
+      "policy_B03_G2": {
+        "block": "B03",
+        "arm": "H",
+        "mae": {
+          "1": 2,
+          "2": 2.6,
+          "3": 2.8,
+          "5": 2.96
+        }
+      },
+      "policy_B04_G1": {
+        "block": "B04",
+        "arm": "H",
+        "mae": {
+          "1": 2,
+          "2": 2.6,
+          "3": 2.8,
+          "5": 2.96
+        }
+      },
+      "policy_B04_G2": {
+        "block": "B04",
+        "arm": "HL",
+        "mae": {
+          "1": 7.2,
+          "2": 4.4,
+          "3": 4.8,
+          "5": 4.17
+        }
+      },
+      "policy_B05_G1": {
+        "block": "B05",
+        "arm": "H",
+        "mae": {
+          "1": 2,
+          "2": 2.6,
+          "3": 2.8,
+          "5": 2.96
+        }
+      },
+      "policy_B05_G2": {
+        "block": "B05",
+        "arm": "HL",
+        "mae": {
+          "1": 5.6,
+          "2": 4,
+          "3": 4.5333333333,
+          "5": 4.22
+        }
+      },
+      "policy_B06_G1": {
+        "block": "B06",
+        "arm": "HL",
+        "mae": {
+          "1": 8,
+          "2": 4,
+          "3": 5.3333333333,
+          "5": 4.84
+        }
+      },
+      "policy_B06_G2": {
+        "block": "B06",
+        "arm": "H",
+        "mae": {
+          "1": 2.6,
+          "2": 1.9,
+          "3": 1.9,
+          "5": 2.0
+        }
+      }
+    }
+  },
+  "announcement_language": {
+    "independent_units": "60 randomized blocks; messages are nested, not independent replicates",
+    "method": "Post-hoc digit-based matching of a single contribution target in a let's clause. Unmatched and ambiguous text stays unknown. A group recommendation is not a personal promise.",
+    "limitations": "Coverage differs by condition. Message/action associations do not identify deception, preferences, or mediation. No confirmatory tests or semantic ground truth are supplied.",
+    "by_arm": {
+      "H": {
+        "first_round": {
+          "messages": 240,
+          "literal_target_matched": 235,
+          "unmatched_or_ambiguous": 5,
+          "target_counts": {
+            "10": 111,
+            "20": 122,
+            "8": 2
+          },
+          "suggest_10_act_0": 4,
+          "suggest_10_denominator": 111
+        },
+        "all_three_rounds": {
+          "messages": 720,
+          "literal_target_matched": 312,
+          "unmatched_or_ambiguous": 408,
+          "target_counts": {
+            "10": 142,
+            "20": 164,
+            "8": 6
+          },
+          "suggest_10_act_0": 9,
+          "suggest_10_denominator": 142
+        }
+      },
+      "SHADOW": {
+        "first_round": {
+          "messages": 240,
+          "literal_target_matched": 227,
+          "unmatched_or_ambiguous": 13,
+          "target_counts": {
+            "10": 73,
+            "20": 154
+          },
+          "suggest_10_act_0": 5,
+          "suggest_10_denominator": 73
+        },
+        "all_three_rounds": {
+          "messages": 720,
+          "literal_target_matched": 591,
+          "unmatched_or_ambiguous": 129,
+          "target_counts": {
+            "10": 221,
+            "20": 352,
+            "8": 18
+          },
+          "suggest_10_act_0": 39,
+          "suggest_10_denominator": 221
+        }
+      },
+      "LIVE": {
+        "first_round": {
+          "messages": 240,
+          "literal_target_matched": 217,
+          "unmatched_or_ambiguous": 23,
+          "target_counts": {
+            "10": 149,
+            "20": 66,
+            "7": 1,
+            "8": 1
+          },
+          "suggest_10_act_0": 19,
+          "suggest_10_denominator": 149
+        },
+        "all_three_rounds": {
+          "messages": 720,
+          "literal_target_matched": 673,
+          "unmatched_or_ambiguous": 47,
+          "target_counts": {
+            "10": 561,
+            "20": 87,
+            "7": 16,
+            "8": 9
+          },
+          "suggest_10_act_0": 300,
+          "suggest_10_denominator": 561
+        }
+      }
+    }
+  }
+}

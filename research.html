@@ -49,7 +49,7 @@
       <h1>Language and automatic punishment: the research record</h1>
       <p class="standfirst">Adding a language-triggered enforcement channel changes cooperation before any punishment can occur.</p>
       <p class="author-line">
-        <a href="/">Doris Wang (<span lang="zh-Hans">王朵</span>)</a> · Updated <time id="updated-date">27 November 2026</time>
+        <a href="/">Doris Wang (<span lang="zh-Hans">王朵</span>)</a> · Interpretation updated <time id="updated-date">3 December 2026</time>
       </p>
     </div>
     <article id="main">
@@ -97,6 +97,11 @@
         <p class="method-note" id="primary-limit">
           LIVE adds both an enforcement route and a connection from the group's own messages to that route. Their roles remain to be separated.
           SHADOW-H includes gains and losses, so closeness does not establish equivalence.
+        </p>
+        <p>
+          The substantive result is an opening response to an announced enforcement arrangement: the loss precedes any possible fine. It shows why
+          evaluating an automated monitor requires behavioral outcomes after its authority is disclosed, alongside prediction accuracy. The latest
+          experiment completed on 27 November; the interpretation and saved-data diagnostics below were updated on 3 December.
         </p>
       </section>
 
@@ -170,6 +175,65 @@
         </p>
       </section>
 
+      <section id="compliance-note" aria-labelledby="compliance-title">
+        <h2 id="compliance-title">When do players comply?</h2>
+        <p>
+          In the complete language-policy games, every ON-state choice was 8, the minimum contribution avoiding a fine: 164 choices across 41
+          group-rounds. During OFF states, 164 of 196 choices were 0. This is compliance tied to the current enforcement state, rather than
+          consistently high contributions. No actual fine or enforcement charge was paid in any of the 12 complete games.
+        </p>
+        <p>
+          A retrospective forecast check compares trailing averages with persistence, which predicts the next contribution by repeating the current
+          one. Every tested average (2, 3 or 5 rounds) improves on persistence in all 6 language-policy games, but only 2 of 6 history-policy games.
+          In the language-policy paths, averaging can soften large errors from the ON/OFF swings while obscuring when players comply.
+        </p>
+        <details class="source-block">
+          <summary>Forecast errors on the same 120 next-round targets</summary>
+          <table class="resource-table">
+            <thead>
+              <tr>
+                <th>Trailing window</th>
+                <th>H: mean absolute error</th>
+                <th>Language policy: mean absolute error</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 round (persistence)</td>
+                <td>2.2583</td>
+                <td>7.0667</td>
+              </tr>
+              <tr>
+                <td>2 rounds</td>
+                <td>2.3667</td>
+                <td>4.2000</td>
+              </tr>
+              <tr>
+                <td>3 rounds</td>
+                <td>2.5194</td>
+                <td>4.9333</td>
+              </tr>
+              <tr>
+                <td>5 rounds</td>
+                <td>2.6383</td>
+                <td>4.4033</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Forecast origins are rounds 5–14 in each of 12 games, targeting rounds 6–15. All windows use only observations available at the origin.
+            Errors are in tokens of mean player contribution. This diagnostic reuses the complete games and adds no behavioral sample.
+          </p>
+        </details>
+        <p>
+          For automated enforcement, predictable compliance while a rule is active is an incomplete success criterion. Sustained contributions and
+          whole-game net earnings remain the policy outcomes. Because the observed punishment states depend on earlier play, their association with
+          contributions is not a randomized ON/OFF effect.
+          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/analysis/existing_data_diagnostics.py">Recompute this diagnostic</a> ·
+          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/measurement-and-compliance.md">Methods and interpretation</a>.
+        </p>
+      </section>
+
       <section id="reference-note" aria-labelledby="reference-title">
         <h2 id="reference-title">Language can change its future monitoring reference</h2>
         <p id="reference-summary">
@@ -214,6 +278,29 @@
             </figcaption>
           </figure>
         </details>
+      </section>
+
+      <section id="message-audit" aria-labelledby="message-audit-title">
+        <h2 id="message-audit-title">What did players propose, and what did they do?</h2>
+        <p>
+          An exploratory literal-text audit of the 180 openings finds fewer explicit first-round proposals to contribute 20 under LIVE: 66 of 240
+          messages, compared with 154 of 240 under SHADOW and 122 of 240 under H. The narrow digit-based rule matches any single contribution target
+          in 217, 227 and 235 messages, respectively; unmatched text remains unknown.
+        </p>
+        <p>
+          Across all 3 rounds, LIVE contains 561 matched proposals to contribute 10; in 300 of those cases the same player contributes 0. The
+          corresponding counts are 39 of 221 under SHADOW and 9 of 142 under H. A recommendation for the group is not a personal promise. LIVE also
+          has more zero contributions, so the mismatch alone does not identify deception or explain the earnings loss.
+        </p>
+        <p class="method-note">
+          The extraction rule was defined after inspecting these data. Coverage differs by condition, and messages are nested within the 60 randomized
+          blocks. This is a descriptive language outcome, without confirmatory tests or causal mediation claims.
+          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/analysis/saved_data_diagnostics.json">Counts and coverage</a> ·
+          <a
+            href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/measurement-and-compliance.md#literal-proposals-in-the-agent-openings"
+            >Extraction scope</a
+          >.
+        </p>
       </section>
 
       <section id="registry" aria-labelledby="registry-title">
@@ -264,11 +351,12 @@
           </li>
         </ul>
         <p>
-          The next comparison would retain an additional enforcement channel while changing whether the group's own messages or a paired group's
+          One candidate comparison would retain an additional enforcement channel while changing whether the group's own messages or a paired group's
           messages generate its warnings. It would test whether opening behavior depends on that connection, with perceived enforcement risk requiring
           separate attention.
-          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/future-mechanism.md">Read the planned comparison</a>.
-          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/research-question-coverage.md">The coverage record</a>.
+          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/future-mechanism.md"
+            >Read the unrun comparison and design requirements</a
+          >. <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/research-question-coverage.md">The coverage record</a>.
         </p>
       </section>
 
@@ -315,6 +403,25 @@
           DistilGPT2 to control human punishment nor identifies a human-agent treatment effect.
           <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/study-history.md#human-temporal-benchmark"
             >Derived audit and scope</a
+          >.
+        </p>
+      </section>
+
+      <section id="human-text-audit" aria-labelledby="human-text-title">
+        <h2 id="human-text-title">Do human text clusters capture strategy or amount of explanation?</h2>
+        <p>
+          A separate exploratory analysis uses 433 nonblank private pregame comments from the human dataset above. Reading comments near the cluster
+          centers exposed a masking artifact: 70 bare numerical replies all became the same input, <code>amount</code>. Comparing the original and
+          masked representations on the same remaining 363 comments reduces the silhouette gap from 0.043 to 0.008 (0.083 versus 0.091), with an
+          adjusted Rand index of 0.956 between partitions.
+        </p>
+        <p>
+          The two groups also differ in median length: 9 versus 21 words. A length-matched semantic check has not yet been completed, so these
+          clusters do not establish separate persuasion strategies or player types. Weak separation instead motivates examining how much explanation a
+          request provides, before treating any boundary as a distinct strategy. These human requests are separate from the AI players' public
+          messages.
+          <a href="https://github.com/dorisduowang/pgg-feasibility/blob/main/docs/measurement-and-compliance.md#human-text-clustering"
+            >Measurement scope and remaining check</a
           >.
         </p>
       </section>

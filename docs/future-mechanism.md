@@ -1,4 +1,4 @@
-# The next comparison: own messages or paired-group messages
+# An unrun candidate comparison: own messages or paired-group messages
 
 The 60-block experiment measures the opening response to adding a
 language-triggered enforcement channel. LIVE minus SHADOW is −54.19 tokens,
@@ -7,7 +7,7 @@ a connection from the group's language to punishment and an additional route
 to future enforcement. The randomized result remains a policy effect, with
 those two explanations still to separate.
 
-The next planned comparison would retain the history rule and scoring
+One candidate comparison would retain the history rule and scoring
 technology while sourcing the added warning from either the group's own
 messages or a paired group's messages. Both conditions would retain an
 additional enforcement channel. A prespecified one-way pairing would share
